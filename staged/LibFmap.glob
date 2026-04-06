@@ -1,0 +1,539 @@
+DIGEST a55208bdf283ddb41299d2b4c65b8a41
+FStaged.LibFmap
+R25:31 SLF.LibCore <> <> lib
+R58:67 SLF.LibSepFmap <> <> lib
+R86:95 SLF.LibSepFmap <> <> mod
+mod 78:81 <> Fmap
+prf 105:123 <> fmap_disjoint_indom
+binder 135:135 <> A:1
+binder 137:137 <> B:2
+R155:158 SLF.LibSepFmap <> fmap indrec
+R162:162 Staged.LibFmap <> B:2 var
+R160:160 Staged.LibFmap <> A:1 var
+binder 147:148 <> h1:3
+binder 150:151 <> h2:4
+binder 165:165 <> x:5
+R184:187 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R170:177 SLF.LibSepFmap <> disjoint def
+R182:183 Staged.LibFmap <> h2:4 var
+R179:180 Staged.LibFmap <> h1:3 var
+R198:201 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R188:192 SLF.LibSepFmap <> indom def
+R197:197 Staged.LibFmap <> x:5 var
+R194:195 Staged.LibFmap <> h1:3 var
+R202:203 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R204:208 SLF.LibSepFmap <> indom def
+R213:213 Staged.LibFmap <> x:5 var
+R210:211 Staged.LibFmap <> h2:4 var
+R232:234 Corelib.Init.Logic <> not def
+R254:280 SLF.LibSepFmap <> disjoint_inv_not_indom_both thm
+R254:280 SLF.LibSepFmap <> disjoint_inv_not_indom_both thm
+prf 309:324 <> fmap_indom_empty
+binder 335:335 <> A:6
+binder 337:337 <> B:7
+R342:342 Staged.LibFmap <> A:6 var
+binder 340:340 <> k:8
+R348:349 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R350:354 SLF.LibSepFmap <> indom def
+R369:369 Staged.LibFmap <> k:8 var
+R358:362 SLF.LibSepFmap <> empty def
+R364:364 Staged.LibFmap <> A:6 var
+R366:366 Staged.LibFmap <> B:7 var
+R398:400 Corelib.Init.Logic <> not def
+R432:436 SLF.LibSepFmap <> empty def
+prf 491:506 <> fmap_read_update
+binder 517:517 <> A:9
+binder 519:519 <> B:10
+R525:529 SLF.LibLogic <> Inhab class
+R531:531 Staged.LibFmap <> B:10 var
+binder 522:523 <> IB:11
+R537:537 Staged.LibFmap <> A:9 var
+binder 535:535 <> k:12
+R543:543 Staged.LibFmap <> B:10 var
+binder 541:541 <> v:13
+binder 546:546 <> m:14
+R572:574 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R551:554 SLF.LibSepFmap <> read def
+R571:571 Staged.LibFmap <> k:12 var
+R557:562 SLF.LibSepFmap <> update def
+R568:568 Staged.LibFmap <> v:13 var
+R566:566 Staged.LibFmap <> k:12 var
+R564:564 Staged.LibFmap <> m:14 var
+R575:575 Staged.LibFmap <> v:13 var
+R604:609 SLF.LibSepFmap <> update def
+R622:633 SLF.LibSepFmap <> read_union_l thm
+R622:633 SLF.LibSepFmap <> read_union_l thm
+R622:633 SLF.LibSepFmap <> read_union_l thm
+R622:633 SLF.LibSepFmap <> read_union_l thm
+R644:654 SLF.LibSepFmap <> read_single thm
+R644:654 SLF.LibSepFmap <> read_single thm
+R665:676 SLF.LibSepFmap <> indom_single thm
+R665:676 SLF.LibSepFmap <> indom_single thm
+R709:724 Staged.LibFmap <> fmap_read_update thm
+prf 766:786 <> fmap_not_indom_of_neq
+binder 798:798 <> A:15
+binder 800:800 <> B:16
+R813:813 Staged.LibFmap <> A:15 var
+binder 809:809 <> a:17
+binder 811:811 <> b:18
+R819:819 Staged.LibFmap <> B:16 var
+binder 817:817 <> v:19
+R831:834 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R826:829 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R825:825 Staged.LibFmap <> a:17 var
+R830:830 Staged.LibFmap <> b:18 var
+R835:836 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R837:846 Staged.LibFmap <> indom def
+R866:866 Staged.LibFmap <> b:18 var
+R849:859 Staged.LibFmap <> single def
+R863:863 Staged.LibFmap <> v:19 var
+R861:861 Staged.LibFmap <> a:17 var
+R895:897 Corelib.Init.Logic <> not def
+R919:938 Staged.LibFmap <> indom_single_eq thm
+R919:938 Staged.LibFmap <> indom_single_eq thm
+R919:938 Staged.LibFmap <> indom_single_eq thm
+prf 983:997 <> not_indom_empty
+binder 1008:1008 <> A:20
+binder 1010:1010 <> B:21
+R1015:1015 Staged.LibFmap <> A:20 var
+binder 1013:1013 <> x:22
+R1021:1022 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1023:1032 Staged.LibFmap <> indom def
+R1052:1052 Staged.LibFmap <> x:22 var
+R1036:1045 Staged.LibFmap <> empty def
+R1047:1047 Staged.LibFmap <> A:20 var
+R1049:1049 Staged.LibFmap <> B:21 var
+R1071:1075 SLF.LibSepFmap <> indom def
+R1078:1086 SLF.LibSepFmap <> map_indom def
+R1089:1093 SLF.LibSepFmap <> empty def
+prf 1156:1170 <> not_indom_union
+binder 1181:1181 <> A:23
+binder 1184:1184 <> B:24
+R1199:1202 SLF.LibSepFmap <> fmap indrec
+R1206:1206 Staged.LibFmap <> B:24 var
+R1204:1204 Staged.LibFmap <> A:23 var
+binder 1193:1194 <> s1:25
+binder 1196:1197 <> s2:26
+R1212:1212 Staged.LibFmap <> A:23 var
+binder 1210:1210 <> x:27
+R1235:1240 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1218:1219 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1220:1229 Staged.LibFmap <> indom def
+R1234:1234 Staged.LibFmap <> x:27 var
+R1231:1232 Staged.LibFmap <> s1:25 var
+R1258:1263 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1241:1242 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1243:1252 Staged.LibFmap <> indom def
+R1257:1257 Staged.LibFmap <> x:27 var
+R1254:1255 Staged.LibFmap <> s2:26 var
+R1264:1265 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1266:1275 Staged.LibFmap <> indom def
+R1288:1288 Staged.LibFmap <> x:27 var
+R1280:1283 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R1278:1279 Staged.LibFmap <> s1:25 var
+R1284:1285 Staged.LibFmap <> s2:26 var
+R1307:1311 SLF.LibSepFmap <> indom def
+R1314:1322 SLF.LibSepFmap <> map_indom def
+R1325:1329 SLF.LibSepFmap <> union def
+R1332:1340 SLF.LibSepFmap <> map_union def
+R1393:1406 Staged.LibFmap <> fmap_data proj
+R1393:1406 Staged.LibFmap <> fmap_data proj
+prf 1433:1448 <> not_indom_update
+binder 1459:1459 <> A:28
+binder 1462:1462 <> B:29
+R1474:1477 SLF.LibSepFmap <> fmap indrec
+R1481:1481 Staged.LibFmap <> B:29 var
+R1479:1479 Staged.LibFmap <> A:28 var
+binder 1471:1472 <> s1:30
+R1490:1490 Staged.LibFmap <> A:28 var
+binder 1485:1485 <> x:31
+binder 1487:1488 <> x1:32
+R1496:1496 Staged.LibFmap <> B:29 var
+binder 1494:1494 <> v:33
+R1519:1524 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1502:1503 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1504:1513 Staged.LibFmap <> indom def
+R1518:1518 Staged.LibFmap <> x:31 var
+R1515:1516 Staged.LibFmap <> s1:30 var
+R1532:1537 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1526:1529 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1525:1525 Staged.LibFmap <> x:31 var
+R1530:1531 Staged.LibFmap <> x1:32 var
+R1538:1539 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1540:1549 Staged.LibFmap <> indom def
+R1573:1573 Staged.LibFmap <> x:31 var
+R1552:1562 Staged.LibFmap <> update def
+R1570:1570 Staged.LibFmap <> v:33 var
+R1567:1568 Staged.LibFmap <> x1:32 var
+R1564:1565 Staged.LibFmap <> s1:30 var
+R1592:1597 SLF.LibSepFmap <> update def
+R1618:1632 Staged.LibFmap <> not_indom_union thm
+R1618:1632 Staged.LibFmap <> not_indom_union thm
+R1646:1648 Corelib.Init.Logic <> not def
+R1670:1674 SLF.LibSepFmap <> indom def
+R1677:1682 SLF.LibSepFmap <> single def
+R1685:1693 SLF.LibSepFmap <> map_indom def
+R1817:1818 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1819:1828 Staged.LibFmap <> indom def
+R1831:1841 Staged.LibFmap <> update def
+R1817:1818 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1819:1828 Staged.LibFmap <> indom def
+R1831:1841 Staged.LibFmap <> update def
+R1898:1899 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1900:1909 Staged.LibFmap <> indom def
+R1912:1922 Staged.LibFmap <> single def
+R1898:1899 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R1900:1909 Staged.LibFmap <> indom def
+R1912:1922 Staged.LibFmap <> single def
+R1998:1999 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2000:2009 Staged.LibFmap <> indom def
+R2011:2020 Staged.LibFmap <> empty def
+R1998:1999 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2000:2009 Staged.LibFmap <> indom def
+R2011:2020 Staged.LibFmap <> empty def
+R2033:2047 Staged.LibFmap <> not_indom_empty thm
+R1942:1944 Corelib.Init.Logic <> not def
+R1955:1974 Staged.LibFmap <> indom_single_eq thm
+R1862:1872 Staged.LibFmap <> update def
+R2141:2143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2108:2116 Staged.LibFmap <> read def
+R2119:2129 Staged.LibFmap <> update def
+R2141:2143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2108:2116 Staged.LibFmap <> read def
+R2119:2129 Staged.LibFmap <> update def
+R2249:2251 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2218:2226 Staged.LibFmap <> read def
+R2229:2239 Staged.LibFmap <> update def
+R2249:2251 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2218:2226 Staged.LibFmap <> read def
+R2229:2239 Staged.LibFmap <> update def
+R2491:2493 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2460:2468 Staged.LibFmap <> read def
+R2471:2481 Staged.LibFmap <> single def
+R2491:2493 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2460:2468 Staged.LibFmap <> read def
+R2471:2481 Staged.LibFmap <> single def
+R2511:2526 Staged.LibFmap <> read_single thm
+R2268:2278 Staged.LibFmap <> update def
+R2307:2323 Staged.LibFmap <> read_union_l thm
+R2353:2369 Staged.LibFmap <> indom_single thm
+R2390:2406 Staged.LibFmap <> read_union_r thm
+R2161:2176 Staged.LibFmap <> fmap_read_update thm
+prf 2627:2647 <> remove_union_single_l
+binder 2659:2659 <> A:34
+binder 2661:2661 <> B:35
+binder 2669:2669 <> h:36
+R2674:2674 Staged.LibFmap <> A:34 var
+binder 2672:2672 <> x:37
+R2680:2680 Staged.LibFmap <> B:35 var
+binder 2678:2678 <> v:38
+R2697:2702 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2686:2687 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R2688:2692 SLF.LibSepFmap <> indom def
+R2696:2696 Staged.LibFmap <> x:37 var
+R2694:2694 Staged.LibFmap <> h:36 var
+R2734:2736 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2703:2708 SLF.LibSepFmap <> remove def
+R2733:2733 Staged.LibFmap <> x:37 var
+R2711:2715 SLF.LibSepFmap <> union def
+R2730:2730 Staged.LibFmap <> h:36 var
+R2718:2723 SLF.LibSepFmap <> single def
+R2727:2727 Staged.LibFmap <> v:38 var
+R2725:2725 Staged.LibFmap <> x:37 var
+R2737:2737 Staged.LibFmap <> h:36 var
+R2772:2782 SLF.LibSepFmap <> fmap_extens thm
+R2772:2782 SLF.LibSepFmap <> fmap_extens thm
+R2804:2809 SLF.LibSepFmap <> remove def
+R2812:2821 SLF.LibSepFmap <> map_remove def
+R2824:2828 SLF.LibSepFmap <> union def
+R2831:2839 SLF.LibSepFmap <> map_union def
+R2842:2847 SLF.LibSepFmap <> single def
+R2900:2904 SLF.LibSepFmap <> indom def
+R2907:2915 SLF.LibSepFmap <> map_indom def
+R2900:2904 SLF.LibSepFmap <> indom def
+R2907:2915 SLF.LibSepFmap <> map_indom def
+prf 2980:2992 <> remove_update
+binder 3004:3004 <> A:39
+binder 3006:3006 <> B:40
+binder 3014:3014 <> h:41
+R3019:3019 Staged.LibFmap <> A:39 var
+binder 3017:3017 <> x:42
+R3025:3025 Staged.LibFmap <> B:40 var
+binder 3023:3023 <> v:43
+R3042:3047 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3031:3032 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R3033:3037 SLF.LibSepFmap <> indom def
+R3041:3041 Staged.LibFmap <> x:42 var
+R3039:3039 Staged.LibFmap <> h:41 var
+R3071:3073 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3048:3053 SLF.LibSepFmap <> remove def
+R3070:3070 Staged.LibFmap <> x:42 var
+R3056:3061 SLF.LibSepFmap <> update def
+R3067:3067 Staged.LibFmap <> v:43 var
+R3065:3065 Staged.LibFmap <> x:42 var
+R3063:3063 Staged.LibFmap <> h:41 var
+R3074:3074 Staged.LibFmap <> h:41 var
+R3099:3104 SLF.LibSepFmap <> update def
+R3116:3136 Staged.LibFmap <> remove_union_single_l thm
+R3116:3136 Staged.LibFmap <> remove_union_single_l thm
+prf 3151:3166 <> remove_not_indom
+binder 3178:3178 <> A:44
+binder 3180:3180 <> B:45
+R3191:3199 Staged.LibFmap <> fmap indrec
+R3203:3203 Staged.LibFmap <> B:45 var
+R3201:3201 Staged.LibFmap <> A:44 var
+binder 3189:3189 <> h:46
+R3209:3209 Staged.LibFmap <> A:44 var
+binder 3207:3207 <> x:47
+R3231:3236 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3215:3216 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R3217:3226 Staged.LibFmap <> indom def
+R3230:3230 Staged.LibFmap <> x:47 var
+R3228:3228 Staged.LibFmap <> h:46 var
+R3252:3254 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3237:3247 Staged.LibFmap <> remove def
+R3251:3251 Staged.LibFmap <> x:47 var
+R3249:3249 Staged.LibFmap <> h:46 var
+R3255:3255 Staged.LibFmap <> h:46 var
+R3284:3294 SLF.LibSepFmap <> fmap_extens thm
+R3284:3294 SLF.LibSepFmap <> fmap_extens thm
+R3316:3321 SLF.LibSepFmap <> remove def
+R3324:3333 SLF.LibSepFmap <> map_remove def
+R3365:3369 SLF.LibSepFmap <> indom def
+R3372:3380 SLF.LibSepFmap <> map_indom def
+R3365:3369 SLF.LibSepFmap <> indom def
+R3372:3380 SLF.LibSepFmap <> map_indom def
+prf 3433:3443 <> update_idem
+binder 3454:3454 <> A:48
+binder 3456:3456 <> B:49
+R3462:3466 SLF.LibLogic <> Inhab class
+R3468:3468 Staged.LibFmap <> B:49 var
+binder 3459:3460 <> IB:50
+binder 3471:3471 <> s:51
+R3476:3476 Staged.LibFmap <> A:48 var
+binder 3474:3474 <> x:52
+R3482:3482 Staged.LibFmap <> B:49 var
+binder 3480:3480 <> v:53
+R3502:3507 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3488:3497 Staged.LibFmap <> indom def
+R3501:3501 Staged.LibFmap <> x:52 var
+R3499:3499 Staged.LibFmap <> s:51 var
+R3525:3530 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3521:3523 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3508:3516 Staged.LibFmap <> read def
+R3520:3520 Staged.LibFmap <> x:52 var
+R3518:3518 Staged.LibFmap <> s:51 var
+R3524:3524 Staged.LibFmap <> v:53 var
+R3548:3550 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3531:3541 Staged.LibFmap <> update def
+R3547:3547 Staged.LibFmap <> v:53 var
+R3545:3545 Staged.LibFmap <> x:52 var
+R3543:3543 Staged.LibFmap <> s:51 var
+R3551:3551 Staged.LibFmap <> s:51 var
+R3570:3575 SLF.LibSepFmap <> update def
+R3578:3582 SLF.LibSepFmap <> indom def
+R3585:3588 SLF.LibSepFmap <> read def
+R3591:3599 SLF.LibSepFmap <> map_indom def
+R3602:3607 SLF.LibSepFmap <> single def
+R3610:3614 SLF.LibSepFmap <> union def
+R3617:3625 SLF.LibSepFmap <> map_union def
+R3645:3655 SLF.LibSepFmap <> fmap_extens thm
+R3645:3655 SLF.LibSepFmap <> fmap_extens thm
+R3710:3723 Staged.LibFmap <> fmap_data proj
+R3710:3723 Staged.LibFmap <> fmap_data proj
+prf 3792:3810 <> disjoint_single_neq
+binder 3821:3821 <> A:54
+binder 3824:3824 <> B:55
+R3839:3839 Staged.LibFmap <> A:54 var
+binder 3833:3834 <> x1:56
+binder 3836:3837 <> x2:57
+R3849:3849 Staged.LibFmap <> B:55 var
+binder 3843:3844 <> u1:58
+binder 3846:3847 <> u2:59
+R3908:3913 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3855:3867 Staged.LibFmap <> disjoint def
+R3890:3900 Staged.LibFmap <> single def
+R3905:3906 Staged.LibFmap <> u2:59 var
+R3902:3903 Staged.LibFmap <> x2:57 var
+R3870:3880 Staged.LibFmap <> single def
+R3885:3886 Staged.LibFmap <> u1:58 var
+R3882:3883 Staged.LibFmap <> x1:56 var
+R3916:3919 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R3914:3915 Staged.LibFmap <> x1:56 var
+R3920:3921 Staged.LibFmap <> x2:57 var
+R3940:3947 SLF.LibSepFmap <> disjoint def
+R3950:3955 SLF.LibSepFmap <> single def
+R3958:3969 SLF.LibSepFmap <> map_disjoint def
+prf 4057:4068 <> indom_update
+binder 4079:4079 <> A:60
+binder 4082:4082 <> B:61
+R4094:4097 SLF.LibSepFmap <> fmap indrec
+R4101:4101 Staged.LibFmap <> B:61 var
+R4099:4099 Staged.LibFmap <> A:60 var
+binder 4091:4092 <> s1:62
+R4107:4107 Staged.LibFmap <> A:60 var
+binder 4105:4105 <> x:63
+R4113:4113 Staged.LibFmap <> B:61 var
+binder 4111:4111 <> u:64
+R4119:4128 Staged.LibFmap <> indom def
+R4151:4151 Staged.LibFmap <> x:63 var
+R4131:4141 Staged.LibFmap <> update def
+R4148:4148 Staged.LibFmap <> u:64 var
+R4146:4146 Staged.LibFmap <> x:63 var
+R4143:4144 Staged.LibFmap <> s1:62 var
+R4179:4196 Staged.LibFmap <> indom_union_l thm
+R4179:4196 Staged.LibFmap <> indom_union_l thm
+R4207:4223 Staged.LibFmap <> indom_single thm
+R4207:4223 Staged.LibFmap <> indom_single thm
+prf 4238:4257 <> cancel_update_remove
+binder 4268:4268 <> A:65
+binder 4271:4271 <> B:66
+R4283:4287 SLF.LibLogic <> Inhab class
+R4289:4289 Staged.LibFmap <> B:66 var
+binder 4280:4281 <> IB:67
+R4296:4299 SLF.LibSepFmap <> fmap indrec
+R4303:4303 Staged.LibFmap <> B:66 var
+R4301:4301 Staged.LibFmap <> A:65 var
+binder 4293:4294 <> s1:68
+R4309:4309 Staged.LibFmap <> A:65 var
+binder 4307:4307 <> x:69
+R4315:4315 Staged.LibFmap <> B:66 var
+binder 4313:4313 <> u:70
+R4336:4341 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4321:4330 Staged.LibFmap <> indom def
+R4335:4335 Staged.LibFmap <> x:69 var
+R4332:4333 Staged.LibFmap <> s1:68 var
+R4360:4365 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4356:4358 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4342:4350 Staged.LibFmap <> read def
+R4355:4355 Staged.LibFmap <> x:69 var
+R4352:4353 Staged.LibFmap <> s1:68 var
+R4359:4359 Staged.LibFmap <> u:70 var
+R4400:4402 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4366:4376 Staged.LibFmap <> update def
+R4399:4399 Staged.LibFmap <> u:70 var
+R4397:4397 Staged.LibFmap <> x:69 var
+R4379:4389 Staged.LibFmap <> remove def
+R4394:4394 Staged.LibFmap <> x:69 var
+R4391:4392 Staged.LibFmap <> s1:68 var
+R4403:4404 Staged.LibFmap <> s1:68 var
+R4423:4428 SLF.LibSepFmap <> update def
+R4431:4436 SLF.LibSepFmap <> remove def
+R4439:4444 SLF.LibSepFmap <> single def
+R4447:4450 SLF.LibSepFmap <> read def
+R4453:4457 SLF.LibSepFmap <> indom def
+R4460:4468 SLF.LibSepFmap <> map_indom def
+R4488:4498 SLF.LibSepFmap <> fmap_extens thm
+R4488:4498 SLF.LibSepFmap <> fmap_extens thm
+R4528:4536 SLF.LibSepFmap <> map_union def
+R4539:4548 SLF.LibSepFmap <> map_remove def
+R4587:4600 Staged.LibFmap <> fmap_data proj
+R4587:4600 Staged.LibFmap <> fmap_data proj
+prf 4685:4701 <> update_precedence
+binder 4711:4711 <> A:71
+binder 4714:4714 <> B:72
+R4725:4728 SLF.LibSepFmap <> fmap indrec
+R4732:4732 Staged.LibFmap <> B:72 var
+R4730:4730 Staged.LibFmap <> A:71 var
+binder 4723:4723 <> s:73
+R4739:4739 Staged.LibFmap <> A:71 var
+binder 4736:4736 <> x:74
+R4748:4748 Staged.LibFmap <> B:72 var
+binder 4743:4743 <> v:75
+binder 4745:4746 <> v1:76
+R4790:4792 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4754:4764 Staged.LibFmap <> update def
+R4788:4789 Staged.LibFmap <> v1:76 var
+R4786:4786 Staged.LibFmap <> x:74 var
+R4767:4777 Staged.LibFmap <> update def
+R4783:4783 Staged.LibFmap <> v:75 var
+R4781:4781 Staged.LibFmap <> x:74 var
+R4779:4779 Staged.LibFmap <> s:73 var
+R4793:4803 Staged.LibFmap <> update def
+R4809:4810 Staged.LibFmap <> v1:76 var
+R4807:4807 Staged.LibFmap <> x:74 var
+R4805:4805 Staged.LibFmap <> s:73 var
+R4829:4839 Staged.LibFmap <> update def
+R4842:4847 SLF.LibSepFmap <> single def
+R4850:4859 Staged.LibFmap <> union def
+R4862:4875 Staged.LibFmap <> map_union def
+R4895:4905 SLF.LibSepFmap <> fmap_extens thm
+R4895:4905 SLF.LibSepFmap <> fmap_extens thm
+prf 4962:4979 <> update_update_idem
+binder 4989:4989 <> A:77
+binder 4992:4992 <> B:78
+R5003:5006 SLF.LibSepFmap <> fmap indrec
+R5010:5010 Staged.LibFmap <> B:78 var
+R5008:5008 Staged.LibFmap <> A:77 var
+binder 5001:5001 <> s:79
+binder 5013:5013 <> x:80
+binder 5015:5015 <> v:81
+R5055:5057 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5020:5030 Staged.LibFmap <> update def
+R5054:5054 Staged.LibFmap <> v:81 var
+R5052:5052 Staged.LibFmap <> x:80 var
+R5033:5043 Staged.LibFmap <> update def
+R5049:5049 Staged.LibFmap <> v:81 var
+R5047:5047 Staged.LibFmap <> x:80 var
+R5045:5045 Staged.LibFmap <> s:79 var
+R5058:5068 Staged.LibFmap <> update def
+R5074:5074 Staged.LibFmap <> v:81 var
+R5072:5072 Staged.LibFmap <> x:80 var
+R5070:5070 Staged.LibFmap <> s:79 var
+R5103:5119 Staged.LibFmap <> update_precedence thm
+R5103:5119 Staged.LibFmap <> update_precedence thm
+prf 5138:5153 <> fmap_update_read
+binder 5164:5164 <> A:82
+binder 5166:5166 <> B:83
+R5172:5176 SLF.LibLogic <> Inhab class
+R5178:5178 Staged.LibFmap <> B:83 var
+binder 5169:5170 <> IB:84
+R5184:5184 Staged.LibFmap <> A:82 var
+binder 5182:5182 <> k:85
+R5190:5193 SLF.LibSepFmap <> fmap indrec
+R5197:5197 Staged.LibFmap <> B:83 var
+R5195:5195 Staged.LibFmap <> A:82 var
+binder 5188:5188 <> m:86
+R5212:5217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5203:5207 SLF.LibSepFmap <> indom def
+R5211:5211 Staged.LibFmap <> k:85 var
+R5209:5209 Staged.LibFmap <> m:86 var
+R5239:5241 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5218:5223 SLF.LibSepFmap <> update def
+R5230:5233 SLF.LibSepFmap <> read def
+R5237:5237 Staged.LibFmap <> k:85 var
+R5235:5235 Staged.LibFmap <> m:86 var
+R5227:5227 Staged.LibFmap <> k:85 var
+R5225:5225 Staged.LibFmap <> m:86 var
+R5242:5242 Staged.LibFmap <> m:86 var
+R5269:5274 SLF.LibSepFmap <> update def
+R5290:5316 Staged.LibFmap <> update_eq_union_single thm
+R5290:5316 Staged.LibFmap <> update_eq_union_single thm
+R5290:5316 Staged.LibFmap <> update_eq_union_single thm
+R5328:5338 Staged.LibFmap <> update_idem thm
+R5328:5338 Staged.LibFmap <> update_idem thm
+prf 5382:5391 <> update_inv
+binder 5402:5402 <> A:87
+binder 5404:5404 <> B:88
+R5410:5414 SLF.LibLogic <> Inhab class
+R5416:5416 Staged.LibFmap <> B:88 var
+binder 5407:5408 <> IB:89
+R5422:5422 Staged.LibFmap <> A:87 var
+binder 5420:5420 <> k:90
+R5428:5428 Staged.LibFmap <> B:88 var
+binder 5426:5426 <> v:91
+R5434:5437 SLF.LibSepFmap <> fmap indrec
+R5441:5441 Staged.LibFmap <> B:88 var
+R5439:5439 Staged.LibFmap <> A:87 var
+binder 5432:5432 <> m:92
+R5459:5461 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5447:5452 SLF.LibSepFmap <> update def
+R5458:5458 Staged.LibFmap <> v:91 var
+R5456:5456 Staged.LibFmap <> k:90 var
+R5454:5454 Staged.LibFmap <> m:92 var
+R5462:5466 SLF.LibSepFmap <> union def
+R5481:5481 Staged.LibFmap <> m:92 var
+R5469:5474 SLF.LibSepFmap <> single def
+R5478:5478 Staged.LibFmap <> v:91 var
+R5476:5476 Staged.LibFmap <> k:90 var
+R5508:5513 SLF.LibSepFmap <> update def

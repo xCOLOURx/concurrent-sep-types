@@ -1,0 +1,1273 @@
+DIGEST 472e73f1c158b08588b419b98aef3aad
+FSLF.LibInt
+R455:460 Stdlib.ZArith.ZArith <> <> lib
+R487:496 SLF.LibTactics <> <> lib
+R498:505 SLF.LibLogic <> <> lib
+R507:516 SLF.LibReflect <> <> lib
+R518:528 SLF.LibRelation <> <> lib
+R538:560 SLF.LibTactics LibTacticsCompatibility <> mod
+R587:592 SLF.LibNat <> <> lib
+R1160:1160 Corelib.Numbers.BinNums <> Z ind
+not 1149:1149 <> ::Int_scope:'int'
+inst 1431:1439 <> Inhab_int
+R1443:1447 SLF.LibLogic <> Inhab class
+R1449:1451 SLF.LibInt <> ::Int_scope:'int' not
+R1482:1493 SLF.LibLogic <> Inhab_of_val thm
+R1482:1493 SLF.LibLogic <> Inhab_of_val thm
+def 2010:2017 <> nat_to_Z
+R2022:2029 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+prf 2039:2058 <> nat_to_Z_eq_Z_of_nat
+R2070:2072 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2062:2069 SLF.LibInt <> nat_to_Z def
+R2073:2080 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R2129:2136 SLF.LibInt <> nat_to_Z def
+R2140:2168 SLF.LibInt <> nat_to_Z def
+inst 2674:2684 <> le_int_inst
+R2688:2689 SLF.LibOrder <> Le class
+R2691:2693 SLF.LibInt <> ::Int_scope:'int' not
+R2698:2705 SLF.LibOrder <> Build_Le constr
+R2707:2710 Stdlib.ZArith.BinInt Z le def
+def 3084:3098 <> ltac_int_to_nat
+R3103:3103 Corelib.Numbers.BinNums <> Z ind
+binder 3101:3101 <> x:1
+R3108:3110 Corelib.Init.Datatypes <> nat ind
+R3123:3123 SLF.LibInt <> x:1 var
+R3134:3135 Corelib.Numbers.BinNums <> Z0 constr
+R3150:3153 Corelib.Numbers.BinNums <> Zpos constr
+R3160:3167 Stdlib.PArith.BinPos <> nat_of_P abbrev
+R3175:3178 Corelib.Numbers.BinNums <> Zneg constr
+R3251:3253 Corelib.Init.Datatypes <> nat ind
+R3251:3253 Corelib.Init.Datatypes <> nat ind
+R3273:3275 SLF.LibInt <> ::Int_scope:'int' not
+R3273:3275 SLF.LibInt <> ::Int_scope:'int' not
+R3343:3343 Corelib.Numbers.BinNums <> Z ind
+R3343:3343 Corelib.Numbers.BinNums <> Z ind
+R3366:3380 SLF.LibInt <> ltac_int_to_nat def
+R3298:3312 SLF.LibInt <> ltac_int_to_nat def
+prf 3910:3918 <> le_zarith
+R3924:3926 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3922:3923 SLF.LibOrder <> le meth
+R3927:3930 Stdlib.ZArith.BinInt Z le def
+R3975:3985 SLF.LibInt <> le_int_inst inst
+prf 3995:4003 <> lt_zarith
+R4009:4011 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4007:4008 SLF.LibOrder <> lt meth
+R4012:4015 Stdlib.ZArith.BinInt Z lt def
+R4060:4068 SLF.LibInt <> le_zarith thm
+R4060:4068 SLF.LibInt <> le_zarith thm
+R4060:4068 SLF.LibInt <> le_zarith thm
+R4080:4085 SLF.LibRelation <> strict def
+prf 4113:4121 <> ge_zarith
+R4127:4129 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4125:4126 SLF.LibOrder <> ge meth
+R4130:4133 Stdlib.ZArith.BinInt Z ge def
+R4178:4186 SLF.LibInt <> le_zarith thm
+R4178:4186 SLF.LibInt <> le_zarith thm
+R4178:4186 SLF.LibInt <> le_zarith thm
+R4198:4204 SLF.LibRelation <> inverse def
+prf 4232:4240 <> gt_zarith
+R4246:4248 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4244:4245 SLF.LibOrder <> gt meth
+R4249:4252 Stdlib.ZArith.BinInt Z gt def
+R4297:4305 SLF.LibInt <> le_zarith thm
+R4297:4305 SLF.LibInt <> le_zarith thm
+R4297:4305 SLF.LibInt <> le_zarith thm
+R4317:4322 SLF.LibRelation <> strict def
+R4325:4331 SLF.LibRelation <> inverse def
+R4376:4384 SLF.LibInt <> le_zarith thm
+R4386:4394 SLF.LibInt <> lt_zarith thm
+R4396:4404 SLF.LibInt <> ge_zarith thm
+R4406:4414 SLF.LibInt <> gt_zarith thm
+R4820:4824 Corelib.Init.Datatypes <> false constr
+R4970:4972 Corelib.Init.Datatypes <> nat ind
+R4970:4972 Corelib.Init.Datatypes <> nat ind
+R4995:4997 SLF.LibInt <> ::Int_scope:'int' not
+R4995:4997 SLF.LibInt <> ::Int_scope:'int' not
+R5010:5013 Corelib.Init.Datatypes <> true constr
+R4985:4988 Corelib.Init.Datatypes <> true constr
+R5193:5195 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5197:5200 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5193:5195 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5197:5200 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5228:5231 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R5233:5236 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R5228:5231 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R5233:5236 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R5263:5264 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R5263:5264 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R5291:5294 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5295:5299 Corelib.Init.Logic <> False ind
+R5291:5294 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5295:5299 Corelib.Init.Logic <> False ind
+R5321:5322 SLF.LibOrder <> le meth
+R5321:5322 SLF.LibOrder <> le meth
+R5357:5358 SLF.LibOrder <> ge meth
+R5357:5358 SLF.LibOrder <> ge meth
+R5393:5394 SLF.LibOrder <> lt meth
+R5393:5394 SLF.LibOrder <> lt meth
+R5429:5430 SLF.LibOrder <> gt meth
+R5429:5430 SLF.LibOrder <> gt meth
+R5466:5469 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5466:5469 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5498:5501 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R5498:5501 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R5530:5532 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R5530:5532 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R5561:5563 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>'_x not
+R5561:5563 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>'_x not
+R5592:5595 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R5592:5595 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R5626:5629 Corelib.Init.Peano <> ::nat_scope:x_'>='_x not
+R5626:5629 Corelib.Init.Peano <> ::nat_scope:x_'>='_x not
+R5660:5662 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5660:5662 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5693:5695 Corelib.Init.Peano <> ::nat_scope:x_'>'_x not
+R5693:5695 Corelib.Init.Peano <> ::nat_scope:x_'>'_x not
+R5737:5741 Corelib.Init.Datatypes <> false constr
+R5714:5717 Corelib.Init.Datatypes <> true constr
+R5681:5684 Corelib.Init.Datatypes <> true constr
+R5648:5651 Corelib.Init.Datatypes <> true constr
+R5614:5617 Corelib.Init.Datatypes <> true constr
+R5580:5583 Corelib.Init.Datatypes <> true constr
+R5549:5552 Corelib.Init.Datatypes <> true constr
+R5518:5521 Corelib.Init.Datatypes <> true constr
+R5486:5489 Corelib.Init.Datatypes <> true constr
+R5959:5962 Corelib.Init.Datatypes <> true constr
+R5959:5962 Corelib.Init.Datatypes <> true constr
+R5979:5983 Corelib.Init.Datatypes <> false constr
+R5979:5983 Corelib.Init.Datatypes <> false constr
+prf 6154:6171 <> istrue_isTrue_forw
+binder 6183:6183 <> P:3
+R6211:6216 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6194:6199 SLF.LibReflect <> istrue coe
+R6202:6207 SLF.LibReflect <> isTrue def
+R6209:6209 SLF.LibInt <> P:3 var
+R6217:6217 SLF.LibInt <> P:3 var
+R6324:6329 SLF.LibReflect <> istrue coe
+R6332:6337 SLF.LibReflect <> isTrue def
+R6324:6329 SLF.LibReflect <> istrue coe
+R6332:6337 SLF.LibReflect <> isTrue def
+R6412:6415 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6412:6415 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6448:6451 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6452:6456 Corelib.Init.Logic <> False ind
+R6448:6451 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6452:6456 Corelib.Init.Logic <> False ind
+R6622:6625 Corelib.Init.Datatypes <> true constr
+R6622:6625 Corelib.Init.Datatypes <> true constr
+R6682:6686 Corelib.Init.Datatypes <> false constr
+R6682:6686 Corelib.Init.Datatypes <> false constr
+R6498:6501 Corelib.Init.Datatypes <> true constr
+R6498:6501 Corelib.Init.Datatypes <> true constr
+R6548:6552 Corelib.Init.Datatypes <> false constr
+R6548:6552 Corelib.Init.Datatypes <> false constr
+R6515:6518 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6519:6523 Corelib.Init.Logic <> False ind
+R6515:6518 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6519:6523 Corelib.Init.Logic <> False ind
+R6532:6533 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R6363:6380 SLF.LibInt <> istrue_isTrue_forw thm
+prf 7153:7162 <> Z_of_nat_O
+R7178:7180 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7168:7175 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R7177:7177 Corelib.Init.Datatypes <> O constr
+prf 7222:7231 <> Z_of_nat_S
+binder 7242:7242 <> n:4
+R7261:7263 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7247:7254 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R7257:7257 Corelib.Init.Datatypes <> S constr
+R7259:7259 SLF.LibInt <> n:4 var
+R7264:7269 Stdlib.ZArith.BinInt Z succ def
+R7272:7279 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R7281:7281 SLF.LibInt <> n:4 var
+R7318:7335 Stdlib.ZArith.Znat <> Zpos_P_of_succ_nat thm
+R7318:7335 Stdlib.ZArith.Znat <> Zpos_P_of_succ_nat thm
+prf 7350:7363 <> Z_of_nat_plus1
+binder 7374:7374 <> n:5
+R7395:7397 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7379:7386 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R7390:7392 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R7393:7393 SLF.LibInt <> n:5 var
+R7398:7403 Stdlib.ZArith.BinInt Z succ def
+R7406:7413 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R7415:7415 SLF.LibInt <> n:5 var
+R7451:7460 SLF.LibInt <> Z_of_nat_S thm
+R7451:7460 SLF.LibInt <> Z_of_nat_S thm
+R7451:7460 SLF.LibInt <> Z_of_nat_S thm
+R7636:7655 SLF.LibInt <> nat_to_Z_eq_Z_of_nat thm
+R7657:7666 SLF.LibInt <> Z_of_nat_O thm
+R7668:7677 SLF.LibInt <> Z_of_nat_S thm
+R7679:7692 SLF.LibInt <> Z_of_nat_plus1 thm
+R8219:8222 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8219:8222 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8242:8246 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R8242:8246 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R8293:8296 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8293:8296 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8316:8318 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R8320:8323 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R8316:8318 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R8320:8323 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R8338:8345 SLF.LibAxioms <> prop_ext prfax
+R10764:10767 Corelib.Init.Datatypes <> true constr
+R10764:10767 Corelib.Init.Datatypes <> true constr
+prf 11309:11322 <> mult_2_eq_plus
+binder 11333:11333 <> x:6
+R11341:11343 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11337:11339 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R11340:11340 SLF.LibInt <> x:6 var
+R11345:11347 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11344:11344 SLF.LibInt <> x:6 var
+R11348:11348 SLF.LibInt <> x:6 var
+prf 11390:11403 <> mult_3_eq_plus
+binder 11414:11414 <> x:7
+R11422:11424 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11418:11420 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R11421:11421 SLF.LibInt <> x:7 var
+R11430:11432 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11426:11428 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11425:11425 SLF.LibInt <> x:7 var
+R11429:11429 SLF.LibInt <> x:7 var
+R11433:11433 SLF.LibInt <> x:7 var
+R11784:11786 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R11788:11791 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R11792:11794 Corelib.Init.Datatypes <> nat ind
+R11845:11847 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R11849:11852 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R11853:11855 SLF.LibInt <> ::Int_scope:'int' not
+R11906:11909 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R11911:11914 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R11915:11917 Corelib.Init.Datatypes <> nat ind
+R11968:11971 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R11973:11976 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R11977:11979 SLF.LibInt <> ::Int_scope:'int' not
+R12029:12034 SLF.LibReflect <> istrue coe
+R12037:12042 SLF.LibReflect <> isTrue def
+R12046:12048 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R12050:12053 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R12054:12056 Corelib.Init.Datatypes <> nat ind
+R12108:12113 SLF.LibReflect <> istrue coe
+R12116:12121 SLF.LibReflect <> isTrue def
+R12125:12127 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R12129:12132 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R12133:12135 SLF.LibInt <> ::Int_scope:'int' not
+R12187:12192 SLF.LibReflect <> istrue coe
+R12195:12200 SLF.LibReflect <> isTrue def
+R12204:12207 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R12209:12212 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R12213:12215 Corelib.Init.Datatypes <> nat ind
+R12267:12272 SLF.LibReflect <> istrue coe
+R12275:12280 SLF.LibReflect <> isTrue def
+R12284:12287 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R12289:12292 Corelib.Init.Logic <> ::type_scope:x_'<>'_x_':>'_x not
+R12293:12295 SLF.LibInt <> ::Int_scope:'int' not
+R12349:12352 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R12410:12413 Corelib.Init.Peano <> ::nat_scope:x_'>='_x not
+R12471:12473 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R12531:12533 Corelib.Init.Peano <> ::nat_scope:x_'>'_x not
+R12591:12594 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R12650:12653 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R12709:12711 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R12767:12769 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>'_x not
+R12824:12825 SLF.LibOrder <> le meth
+R12827:12829 Corelib.Init.Datatypes <> nat ind
+R12886:12887 SLF.LibOrder <> lt meth
+R12889:12891 Corelib.Init.Datatypes <> nat ind
+R12948:12949 SLF.LibOrder <> ge meth
+R12951:12953 Corelib.Init.Datatypes <> nat ind
+R13010:13011 SLF.LibOrder <> gt meth
+R13013:13015 Corelib.Init.Datatypes <> nat ind
+R13072:13073 SLF.LibOrder <> le meth
+R13075:13077 SLF.LibInt <> ::Int_scope:'int' not
+R13134:13135 SLF.LibOrder <> lt meth
+R13137:13139 SLF.LibInt <> ::Int_scope:'int' not
+R13196:13197 SLF.LibOrder <> ge meth
+R13199:13201 SLF.LibInt <> ::Int_scope:'int' not
+R13258:13259 SLF.LibOrder <> gt meth
+R13261:13263 SLF.LibInt <> ::Int_scope:'int' not
+R13319:13320 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13322:13323 SLF.LibOrder <> le meth
+R13325:13327 SLF.LibInt <> ::Int_scope:'int' not
+R13346:13348 Corelib.Init.Logic <> not def
+R13395:13396 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13398:13399 SLF.LibOrder <> lt meth
+R13401:13403 SLF.LibInt <> ::Int_scope:'int' not
+R13422:13424 Corelib.Init.Logic <> not def
+R13471:13472 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13474:13475 SLF.LibOrder <> ge meth
+R13477:13479 SLF.LibInt <> ::Int_scope:'int' not
+R13498:13500 Corelib.Init.Logic <> not def
+R13547:13548 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13550:13551 SLF.LibOrder <> gt meth
+R13553:13555 SLF.LibInt <> ::Int_scope:'int' not
+R13574:13576 Corelib.Init.Logic <> not def
+R13623:13624 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13626:13627 Corelib.Init.Logic <> eq ind
+R13629:13631 SLF.LibInt <> ::Int_scope:'int' not
+R13648:13650 Corelib.Init.Logic <> not def
+R13710:13713 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13698:13699 SLF.LibOrder <> le meth
+R13701:13703 SLF.LibInt <> ::Int_scope:'int' not
+R13714:13718 Corelib.Init.Logic <> False ind
+R13781:13784 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13769:13770 SLF.LibOrder <> lt meth
+R13772:13774 SLF.LibInt <> ::Int_scope:'int' not
+R13785:13789 Corelib.Init.Logic <> False ind
+R13852:13855 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13840:13841 SLF.LibOrder <> ge meth
+R13843:13845 SLF.LibInt <> ::Int_scope:'int' not
+R13856:13860 Corelib.Init.Logic <> False ind
+R13923:13926 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13911:13912 SLF.LibOrder <> gt meth
+R13914:13916 SLF.LibInt <> ::Int_scope:'int' not
+R13927:13931 Corelib.Init.Logic <> False ind
+R13992:13995 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13982:13983 Corelib.Init.Logic <> eq ind
+R13985:13987 SLF.LibInt <> ::Int_scope:'int' not
+R13996:14000 Corelib.Init.Logic <> False ind
+R14050:14051 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14053:14054 SLF.LibOrder <> le meth
+R14056:14058 Corelib.Init.Datatypes <> nat ind
+R14077:14079 Corelib.Init.Logic <> not def
+R14126:14127 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14129:14130 SLF.LibOrder <> lt meth
+R14132:14134 Corelib.Init.Datatypes <> nat ind
+R14153:14155 Corelib.Init.Logic <> not def
+R14202:14203 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14205:14206 SLF.LibOrder <> ge meth
+R14208:14210 Corelib.Init.Datatypes <> nat ind
+R14229:14231 Corelib.Init.Logic <> not def
+R14278:14279 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14281:14282 SLF.LibOrder <> gt meth
+R14284:14286 Corelib.Init.Datatypes <> nat ind
+R14305:14307 Corelib.Init.Logic <> not def
+R14354:14355 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14357:14358 Corelib.Init.Logic <> eq ind
+R14360:14362 Corelib.Init.Datatypes <> nat ind
+R14379:14381 Corelib.Init.Logic <> not def
+R14441:14444 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14429:14430 SLF.LibOrder <> le meth
+R14432:14434 Corelib.Init.Datatypes <> nat ind
+R14445:14449 Corelib.Init.Logic <> False ind
+R14512:14515 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14500:14501 SLF.LibOrder <> lt meth
+R14503:14505 Corelib.Init.Datatypes <> nat ind
+R14516:14520 Corelib.Init.Logic <> False ind
+R14583:14586 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14571:14572 SLF.LibOrder <> ge meth
+R14574:14576 Corelib.Init.Datatypes <> nat ind
+R14587:14591 Corelib.Init.Logic <> False ind
+R14654:14657 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14642:14643 SLF.LibOrder <> gt meth
+R14645:14647 Corelib.Init.Datatypes <> nat ind
+R14658:14662 Corelib.Init.Logic <> False ind
+R14723:14726 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14713:14714 Corelib.Init.Logic <> eq ind
+R14716:14718 Corelib.Init.Datatypes <> nat ind
+R14727:14731 Corelib.Init.Logic <> False ind
+prf 16345:16355 <> plus_zero_r
+binder 16366:16366 <> n:8
+R16376:16378 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16372:16374 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R16371:16371 SLF.LibInt <> n:8 var
+R16379:16379 SLF.LibInt <> n:8 var
+prf 16413:16423 <> plus_zero_l
+binder 16434:16434 <> n:9
+R16444:16446 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16440:16442 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R16443:16443 SLF.LibInt <> n:9 var
+R16447:16447 SLF.LibInt <> n:9 var
+prf 16481:16492 <> minus_zero_r
+binder 16503:16503 <> n:10
+R16513:16515 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16509:16511 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R16508:16508 SLF.LibInt <> n:10 var
+R16516:16516 SLF.LibInt <> n:10 var
+prf 16550:16561 <> minus_zero_l
+binder 16572:16572 <> n:11
+R16582:16585 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16588:16588 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16578:16580 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R16581:16581 SLF.LibInt <> n:11 var
+R16586:16586 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R16587:16587 SLF.LibInt <> n:11 var
+prf 16622:16632 <> mult_zero_l
+binder 16643:16643 <> n:12
+R16653:16655 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16649:16651 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R16652:16652 SLF.LibInt <> n:12 var
+prf 16690:16700 <> mult_zero_r
+binder 16711:16711 <> n:13
+R16721:16723 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16717:16719 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R16716:16716 SLF.LibInt <> n:13 var
+prf 16758:16767 <> mult_one_l
+binder 16778:16778 <> n:14
+R16788:16790 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16784:16786 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R16787:16787 SLF.LibInt <> n:14 var
+R16791:16791 SLF.LibInt <> n:14 var
+prf 16825:16834 <> mult_one_r
+binder 16845:16845 <> n:15
+R16855:16857 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16851:16853 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R16850:16850 SLF.LibInt <> n:15 var
+R16858:16858 SLF.LibInt <> n:15 var
+prf 16892:16901 <> minus_self
+binder 16912:16912 <> n:16
+R16922:16924 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16918:16920 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R16917:16917 SLF.LibInt <> n:16 var
+R16921:16921 SLF.LibInt <> n:16 var
+prf 16959:16978 <> one_plus_minus_one_r
+binder 16989:16989 <> n:17
+R17005:17007 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16995:16998 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17004:17004 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17000:17002 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R16999:16999 SLF.LibInt <> n:17 var
+R17008:17008 SLF.LibInt <> n:17 var
+prf 17042:17061 <> plus_one_minus_one_l
+binder 17072:17072 <> n:18
+R17088:17090 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17077:17077 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17083:17086 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17079:17081 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17078:17078 SLF.LibInt <> n:18 var
+R17091:17091 SLF.LibInt <> n:18 var
+prf 17125:17144 <> one_plus_minus_one_l
+binder 17155:17155 <> n:19
+R17171:17173 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17160:17160 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17166:17169 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17162:17164 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R17165:17165 SLF.LibInt <> n:19 var
+R17174:17174 SLF.LibInt <> n:19 var
+R17498:17508 SLF.LibInt <> plus_zero_r thm
+R17510:17520 SLF.LibInt <> plus_zero_l thm
+R17522:17533 SLF.LibInt <> minus_zero_r thm
+R17535:17546 SLF.LibInt <> minus_zero_l thm
+R17550:17560 SLF.LibInt <> mult_zero_l thm
+R17562:17572 SLF.LibInt <> mult_zero_r thm
+R17574:17583 SLF.LibInt <> mult_one_l thm
+R17585:17594 SLF.LibInt <> mult_one_r thm
+R17598:17607 SLF.LibInt <> minus_self thm
+R17609:17628 SLF.LibInt <> one_plus_minus_one_r thm
+R17630:17649 SLF.LibInt <> plus_one_minus_one_l thm
+R17653:17672 SLF.LibInt <> one_plus_minus_one_l thm
+prf 18908:18923 <> eq_nat_of_eq_int
+R18939:18941 Corelib.Init.Datatypes <> nat ind
+binder 18935:18935 <> n:20
+binder 18937:18937 <> m:21
+R18964:18969 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18947:18947 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18953:18957 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18963:18963 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18950:18952 SLF.LibInt <> ::Int_scope:'int' not
+R18948:18948 SLF.LibInt <> n:20 var
+R18960:18962 SLF.LibInt <> ::Int_scope:'int' not
+R18958:18958 SLF.LibInt <> m:21 var
+R18971:18973 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R18975:18978 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R18979:18981 Corelib.Init.Datatypes <> nat ind
+R18970:18970 SLF.LibInt <> n:20 var
+R18974:18974 SLF.LibInt <> m:21 var
+prf 19015:19032 <> neq_nat_of_neq_int
+R19048:19050 Corelib.Init.Datatypes <> nat ind
+binder 19044:19044 <> n:22
+binder 19046:19046 <> m:23
+R19074:19079 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19056:19056 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19062:19067 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19073:19073 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19059:19061 SLF.LibInt <> ::Int_scope:'int' not
+R19057:19057 SLF.LibInt <> n:22 var
+R19070:19072 SLF.LibInt <> ::Int_scope:'int' not
+R19068:19068 SLF.LibInt <> m:23 var
+R19082:19085 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19081:19081 SLF.LibInt <> n:22 var
+R19086:19086 SLF.LibInt <> m:23 var
+prf 19125:19140 <> eq_int_of_eq_nat
+R19156:19158 Corelib.Init.Datatypes <> nat ind
+binder 19152:19152 <> n:24
+binder 19154:19154 <> m:25
+R19176:19181 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19165:19167 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R19169:19172 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R19173:19175 Corelib.Init.Datatypes <> nat ind
+R19164:19164 SLF.LibInt <> n:24 var
+R19168:19168 SLF.LibInt <> m:25 var
+R19182:19182 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19188:19192 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19198:19198 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19185:19187 SLF.LibInt <> ::Int_scope:'int' not
+R19183:19183 SLF.LibInt <> n:24 var
+R19195:19197 SLF.LibInt <> ::Int_scope:'int' not
+R19193:19193 SLF.LibInt <> m:25 var
+prf 19232:19249 <> neq_int_of_neq_nat
+R19265:19267 Corelib.Init.Datatypes <> nat ind
+binder 19261:19261 <> n:26
+binder 19263:19263 <> m:27
+R19285:19290 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19275:19278 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19274:19274 SLF.LibInt <> n:26 var
+R19279:19279 SLF.LibInt <> m:27 var
+R19291:19291 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19297:19302 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19308:19308 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19294:19296 SLF.LibInt <> ::Int_scope:'int' not
+R19292:19292 SLF.LibInt <> n:26 var
+R19305:19307 SLF.LibInt <> ::Int_scope:'int' not
+R19303:19303 SLF.LibInt <> m:27 var
+prf 19546:19561 <> le_nat_of_le_int
+R19577:19579 Corelib.Init.Datatypes <> nat ind
+binder 19573:19573 <> n:28
+binder 19575:19575 <> m:29
+R19603:19609 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19616:19616 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19585:19585 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19591:19596 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19602:19602 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19588:19590 SLF.LibInt <> ::Int_scope:'int' not
+R19586:19586 SLF.LibInt <> n:28 var
+R19599:19601 SLF.LibInt <> ::Int_scope:'int' not
+R19597:19597 SLF.LibInt <> m:29 var
+R19611:19614 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19610:19610 SLF.LibInt <> n:28 var
+R19615:19615 SLF.LibInt <> m:29 var
+prf 19650:19665 <> le_int_of_le_nat
+R19681:19683 Corelib.Init.Datatypes <> nat ind
+binder 19677:19677 <> n:30
+binder 19679:19679 <> m:31
+R19689:19689 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19696:19702 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19691:19694 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19690:19690 SLF.LibInt <> n:30 var
+R19695:19695 SLF.LibInt <> m:31 var
+R19703:19703 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19709:19714 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19720:19720 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R19706:19708 SLF.LibInt <> ::Int_scope:'int' not
+R19704:19704 SLF.LibInt <> n:30 var
+R19717:19719 SLF.LibInt <> ::Int_scope:'int' not
+R19715:19715 SLF.LibInt <> m:31 var
+prf 19754:19769 <> lt_nat_of_lt_int
+R19785:19787 Corelib.Init.Datatypes <> nat ind
+binder 19781:19781 <> n:32
+binder 19783:19783 <> m:33
+R19810:19816 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19822:19822 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19793:19793 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19799:19803 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19809:19809 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19796:19798 SLF.LibInt <> ::Int_scope:'int' not
+R19794:19794 SLF.LibInt <> n:32 var
+R19806:19808 SLF.LibInt <> ::Int_scope:'int' not
+R19804:19804 SLF.LibInt <> m:33 var
+R19818:19820 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19817:19817 SLF.LibInt <> n:32 var
+R19821:19821 SLF.LibInt <> m:33 var
+prf 19856:19871 <> lt_int_of_lt_nat
+R19887:19889 Corelib.Init.Datatypes <> nat ind
+binder 19883:19883 <> n:34
+binder 19885:19885 <> m:35
+R19895:19895 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19901:19907 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19897:19899 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19896:19896 SLF.LibInt <> n:34 var
+R19900:19900 SLF.LibInt <> m:35 var
+R19908:19908 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19914:19918 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19924:19924 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R19911:19913 SLF.LibInt <> ::Int_scope:'int' not
+R19909:19909 SLF.LibInt <> n:34 var
+R19921:19923 SLF.LibInt <> ::Int_scope:'int' not
+R19919:19919 SLF.LibInt <> m:35 var
+prf 19958:19973 <> ge_nat_of_ge_int
+R19989:19991 Corelib.Init.Datatypes <> nat ind
+binder 19985:19985 <> n:36
+binder 19987:19987 <> m:37
+R20015:20021 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20028:20028 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19997:19997 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20003:20008 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20014:20014 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20000:20002 SLF.LibInt <> ::Int_scope:'int' not
+R19998:19998 SLF.LibInt <> n:36 var
+R20011:20013 SLF.LibInt <> ::Int_scope:'int' not
+R20009:20009 SLF.LibInt <> m:37 var
+R20023:20026 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20022:20022 SLF.LibInt <> n:36 var
+R20027:20027 SLF.LibInt <> m:37 var
+prf 20062:20077 <> ge_int_of_ge_nat
+R20093:20095 Corelib.Init.Datatypes <> nat ind
+binder 20089:20089 <> n:38
+binder 20091:20091 <> m:39
+R20101:20101 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20108:20114 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20103:20106 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20102:20102 SLF.LibInt <> n:38 var
+R20107:20107 SLF.LibInt <> m:39 var
+R20115:20115 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20121:20126 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20132:20132 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R20118:20120 SLF.LibInt <> ::Int_scope:'int' not
+R20116:20116 SLF.LibInt <> n:38 var
+R20129:20131 SLF.LibInt <> ::Int_scope:'int' not
+R20127:20127 SLF.LibInt <> m:39 var
+prf 20166:20181 <> gt_nat_of_gt_int
+R20197:20199 Corelib.Init.Datatypes <> nat ind
+binder 20193:20193 <> n:40
+binder 20195:20195 <> m:41
+R20222:20228 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20234:20234 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20205:20205 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20211:20215 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20221:20221 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20208:20210 SLF.LibInt <> ::Int_scope:'int' not
+R20206:20206 SLF.LibInt <> n:40 var
+R20218:20220 SLF.LibInt <> ::Int_scope:'int' not
+R20216:20216 SLF.LibInt <> m:41 var
+R20230:20232 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20229:20229 SLF.LibInt <> n:40 var
+R20233:20233 SLF.LibInt <> m:41 var
+prf 20268:20283 <> gt_int_of_gt_nat
+R20299:20301 Corelib.Init.Datatypes <> nat ind
+binder 20295:20295 <> n:42
+binder 20297:20297 <> m:43
+R20307:20307 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20313:20319 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20309:20311 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20308:20308 SLF.LibInt <> n:42 var
+R20312:20312 SLF.LibInt <> m:43 var
+R20320:20320 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20326:20330 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20336:20336 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R20323:20325 SLF.LibInt <> ::Int_scope:'int' not
+R20321:20321 SLF.LibInt <> n:42 var
+R20333:20335 SLF.LibInt <> ::Int_scope:'int' not
+R20331:20331 SLF.LibInt <> m:43 var
+prf 20572:20591 <> plus_nat_eq_plus_int
+R20607:20609 Corelib.Init.Datatypes <> nat ind
+binder 20603:20603 <> n:44
+binder 20605:20605 <> m:45
+R20624:20626 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R20644:20647 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R20648:20650 SLF.LibInt <> ::Int_scope:'int' not
+R20617:20617 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20616:20616 SLF.LibInt <> n:44 var
+R20618:20618 SLF.LibInt <> m:45 var
+R20627:20627 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20633:20637 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20643:20643 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20630:20632 SLF.LibInt <> ::Int_scope:'int' not
+R20628:20628 SLF.LibInt <> n:44 var
+R20640:20642 SLF.LibInt <> ::Int_scope:'int' not
+R20638:20638 SLF.LibInt <> m:45 var
+R20680:20687 SLF.LibInt <> nat_to_Z def
+R20707:20714 SLF.LibInt <> nat_to_Z def
+R20724:20736 Stdlib.ZArith.Znat Nat2Z inj_add thm
+R20724:20736 Stdlib.ZArith.Znat Nat2Z inj_add thm
+R20680:20687 SLF.LibInt <> nat_to_Z def
+prf 20751:20772 <> minus_nat_eq_minus_int
+R20788:20790 Corelib.Init.Datatypes <> nat ind
+binder 20784:20784 <> n:46
+binder 20786:20786 <> m:47
+R20808:20813 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20798:20801 Corelib.Init.Peano <> ::nat_scope:x_'>='_x not
+R20797:20797 SLF.LibInt <> n:46 var
+R20802:20802 SLF.LibInt <> m:47 var
+R20823:20825 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R20843:20846 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R20847:20849 SLF.LibInt <> ::Int_scope:'int' not
+R20816:20816 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R20815:20815 SLF.LibInt <> n:46 var
+R20817:20817 SLF.LibInt <> m:47 var
+R20826:20826 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20832:20836 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20842:20842 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R20829:20831 SLF.LibInt <> ::Int_scope:'int' not
+R20827:20827 SLF.LibInt <> n:46 var
+R20839:20841 SLF.LibInt <> ::Int_scope:'int' not
+R20837:20837 SLF.LibInt <> m:47 var
+R20879:20886 SLF.LibInt <> nat_to_Z def
+R20906:20913 SLF.LibInt <> nat_to_Z def
+R20923:20935 Stdlib.ZArith.Znat Nat2Z inj_sub thm
+R20923:20935 Stdlib.ZArith.Znat Nat2Z inj_sub thm
+R20879:20886 SLF.LibInt <> nat_to_Z def
+R21209:21228 SLF.LibInt <> plus_nat_eq_plus_int thm
+prf 21435:21448 <> antisym_le_int
+R21454:21460 SLF.LibRelation <> antisym def
+R21463:21464 SLF.LibOrder <> le meth
+R21470:21472 SLF.LibInt <> ::Int_scope:'int' not
+R21727:21735 Stdlib.ZArith.BinInt Z abs_nat def
+not 21716:21716 <> :::'abs'
+R21769:21773 Stdlib.ZArith.BinInt Z abs def
+R21807:21815 Stdlib.ZArith.BinInt Z abs_nat def
+prf 21839:21845 <> abs_nat
+R21859:21861 Corelib.Init.Datatypes <> nat ind
+binder 21857:21857 <> n:48
+R21872:21874 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21867:21871 SLF.LibInt <> :::'abs' not
+R21871:21871 SLF.LibInt <> n:48 var
+R21875:21875 SLF.LibInt <> n:48 var
+R21897:21913 Stdlib.ZArith.Zabs <> Zabs_nat_Z_of_nat abbrev
+R21897:21913 Stdlib.ZArith.Zabs <> Zabs_nat_Z_of_nat abbrev
+prf 21928:21937 <> abs_nonneg
+R21951:21953 SLF.LibInt <> ::Int_scope:'int' not
+binder 21949:21949 <> x:49
+R21965:21970 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21960:21963 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R21959:21959 SLF.LibInt <> x:49 var
+R21976:21978 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R21980:21983 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R21984:21986 SLF.LibInt <> ::Int_scope:'int' not
+R21971:21975 SLF.LibInt <> :::'abs' not
+R21975:21975 SLF.LibInt <> x:49 var
+R21979:21979 SLF.LibInt <> x:49 var
+R22020:22031 Stdlib.ZArith.Zabs <> inj_Zabs_nat abbrev
+R22020:22031 Stdlib.ZArith.Zabs <> inj_Zabs_nat abbrev
+R22020:22031 Stdlib.ZArith.Zabs <> inj_Zabs_nat abbrev
+R22044:22051 Stdlib.ZArith.BinInt Z abs_eq thm
+R22044:22051 Stdlib.ZArith.BinInt Z abs_eq thm
+R22044:22051 Stdlib.ZArith.BinInt Z abs_eq thm
+R22044:22051 Stdlib.ZArith.BinInt Z abs_eq thm
+prf 22078:22090 <> abs_eq_nat_eq
+R22104:22106 SLF.LibInt <> ::Int_scope:'int' not
+binder 22102:22102 <> x:50
+R22112:22114 Corelib.Init.Datatypes <> nat ind
+binder 22110:22110 <> y:51
+R22126:22131 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22121:22124 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R22120:22120 SLF.LibInt <> x:50 var
+R22132:22132 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22149:22153 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22175:22175 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22138:22140 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R22142:22145 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R22146:22148 Corelib.Init.Datatypes <> nat ind
+R22133:22137 SLF.LibInt <> :::'abs' not
+R22137:22137 SLF.LibInt <> x:50 var
+R22141:22141 SLF.LibInt <> y:51 var
+R22155:22157 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R22168:22171 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R22172:22174 SLF.LibInt <> ::Int_scope:'int' not
+R22154:22154 SLF.LibInt <> x:50 var
+R22158:22165 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R22167:22167 SLF.LibInt <> y:51 var
+R22237:22251 Stdlib.ZArith.Znat Zabs2Nat id_abs thm
+R22254:22261 Stdlib.ZArith.BinInt Z abs_eq thm
+R22237:22251 Stdlib.ZArith.Znat Zabs2Nat id_abs thm
+R22237:22251 Stdlib.ZArith.Znat Zabs2Nat id_abs thm
+R22254:22261 Stdlib.ZArith.BinInt Z abs_eq thm
+R22254:22261 Stdlib.ZArith.BinInt Z abs_eq thm
+R22254:22261 Stdlib.ZArith.BinInt Z abs_eq thm
+R22292:22302 Stdlib.ZArith.Znat Zabs2Nat id thm
+R22292:22302 Stdlib.ZArith.Znat Zabs2Nat id thm
+prf 22319:22328 <> lt_abs_abs
+R22346:22348 SLF.LibInt <> ::Int_scope:'int' not
+binder 22340:22340 <> n:52
+binder 22342:22342 <> m:53
+R22354:22354 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22361:22367 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22356:22359 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R22360:22360 SLF.LibInt <> n:52 var
+R22368:22368 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22374:22381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22395:22395 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22370:22372 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R22369:22369 SLF.LibInt <> n:52 var
+R22373:22373 SLF.LibInt <> m:53 var
+R22387:22389 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R22382:22386 SLF.LibInt <> :::'abs' not
+R22386:22386 SLF.LibInt <> n:52 var
+R22390:22394 SLF.LibInt <> :::'abs' not
+R22394:22394 SLF.LibInt <> m:53 var
+R22446:22456 Stdlib.ZArith.Zabs <> Zabs_nat_lt thm
+R22446:22456 Stdlib.ZArith.Zabs <> Zabs_nat_lt thm
+prf 22477:22486 <> abs_to_int
+R22502:22504 SLF.LibInt <> ::Int_scope:'int' not
+binder 22498:22498 <> n:54
+R22516:22521 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22511:22514 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R22515:22515 SLF.LibInt <> n:54 var
+R22538:22540 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22522:22529 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R22532:22536 SLF.LibInt <> :::'abs' not
+R22536:22536 SLF.LibInt <> n:54 var
+R22541:22541 SLF.LibInt <> n:54 var
+R22574:22583 SLF.LibInt <> abs_nonneg thm
+R22574:22583 SLF.LibInt <> abs_nonneg thm
+prf 22598:22610 <> abs_le_nat_le
+R22624:22626 SLF.LibInt <> ::Int_scope:'int' not
+binder 22622:22622 <> x:55
+R22632:22634 Corelib.Init.Datatypes <> nat ind
+binder 22630:22630 <> y:56
+R22640:22640 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22647:22653 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22642:22645 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R22646:22646 SLF.LibInt <> x:55 var
+R22654:22654 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22665:22668 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22660:22663 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R22655:22659 SLF.LibInt <> :::'abs' not
+R22659:22659 SLF.LibInt <> x:55 var
+R22664:22664 SLF.LibInt <> y:56 var
+R22671:22674 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R22670:22670 SLF.LibInt <> x:55 var
+R22675:22675 SLF.LibInt <> y:56 var
+R22730:22732 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22743:22743 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22733:22742 SLF.LibInt <> abs_to_int thm
+R22730:22732 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22743:22743 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22733:22742 SLF.LibInt <> abs_to_int thm
+R22773:22775 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22786:22786 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22776:22785 SLF.LibInt <> abs_to_int thm
+R22773:22775 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22786:22786 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22776:22785 SLF.LibInt <> abs_to_int thm
+prf 22816:22828 <> abs_ge_nat_ge
+R22842:22844 SLF.LibInt <> ::Int_scope:'int' not
+binder 22840:22840 <> x:57
+R22850:22852 Corelib.Init.Datatypes <> nat ind
+binder 22848:22848 <> y:58
+R22858:22858 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22865:22871 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22860:22863 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R22864:22864 SLF.LibInt <> x:57 var
+R22872:22872 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22883:22886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22878:22881 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R22873:22877 SLF.LibInt <> :::'abs' not
+R22877:22877 SLF.LibInt <> x:57 var
+R22882:22882 SLF.LibInt <> y:58 var
+R22889:22892 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R22888:22888 SLF.LibInt <> x:57 var
+R22893:22893 SLF.LibInt <> y:58 var
+R22949:22951 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22962:22962 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22952:22961 SLF.LibInt <> abs_to_int thm
+R22949:22951 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22962:22962 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22952:22961 SLF.LibInt <> abs_to_int thm
+R22992:22994 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R23005:23005 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22995:23004 SLF.LibInt <> abs_to_int thm
+R22992:22994 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R23005:23005 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R22995:23004 SLF.LibInt <> abs_to_int thm
+prf 23283:23287 <> abs_0
+R23296:23298 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23304:23307 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23308:23310 Corelib.Init.Datatypes <> nat ind
+R23291:23295 SLF.LibInt <> :::'abs' not
+prf 23351:23355 <> abs_1
+R23364:23366 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23372:23375 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23376:23378 Corelib.Init.Datatypes <> nat ind
+R23359:23363 SLF.LibInt <> :::'abs' not
+prf 23419:23426 <> abs_plus
+R23442:23444 SLF.LibInt <> ::Int_scope:'int' not
+binder 23438:23438 <> x:59
+binder 23440:23440 <> y:60
+R23450:23450 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23457:23463 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23452:23455 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R23451:23451 SLF.LibInt <> x:59 var
+R23464:23464 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23471:23477 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23466:23469 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R23465:23465 SLF.LibInt <> y:60 var
+R23489:23491 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23511:23514 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23515:23517 Corelib.Init.Datatypes <> nat ind
+R23478:23488 SLF.LibInt <> :::'abs' not
+R23484:23486 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23483:23483 SLF.LibInt <> x:59 var
+R23487:23487 SLF.LibInt <> y:60 var
+R23498:23500 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R23493:23497 SLF.LibInt <> :::'abs' not
+R23497:23497 SLF.LibInt <> x:59 var
+R23501:23505 SLF.LibInt <> :::'abs' not
+R23505:23505 SLF.LibInt <> y:60 var
+R23548:23563 Stdlib.ZArith.Znat Zabs2Nat inj_add thm
+R23548:23563 Stdlib.ZArith.Znat Zabs2Nat inj_add thm
+prf 23584:23592 <> abs_minus
+R23608:23610 SLF.LibInt <> ::Int_scope:'int' not
+binder 23604:23604 <> x:61
+binder 23606:23606 <> y:62
+R23616:23616 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23623:23629 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23618:23621 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R23617:23617 SLF.LibInt <> x:61 var
+R23622:23622 SLF.LibInt <> y:62 var
+R23630:23630 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23637:23643 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23632:23635 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R23631:23631 SLF.LibInt <> y:62 var
+R23655:23657 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23677:23680 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R23681:23683 Corelib.Init.Datatypes <> nat ind
+R23644:23654 SLF.LibInt <> :::'abs' not
+R23650:23652 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R23649:23649 SLF.LibInt <> x:61 var
+R23653:23653 SLF.LibInt <> y:62 var
+R23664:23666 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R23659:23663 SLF.LibInt <> :::'abs' not
+R23663:23663 SLF.LibInt <> x:61 var
+R23667:23671 SLF.LibInt <> :::'abs' not
+R23671:23671 SLF.LibInt <> y:62 var
+R23714:23729 Stdlib.ZArith.Znat Zabs2Nat inj_sub thm
+R23714:23729 Stdlib.ZArith.Znat Zabs2Nat inj_sub thm
+prf 23750:23768 <> abs_nat_plus_nonneg
+R23782:23784 Corelib.Init.Datatypes <> nat ind
+binder 23780:23780 <> n:63
+R23790:23792 SLF.LibInt <> ::Int_scope:'int' not
+binder 23788:23788 <> x:64
+R23804:23808 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23799:23802 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R23798:23798 SLF.LibInt <> x:64 var
+R23822:23824 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23809:23821 SLF.LibInt <> :::'abs' not
+R23815:23817 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23814:23814 SLF.LibInt <> n:63 var
+R23818:23818 SLF.LibInt <> x:64 var
+R23827:23829 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R23826:23826 SLF.LibInt <> n:63 var
+R23830:23834 SLF.LibInt <> :::'abs' not
+R23834:23834 SLF.LibInt <> x:64 var
+R23874:23889 SLF.LibInt <> eq_nat_of_eq_int thm
+R23874:23889 SLF.LibInt <> eq_nat_of_eq_int thm
+R23902:23921 SLF.LibInt <> plus_nat_eq_plus_int thm
+R23902:23921 SLF.LibInt <> plus_nat_eq_plus_int thm
+R23902:23921 SLF.LibInt <> plus_nat_eq_plus_int thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+R23940:23949 SLF.LibInt <> abs_nonneg thm
+prf 23980:23995 <> abs_gt_minus_nat
+R24009:24011 Corelib.Init.Datatypes <> nat ind
+binder 24007:24007 <> n:65
+R24017:24019 SLF.LibInt <> ::Int_scope:'int' not
+binder 24015:24015 <> x:66
+R24035:24039 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24027:24030 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R24026:24026 SLF.LibInt <> x:66 var
+R24031:24031 SLF.LibInt <> n:65 var
+R24053:24055 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24040:24052 SLF.LibInt <> :::'abs' not
+R24046:24048 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R24045:24045 SLF.LibInt <> x:66 var
+R24049:24049 SLF.LibInt <> n:65 var
+R24062:24064 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R24057:24061 SLF.LibInt <> :::'abs' not
+R24061:24061 SLF.LibInt <> x:66 var
+R24065:24065 SLF.LibInt <> n:65 var
+R24105:24120 SLF.LibInt <> eq_nat_of_eq_int thm
+R24105:24120 SLF.LibInt <> eq_nat_of_eq_int thm
+R24133:24154 SLF.LibInt <> minus_nat_eq_minus_int thm
+R24133:24154 SLF.LibInt <> minus_nat_eq_minus_int thm
+R24133:24154 SLF.LibInt <> minus_nat_eq_minus_int thm
+R24133:24154 SLF.LibInt <> minus_nat_eq_minus_int thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24173:24182 SLF.LibInt <> abs_nonneg thm
+R24210:24225 SLF.LibInt <> ge_nat_of_ge_int thm
+R24210:24225 SLF.LibInt <> ge_nat_of_ge_int thm
+R24236:24245 SLF.LibInt <> abs_nonneg thm
+R24236:24245 SLF.LibInt <> abs_nonneg thm
+R24236:24245 SLF.LibInt <> abs_nonneg thm
+R24236:24245 SLF.LibInt <> abs_nonneg thm
+prf 24266:24289 <> succ_abs_eq_abs_one_plus
+R24303:24305 SLF.LibInt <> ::Int_scope:'int' not
+binder 24301:24301 <> x:67
+R24317:24322 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24312:24315 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R24311:24311 SLF.LibInt <> x:67 var
+R24332:24334 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R24346:24349 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R24350:24352 Corelib.Init.Datatypes <> nat ind
+R24323:24323 Corelib.Init.Datatypes <> S constr
+R24326:24330 SLF.LibInt <> :::'abs' not
+R24330:24330 SLF.LibInt <> x:67 var
+R24335:24345 SLF.LibInt <> :::'abs' not
+R24341:24343 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R24344:24344 SLF.LibInt <> x:67 var
+R24400:24416 SLF.LibNat <> measure_induction thm
+R24420:24422 SLF.LibInt <> :::'abs' not
+R24400:24416 SLF.LibNat <> measure_induction thm
+R24420:24422 SLF.LibInt <> :::'abs' not
+R24465:24478 Stdlib.ZArith.Zabs <> Zabs_nat_Zsucc abbrev
+R24465:24478 Stdlib.ZArith.Zabs <> Zabs_nat_Zsucc abbrev
+R24465:24478 Stdlib.ZArith.Zabs <> Zabs_nat_Zsucc abbrev
+R24465:24478 Stdlib.ZArith.Zabs <> Zabs_nat_Zsucc abbrev
+prf 24514:24538 <> abs_eq_succ_abs_minus_one
+R24552:24554 SLF.LibInt <> ::Int_scope:'int' not
+binder 24550:24550 <> x:68
+R24565:24570 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24561:24563 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R24560:24560 SLF.LibInt <> x:68 var
+R24576:24578 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R24594:24597 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R24598:24600 Corelib.Init.Datatypes <> nat ind
+R24571:24575 SLF.LibInt <> :::'abs' not
+R24575:24575 SLF.LibInt <> x:68 var
+R24579:24579 Corelib.Init.Datatypes <> S constr
+R24582:24592 SLF.LibInt <> :::'abs' not
+R24588:24590 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R24587:24587 SLF.LibInt <> x:68 var
+R24632:24647 SLF.LibInt <> eq_nat_of_eq_int thm
+R24632:24647 SLF.LibInt <> eq_nat_of_eq_int thm
+R24660:24669 SLF.LibInt <> abs_nonneg thm
+R24660:24669 SLF.LibInt <> abs_nonneg thm
+R24660:24669 SLF.LibInt <> abs_nonneg thm
+R24660:24669 SLF.LibInt <> abs_nonneg thm
+R24926:24932 SLF.LibInt <> abs_nat thm
+R24934:24938 SLF.LibInt <> abs_0 thm
+R24940:24944 SLF.LibInt <> abs_1 thm
+R24946:24953 SLF.LibInt <> abs_plus thm
+R24955:24964 SLF.LibInt <> abs_nonneg thm
+R25392:25399 Stdlib.ZArith.BinInt Z to_nat def
+not 25378:25378 <> :::'to_nat'
+prf 25422:25431 <> to_nat_nat
+R25445:25447 Corelib.Init.Datatypes <> nat ind
+binder 25443:25443 <> n:69
+R25461:25463 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25453:25460 SLF.LibInt <> :::'to_nat' not
+R25460:25460 SLF.LibInt <> n:69 var
+R25464:25464 SLF.LibInt <> n:69 var
+R25486:25493 Stdlib.ZArith.Znat Nat2Z id thm
+R25486:25493 Stdlib.ZArith.Znat Nat2Z id thm
+prf 25508:25520 <> to_nat_nonneg
+R25534:25536 SLF.LibInt <> ::Int_scope:'int' not
+binder 25532:25532 <> x:70
+R25548:25553 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25543:25546 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R25542:25542 SLF.LibInt <> x:70 var
+R25562:25564 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25566:25569 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25570:25572 SLF.LibInt <> ::Int_scope:'int' not
+R25554:25561 SLF.LibInt <> :::'to_nat' not
+R25561:25561 SLF.LibInt <> x:70 var
+R25565:25565 SLF.LibInt <> x:70 var
+R25603:25610 Stdlib.ZArith.Znat Z2Nat id thm
+R25603:25610 Stdlib.ZArith.Znat Z2Nat id thm
+prf 25625:25634 <> to_nat_neg
+R25648:25650 SLF.LibInt <> ::Int_scope:'int' not
+binder 25646:25646 <> x:71
+R25662:25667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25657:25660 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R25656:25656 SLF.LibInt <> x:71 var
+R25676:25678 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25668:25675 SLF.LibInt <> :::'to_nat' not
+R25675:25675 SLF.LibInt <> x:71 var
+R25743:25745 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25736:25740 Stdlib.ZArith.BinInt Z pos abbrev
+R25743:25745 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25736:25740 Stdlib.ZArith.BinInt Z pos abbrev
+R25768:25776 Stdlib.ZArith.Zorder <> Zle_0_pos thm
+R25768:25776 Stdlib.ZArith.Zorder <> Zle_0_pos thm
+prf 25816:25831 <> to_nat_eq_nat_eq
+R25845:25847 SLF.LibInt <> ::Int_scope:'int' not
+binder 25843:25843 <> x:72
+R25853:25855 Corelib.Init.Datatypes <> nat ind
+binder 25851:25851 <> y:73
+R25867:25872 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25862:25865 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R25861:25861 SLF.LibInt <> x:72 var
+R25873:25873 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25893:25897 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25919:25919 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25882:25884 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25886:25889 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25890:25892 Corelib.Init.Datatypes <> nat ind
+R25874:25881 SLF.LibInt <> :::'to_nat' not
+R25881:25881 SLF.LibInt <> x:72 var
+R25885:25885 SLF.LibInt <> y:73 var
+R25899:25901 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25912:25915 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R25916:25918 SLF.LibInt <> ::Int_scope:'int' not
+R25898:25898 SLF.LibInt <> x:72 var
+R25902:25909 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R25911:25911 SLF.LibInt <> y:73 var
+R25982:25989 Stdlib.ZArith.Znat Z2Nat id thm
+R25982:25989 Stdlib.ZArith.Znat Z2Nat id thm
+R26014:26021 Stdlib.ZArith.Znat Nat2Z id thm
+R26014:26021 Stdlib.ZArith.Znat Nat2Z id thm
+prf 26038:26053 <> lt_to_nat_to_nat
+R26071:26073 SLF.LibInt <> ::Int_scope:'int' not
+binder 26065:26065 <> n:74
+binder 26067:26067 <> m:75
+R26079:26079 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26086:26092 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26081:26084 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R26085:26085 SLF.LibInt <> n:74 var
+R26093:26093 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26099:26106 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26126:26126 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26095:26097 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R26094:26094 SLF.LibInt <> n:74 var
+R26098:26098 SLF.LibInt <> m:75 var
+R26115:26117 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R26107:26114 SLF.LibInt <> :::'to_nat' not
+R26114:26114 SLF.LibInt <> n:74 var
+R26118:26125 SLF.LibInt <> :::'to_nat' not
+R26125:26125 SLF.LibInt <> m:75 var
+R26184:26206 Stdlib.ZArith.Znat Zabs2Nat abs_nat_nonneg thm
+R26184:26206 Stdlib.ZArith.Znat Zabs2Nat abs_nat_nonneg thm
+R26184:26206 Stdlib.ZArith.Znat Zabs2Nat abs_nat_nonneg thm
+R26184:26206 Stdlib.ZArith.Znat Zabs2Nat abs_nat_nonneg thm
+R26184:26206 Stdlib.ZArith.Znat Zabs2Nat abs_nat_nonneg thm
+R26226:26236 Stdlib.ZArith.Zabs <> Zabs_nat_lt thm
+R26226:26236 Stdlib.ZArith.Zabs <> Zabs_nat_lt thm
+prf 26257:26269 <> to_nat_to_int
+R26285:26287 SLF.LibInt <> ::Int_scope:'int' not
+binder 26281:26281 <> n:76
+R26299:26304 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26294:26297 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R26298:26298 SLF.LibInt <> n:76 var
+R26324:26326 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26305:26312 Stdlib.ZArith.BinInt <> Z_of_nat abbrev
+R26315:26322 SLF.LibInt <> :::'to_nat' not
+R26322:26322 SLF.LibInt <> n:76 var
+R26327:26327 SLF.LibInt <> n:76 var
+R26360:26372 SLF.LibInt <> to_nat_nonneg thm
+R26360:26372 SLF.LibInt <> to_nat_nonneg thm
+prf 26387:26402 <> to_nat_le_nat_le
+R26416:26418 SLF.LibInt <> ::Int_scope:'int' not
+binder 26414:26414 <> x:77
+R26424:26426 Corelib.Init.Datatypes <> nat ind
+binder 26422:26422 <> y:78
+R26432:26432 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26439:26445 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26434:26437 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R26438:26438 SLF.LibInt <> x:77 var
+R26446:26446 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26460:26463 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26455:26458 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R26447:26454 SLF.LibInt <> :::'to_nat' not
+R26454:26454 SLF.LibInt <> x:77 var
+R26459:26459 SLF.LibInt <> y:78 var
+R26466:26469 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R26465:26465 SLF.LibInt <> x:77 var
+R26470:26470 SLF.LibInt <> y:78 var
+R26525:26527 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26541:26541 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26528:26540 SLF.LibInt <> to_nat_to_int thm
+R26525:26527 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26541:26541 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26528:26540 SLF.LibInt <> to_nat_to_int thm
+R26571:26573 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26587:26587 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26574:26586 SLF.LibInt <> to_nat_to_int thm
+R26571:26573 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26587:26587 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26574:26586 SLF.LibInt <> to_nat_to_int thm
+prf 26617:26632 <> to_nat_ge_nat_ge
+R26646:26648 SLF.LibInt <> ::Int_scope:'int' not
+binder 26644:26644 <> x:79
+R26654:26656 Corelib.Init.Datatypes <> nat ind
+binder 26652:26652 <> y:80
+R26662:26662 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26669:26675 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26664:26667 SLF.LibOrder <> ::comp_scope:x_'<='_x not
+R26668:26668 SLF.LibInt <> x:79 var
+R26676:26676 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26690:26693 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26685:26688 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R26677:26684 SLF.LibInt <> :::'to_nat' not
+R26684:26684 SLF.LibInt <> x:79 var
+R26689:26689 SLF.LibInt <> y:80 var
+R26696:26699 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>='_x not
+R26695:26695 SLF.LibInt <> x:79 var
+R26700:26700 SLF.LibInt <> y:80 var
+R26756:26758 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26772:26772 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26759:26771 SLF.LibInt <> to_nat_to_int thm
+R26756:26758 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26772:26772 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26759:26771 SLF.LibInt <> to_nat_to_int thm
+R26802:26804 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26818:26818 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26805:26817 SLF.LibInt <> to_nat_to_int thm
+R26802:26804 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26818:26818 SLF.LibTactics <> ::ltac_scope:'>>'_x_x not
+R26805:26817 SLF.LibInt <> to_nat_to_int thm
+prf 27055:27062 <> to_nat_0
+R27074:27076 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27082:27085 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27086:27088 Corelib.Init.Datatypes <> nat ind
+R27066:27073 SLF.LibInt <> :::'to_nat' not
+prf 27129:27136 <> to_nat_1
+R27148:27150 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27156:27159 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27160:27162 Corelib.Init.Datatypes <> nat ind
+R27140:27147 SLF.LibInt <> :::'to_nat' not
+prf 27203:27213 <> to_nat_plus
+R27229:27231 SLF.LibInt <> ::Int_scope:'int' not
+binder 27225:27225 <> x:81
+binder 27227:27227 <> y:82
+R27237:27237 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27244:27250 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27239:27242 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R27238:27238 SLF.LibInt <> x:81 var
+R27251:27251 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27258:27264 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27253:27256 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R27252:27252 SLF.LibInt <> y:82 var
+R27279:27281 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27307:27310 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27311:27313 Corelib.Init.Datatypes <> nat ind
+R27265:27278 SLF.LibInt <> :::'to_nat' not
+R27274:27276 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R27273:27273 SLF.LibInt <> x:81 var
+R27277:27277 SLF.LibInt <> y:82 var
+R27291:27293 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R27283:27290 SLF.LibInt <> :::'to_nat' not
+R27290:27290 SLF.LibInt <> x:81 var
+R27294:27301 SLF.LibInt <> :::'to_nat' not
+R27301:27301 SLF.LibInt <> y:82 var
+R27344:27356 Stdlib.ZArith.Znat Z2Nat inj_add thm
+R27344:27356 Stdlib.ZArith.Znat Z2Nat inj_add thm
+prf 27371:27382 <> to_nat_minus
+R27398:27400 SLF.LibInt <> ::Int_scope:'int' not
+binder 27394:27394 <> x:83
+binder 27396:27396 <> y:84
+R27406:27406 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27413:27419 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27408:27411 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R27407:27407 SLF.LibInt <> x:83 var
+R27412:27412 SLF.LibInt <> y:84 var
+R27420:27420 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27427:27433 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27422:27425 SLF.LibOrder <> ::comp_scope:x_'>='_x not
+R27421:27421 SLF.LibInt <> y:84 var
+R27448:27450 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27476:27479 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R27480:27482 Corelib.Init.Datatypes <> nat ind
+R27434:27447 SLF.LibInt <> :::'to_nat' not
+R27443:27445 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R27442:27442 SLF.LibInt <> x:83 var
+R27446:27446 SLF.LibInt <> y:84 var
+R27460:27462 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R27452:27459 SLF.LibInt <> :::'to_nat' not
+R27459:27459 SLF.LibInt <> x:83 var
+R27463:27470 SLF.LibInt <> :::'to_nat' not
+R27470:27470 SLF.LibInt <> y:84 var
+R27513:27525 Stdlib.ZArith.Znat Z2Nat inj_sub thm
+R27513:27525 Stdlib.ZArith.Znat Z2Nat inj_sub thm
+R27778:27787 SLF.LibInt <> to_nat_nat thm
+R27789:27796 SLF.LibInt <> to_nat_0 thm
+R27798:27805 SLF.LibInt <> to_nat_1 thm
+R27807:27817 SLF.LibInt <> to_nat_plus thm
+R27819:27830 SLF.LibInt <> to_nat_minus thm
+R27837:27849 SLF.LibInt <> to_nat_nonneg thm

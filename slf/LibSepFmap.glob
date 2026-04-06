@@ -1,0 +1,2731 @@
+DIGEST 3a6ccd820472c13c5b3afbf4b06f7868
+FSLF.LibSepFmap
+R93:99 SLF.LibCore <> <> lib
+def 1548:1550 <> map
+binder 1553:1553 <> A:1
+binder 1555:1555 <> B:2
+R1578:1581 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1577:1577 SLF.LibSepFmap <> A:1 var
+R1582:1587 Corelib.Init.Datatypes <> option ind
+R1589:1589 SLF.LibSepFmap <> B:2 var
+def 1747:1755 <> map_union
+binder 1758:1758 <> A:3
+binder 1760:1760 <> B:4
+R1779:1781 SLF.LibSepFmap <> map def
+R1785:1785 SLF.LibSepFmap <> B:4 var
+R1783:1783 SLF.LibSepFmap <> A:3 var
+binder 1771:1772 <> f1:5
+binder 1774:1775 <> f2:6
+R1790:1792 SLF.LibSepFmap <> map def
+R1796:1796 SLF.LibSepFmap <> B:4 var
+R1794:1794 SLF.LibSepFmap <> A:3 var
+R1810:1810 SLF.LibSepFmap <> A:3 var
+binder 1808:1808 <> x:7
+R1822:1823 SLF.LibSepFmap <> f1:5 var
+R1825:1825 SLF.LibSepFmap <> x:7 var
+R1845:1848 Corelib.Init.Datatypes <> Some constr
+R1855:1858 Corelib.Init.Datatypes <> Some constr
+R1875:1878 Corelib.Init.Datatypes <> None constr
+R1883:1884 SLF.LibSepFmap <> f2:6 var
+R1886:1886 SLF.LibSepFmap <> x:7 var
+def 1957:1966 <> map_remove
+binder 1969:1969 <> A:8
+binder 1971:1971 <> B:9
+R1986:1988 SLF.LibSepFmap <> map def
+R1992:1992 SLF.LibSepFmap <> B:9 var
+R1990:1990 SLF.LibSepFmap <> A:8 var
+binder 1982:1982 <> f:10
+R1998:1998 SLF.LibSepFmap <> A:8 var
+binder 1996:1996 <> k:11
+R2003:2005 SLF.LibSepFmap <> map def
+R2009:2009 SLF.LibSepFmap <> B:9 var
+R2007:2007 SLF.LibSepFmap <> A:8 var
+R2023:2023 SLF.LibSepFmap <> A:8 var
+binder 2021:2021 <> x:12
+R2029:2031 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2037:2042 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2047:2052 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2053:2053 SLF.LibSepFmap <> f:10 var
+R2055:2055 SLF.LibSepFmap <> x:12 var
+R2043:2046 Corelib.Init.Datatypes <> None constr
+R2033:2035 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2032:2032 SLF.LibSepFmap <> x:12 var
+R2036:2036 SLF.LibSepFmap <> k:11 var
+def 2114:2123 <> map_finite
+binder 2126:2126 <> A:13
+binder 2128:2128 <> B:14
+R2143:2145 SLF.LibSepFmap <> map def
+R2149:2149 SLF.LibSepFmap <> B:14 var
+R2147:2147 SLF.LibSepFmap <> A:13 var
+binder 2139:2139 <> f:15
+R2157:2164 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2175:2177 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2169:2172 Corelib.Init.Datatypes <> list ind
+R2174:2174 SLF.LibSepFmap <> A:13 var
+binder 2165:2165 <> L:16
+R2188:2188 SLF.LibSepFmap <> A:13 var
+binder 2186:2186 <> x:17
+R2203:2206 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2195:2198 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2192:2192 SLF.LibSepFmap <> f:15 var
+R2194:2194 SLF.LibSepFmap <> x:17 var
+R2199:2202 Corelib.Init.Datatypes <> None constr
+R2207:2209 SLF.LibList <> mem ind
+R2213:2213 SLF.LibSepFmap <> L:16 var
+R2211:2211 SLF.LibSepFmap <> x:17 var
+def 2284:2295 <> map_disjoint
+binder 2298:2298 <> A:18
+binder 2300:2300 <> B:19
+R2319:2321 SLF.LibSepFmap <> map def
+R2325:2325 SLF.LibSepFmap <> B:19 var
+R2323:2323 SLF.LibSepFmap <> A:18 var
+binder 2311:2312 <> f1:20
+binder 2314:2315 <> f2:21
+R2343:2343 SLF.LibSepFmap <> A:18 var
+binder 2341:2341 <> x:22
+R2358:2361 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R2351:2353 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2347:2348 SLF.LibSepFmap <> f1:20 var
+R2350:2350 SLF.LibSepFmap <> x:22 var
+R2354:2357 Corelib.Init.Datatypes <> None constr
+R2366:2368 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2362:2363 SLF.LibSepFmap <> f2:21 var
+R2365:2365 SLF.LibSepFmap <> x:22 var
+R2369:2372 Corelib.Init.Datatypes <> None constr
+def 2523:2531 <> map_agree
+binder 2534:2534 <> A:23
+binder 2536:2536 <> B:24
+R2555:2557 SLF.LibSepFmap <> map def
+R2561:2561 SLF.LibSepFmap <> B:24 var
+R2559:2559 SLF.LibSepFmap <> A:23 var
+binder 2547:2548 <> f1:25
+binder 2550:2551 <> f2:26
+binder 2576:2576 <> x:27
+binder 2578:2579 <> v1:28
+binder 2581:2582 <> v2:29
+R2601:2606 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2591:2593 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2587:2588 SLF.LibSepFmap <> f1:25 var
+R2590:2590 SLF.LibSepFmap <> x:27 var
+R2594:2597 Corelib.Init.Datatypes <> Some constr
+R2599:2600 SLF.LibSepFmap <> v1:28 var
+R2621:2626 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2611:2613 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2607:2608 SLF.LibSepFmap <> f2:26 var
+R2610:2610 SLF.LibSepFmap <> x:27 var
+R2614:2617 Corelib.Init.Datatypes <> Some constr
+R2619:2620 SLF.LibSepFmap <> v2:29 var
+R2629:2631 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2627:2628 SLF.LibSepFmap <> v1:28 var
+R2632:2633 SLF.LibSepFmap <> v2:29 var
+def 2689:2697 <> map_indom
+binder 2700:2700 <> A:30
+binder 2702:2702 <> B:31
+R2718:2720 SLF.LibSepFmap <> map def
+R2724:2724 SLF.LibSepFmap <> B:31 var
+R2722:2722 SLF.LibSepFmap <> A:30 var
+binder 2713:2714 <> f1:32
+R2731:2732 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2730:2730 SLF.LibSepFmap <> A:30 var
+R2751:2751 SLF.LibSepFmap <> A:30 var
+binder 2749:2749 <> x:33
+R2761:2764 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R2757:2758 SLF.LibSepFmap <> f1:32 var
+R2760:2760 SLF.LibSepFmap <> x:33 var
+R2765:2768 Corelib.Init.Datatypes <> None constr
+def 2820:2829 <> map_filter
+binder 2831:2831 <> A:34
+binder 2833:2833 <> B:35
+R2839:2840 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2838:2838 SLF.LibSepFmap <> A:34 var
+R2842:2843 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2841:2841 SLF.LibSepFmap <> B:35 var
+binder 2836:2836 <> F:36
+R2853:2855 SLF.LibSepFmap <> map def
+R2859:2859 SLF.LibSepFmap <> B:35 var
+R2857:2857 SLF.LibSepFmap <> A:34 var
+binder 2851:2851 <> f:37
+R2864:2866 SLF.LibSepFmap <> map def
+R2870:2870 SLF.LibSepFmap <> B:35 var
+R2868:2868 SLF.LibSepFmap <> A:34 var
+R2884:2884 SLF.LibSepFmap <> A:34 var
+binder 2882:2882 <> x:38
+R2896:2896 SLF.LibSepFmap <> f:37 var
+R2898:2898 SLF.LibSepFmap <> x:38 var
+R2911:2914 Corelib.Init.Datatypes <> None constr
+R2919:2922 Corelib.Init.Datatypes <> None constr
+R2930:2933 Corelib.Init.Datatypes <> Some constr
+R2940:2942 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2948:2953 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2960:2965 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R2966:2969 Corelib.Init.Datatypes <> None constr
+R2954:2957 Corelib.Init.Datatypes <> Some constr
+R2943:2943 SLF.LibSepFmap <> F:36 var
+R2945:2945 SLF.LibSepFmap <> x:38 var
+def 3038:3044 <> map_map
+binder 3046:3046 <> A:39
+binder 3048:3049 <> B1:40
+binder 3051:3052 <> B2:41
+R3058:3059 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3057:3057 SLF.LibSepFmap <> A:39 var
+R3062:3063 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3060:3061 SLF.LibSepFmap <> B1:40 var
+R3064:3065 SLF.LibSepFmap <> B2:41 var
+binder 3055:3055 <> F:42
+R3071:3073 SLF.LibSepFmap <> map def
+R3077:3078 SLF.LibSepFmap <> B1:40 var
+R3075:3075 SLF.LibSepFmap <> A:39 var
+binder 3069:3069 <> f:43
+R3083:3085 SLF.LibSepFmap <> map def
+R3089:3090 SLF.LibSepFmap <> B2:41 var
+R3087:3087 SLF.LibSepFmap <> A:39 var
+R3104:3104 SLF.LibSepFmap <> A:39 var
+binder 3102:3102 <> x:44
+R3116:3116 SLF.LibSepFmap <> f:43 var
+R3118:3118 SLF.LibSepFmap <> x:44 var
+R3131:3134 Corelib.Init.Datatypes <> None constr
+R3139:3142 Corelib.Init.Datatypes <> None constr
+R3150:3153 Corelib.Init.Datatypes <> Some constr
+R3160:3163 Corelib.Init.Datatypes <> Some constr
+R3166:3166 SLF.LibSepFmap <> F:42 var
+R3168:3168 SLF.LibSepFmap <> x:44 var
+sec 3286:3291 <> MapOps
+var 3305:3305 MapOps A
+var 3307:3307 MapOps B
+R3337:3339 SLF.LibSepFmap <> map def
+R3343:3343 SLF.LibSepFmap <> MapOps.B var
+R3341:3341 SLF.LibSepFmap <> MapOps.A var
+prf 3386:3400 <> map_disjoint_eq
+binder 3411:3412 <> f1:49
+binder 3414:3415 <> f2:50
+R3438:3441 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3493:3493 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3420:3431 SLF.LibSepFmap <> map_disjoint def
+R3436:3437 SLF.LibSepFmap <> f2:50 var
+R3433:3434 SLF.LibSepFmap <> f1:49 var
+binder 3449:3449 <> x:51
+R3466:3469 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3452:3460 SLF.LibSepFmap <> map_indom def
+R3465:3465 SLF.LibSepFmap <> x:51 var
+R3462:3463 SLF.LibSepFmap <> f1:49 var
+R3484:3487 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3470:3478 SLF.LibSepFmap <> map_indom def
+R3483:3483 SLF.LibSepFmap <> x:51 var
+R3480:3481 SLF.LibSepFmap <> f2:50 var
+R3488:3492 Corelib.Init.Logic <> False ind
+R3526:3537 SLF.LibSepFmap <> map_disjoint def
+R3540:3548 SLF.LibSepFmap <> map_indom def
+prf 3826:3841 <> map_disjoint_sym
+R3847:3849 SLF.LibRelation <> sym def
+R3853:3864 SLF.LibSepFmap <> map_disjoint def
+R3866:3866 SLF.LibSepFmap <> MapOps.A var
+R3868:3868 SLF.LibSepFmap <> MapOps.B var
+R3905:3916 SLF.LibSepFmap <> map_disjoint def
+R3905:3916 SLF.LibSepFmap <> map_disjoint def
+prf 4009:4022 <> map_union_comm
+binder 4033:4034 <> f1:52
+binder 4036:4037 <> f2:53
+R4060:4065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4042:4053 SLF.LibSepFmap <> map_disjoint def
+R4058:4059 SLF.LibSepFmap <> f2:53 var
+R4055:4056 SLF.LibSepFmap <> f1:52 var
+R4081:4083 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4066:4074 SLF.LibSepFmap <> map_union def
+R4079:4080 SLF.LibSepFmap <> f2:53 var
+R4076:4077 SLF.LibSepFmap <> f1:52 var
+R4084:4092 SLF.LibSepFmap <> map_union def
+R4097:4098 SLF.LibSepFmap <> f1:52 var
+R4094:4095 SLF.LibSepFmap <> f2:53 var
+R4133:4135 SLF.LibSepFmap <> map def
+R4166:4177 SLF.LibSepFmap <> map_disjoint def
+R4180:4188 SLF.LibSepFmap <> map_union def
+R4166:4177 SLF.LibSepFmap <> map_disjoint def
+R4180:4188 SLF.LibSepFmap <> map_union def
+prf 4303:4318 <> map_union_finite
+binder 4329:4330 <> f1:54
+binder 4332:4333 <> f2:55
+R4351:4356 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4338:4347 SLF.LibSepFmap <> map_finite def
+R4349:4350 SLF.LibSepFmap <> f1:54 var
+R4370:4375 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4357:4366 SLF.LibSepFmap <> map_finite def
+R4368:4369 SLF.LibSepFmap <> f2:55 var
+R4376:4385 SLF.LibSepFmap <> map_finite def
+R4388:4396 SLF.LibSepFmap <> map_union def
+R4401:4402 SLF.LibSepFmap <> f2:55 var
+R4398:4399 SLF.LibSepFmap <> f1:54 var
+R4455:4458 SLF.LibList <> ::liblist_scope:x_'++'_x not
+R4455:4458 SLF.LibList <> ::liblist_scope:x_'++'_x not
+R4521:4529 SLF.LibSepFmap <> map_union def
+R4545:4551 SLF.LibList <> mem_app thm
+R4545:4551 SLF.LibList <> mem_app thm
+def 4619:4635 <> map_remove_finite
+binder 4646:4646 <> x:56
+binder 4648:4648 <> f:57
+R4665:4670 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4653:4662 SLF.LibSepFmap <> map_finite def
+R4664:4664 SLF.LibSepFmap <> f:57 var
+R4671:4680 SLF.LibSepFmap <> map_finite def
+R4683:4692 SLF.LibSepFmap <> map_remove def
+R4696:4696 SLF.LibSepFmap <> x:56 var
+R4694:4694 SLF.LibSepFmap <> f:57 var
+R4779:4788 SLF.LibSepFmap <> map_remove def
+def 4852:4868 <> map_filter_finite
+R4883:4884 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4882:4882 SLF.LibSepFmap <> MapOps.A var
+R4886:4887 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4885:4885 SLF.LibSepFmap <> MapOps.B var
+binder 4880:4880 <> F:58
+binder 4894:4894 <> f:59
+R4911:4916 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4899:4908 SLF.LibSepFmap <> map_finite def
+R4910:4910 SLF.LibSepFmap <> f:59 var
+R4917:4926 SLF.LibSepFmap <> map_finite def
+R4929:4938 SLF.LibSepFmap <> map_filter def
+R4942:4942 SLF.LibSepFmap <> f:59 var
+R4940:4940 SLF.LibSepFmap <> F:58 var
+R5025:5034 SLF.LibSepFmap <> map_filter def
+def 5145:5158 <> map_map_finite
+binder 5169:5169 <> C:60
+R5175:5176 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5174:5174 SLF.LibSepFmap <> MapOps.A var
+R5178:5179 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5177:5177 SLF.LibSepFmap <> MapOps.B var
+R5180:5180 SLF.LibSepFmap <> C:60 var
+binder 5172:5172 <> F:61
+binder 5183:5183 <> f:62
+R5200:5205 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5188:5197 SLF.LibSepFmap <> map_finite def
+R5199:5199 SLF.LibSepFmap <> f:62 var
+R5206:5215 SLF.LibSepFmap <> map_finite def
+R5218:5224 SLF.LibSepFmap <> map_map def
+R5228:5228 SLF.LibSepFmap <> f:62 var
+R5226:5226 SLF.LibSepFmap <> F:61 var
+R5311:5317 SLF.LibSepFmap <> map_map def
+R5386:5391 SLF.LibSepFmap MapOps <> sec
+rec 5636:5639 <> fmap
+proj 5673:5681 <> fmap_data
+proj 5697:5707 <> fmap_finite
+binder 5642:5642 <> A:63
+binder 5644:5644 <> B:64
+R5686:5688 SLF.LibSepFmap <> map def
+R5692:5692 SLF.LibSepFmap <> B:64 var
+R5690:5690 SLF.LibSepFmap <> A:63 var
+R5711:5720 SLF.LibSepFmap <> map_finite def
+R5722:5730 SLF.LibSepFmap <> fmap_data:66 meth
+scheme 5636:5639 <> fmap_rect
+scheme 5636:5639 <> fmap_ind
+scheme 5636:5639 <> fmap_rec
+scheme 5636:5639 <> fmap_sind
+R5746:5749 SLF.LibSepFmap <> make constr
+R5746:5749 SLF.LibSepFmap <> make constr
+def 5936:5940 <> indom
+binder 5943:5943 <> A:68
+binder 5945:5945 <> B:69
+R5957:5960 SLF.LibSepFmap <> fmap indrec
+R5964:5964 SLF.LibSepFmap <> B:69 var
+R5962:5962 SLF.LibSepFmap <> A:68 var
+binder 5955:5955 <> h:70
+R5971:5972 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5970:5970 SLF.LibSepFmap <> A:68 var
+R5984:5992 SLF.LibSepFmap <> map_indom def
+R5994:5994 SLF.LibSepFmap <> h:70 var
+def 6036:6040 <> empty
+binder 6043:6043 <> A:71
+binder 6045:6045 <> B:72
+R6057:6060 SLF.LibSepFmap <> fmap indrec
+R6064:6064 SLF.LibSepFmap <> B:72 var
+R6062:6062 SLF.LibSepFmap <> A:71 var
+R6071:6074 SLF.LibSepFmap <> make constr
+binder 6081:6081 <> l:73
+R6086:6089 Corelib.Init.Datatypes <> None constr
+R6121:6123 Corelib.Init.Datatypes <> nil constr
+R6121:6123 Corelib.Init.Datatypes <> nil constr
+R6157:6161 SLF.LibSepFmap <> empty def
+R6157:6161 SLF.LibSepFmap <> empty def
+def 6215:6220 <> single
+binder 6222:6222 <> A:74
+binder 6224:6224 <> B:75
+R6229:6229 SLF.LibSepFmap <> A:74 var
+binder 6227:6227 <> x:76
+R6235:6235 SLF.LibSepFmap <> B:75 var
+binder 6233:6233 <> v:77
+R6240:6243 SLF.LibSepFmap <> fmap indrec
+R6247:6247 SLF.LibSepFmap <> B:75 var
+R6245:6245 SLF.LibSepFmap <> A:74 var
+R6254:6257 SLF.LibSepFmap <> make constr
+binder 6264:6265 <> x':78
+R6270:6272 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R6279:6284 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R6291:6296 SLF.LibLogic <> ::type_scope:'If'_x_'then'_x_'else'_x not
+R6297:6300 Corelib.Init.Datatypes <> None constr
+R6285:6288 Corelib.Init.Datatypes <> Some constr
+R6290:6290 SLF.LibSepFmap <> v:77 var
+R6274:6276 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6273:6273 SLF.LibSepFmap <> x:76 var
+R6277:6278 SLF.LibSepFmap <> x':78 var
+R6334:6335 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R6336:6338 Corelib.Init.Datatypes <> nil constr
+R6334:6335 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R6336:6338 Corelib.Init.Datatypes <> nil constr
+def 6415:6419 <> union
+binder 6421:6421 <> A:79
+binder 6423:6423 <> B:80
+R6432:6435 SLF.LibSepFmap <> fmap indrec
+R6439:6439 SLF.LibSepFmap <> B:80 var
+R6437:6437 SLF.LibSepFmap <> A:79 var
+binder 6426:6427 <> h1:81
+binder 6429:6430 <> h2:82
+R6444:6447 SLF.LibSepFmap <> fmap indrec
+R6451:6451 SLF.LibSepFmap <> B:80 var
+R6449:6449 SLF.LibSepFmap <> A:79 var
+R6458:6461 SLF.LibSepFmap <> make constr
+R6464:6472 SLF.LibSepFmap <> map_union def
+R6477:6478 SLF.LibSepFmap <> h2:82 var
+R6474:6475 SLF.LibSepFmap <> h1:81 var
+R6534:6549 SLF.LibSepFmap <> map_union_finite thm
+R6534:6549 SLF.LibSepFmap <> map_union_finite thm
+R6582:6586 SLF.LibSepFmap <> union def
+not 6567:6567 <> ::fmap_scope:x_'\+'_x
+def 6708:6713 <> update
+binder 6715:6715 <> A:83
+binder 6717:6717 <> B:84
+R6722:6725 SLF.LibSepFmap <> fmap indrec
+R6729:6729 SLF.LibSepFmap <> B:84 var
+R6727:6727 SLF.LibSepFmap <> A:83 var
+binder 6720:6720 <> h:85
+R6735:6735 SLF.LibSepFmap <> A:83 var
+binder 6733:6733 <> x:86
+R6741:6741 SLF.LibSepFmap <> B:84 var
+binder 6739:6739 <> v:87
+R6746:6749 SLF.LibSepFmap <> fmap indrec
+R6753:6753 SLF.LibSepFmap <> B:84 var
+R6751:6751 SLF.LibSepFmap <> A:83 var
+R6760:6764 SLF.LibSepFmap <> union def
+R6779:6779 SLF.LibSepFmap <> h:85 var
+R6767:6772 SLF.LibSepFmap <> single def
+R6776:6776 SLF.LibSepFmap <> v:87 var
+R6774:6774 SLF.LibSepFmap <> x:86 var
+def 6886:6889 <> read
+binder 6892:6892 <> A:88
+binder 6894:6894 <> B:89
+R6908:6912 SLF.LibLogic <> Inhab class
+R6914:6914 SLF.LibSepFmap <> B:89 var
+binder 6905:6906 <> IB:90
+R6920:6923 SLF.LibSepFmap <> fmap indrec
+R6927:6927 SLF.LibSepFmap <> B:89 var
+R6925:6925 SLF.LibSepFmap <> A:88 var
+binder 6918:6918 <> h:91
+R6933:6933 SLF.LibSepFmap <> A:88 var
+binder 6931:6931 <> x:92
+R6938:6938 SLF.LibSepFmap <> B:89 var
+R6951:6959 SLF.LibSepFmap <> fmap_data proj
+R6963:6963 SLF.LibSepFmap <> x:92 var
+R6961:6961 SLF.LibSepFmap <> h:91 var
+R6974:6977 Corelib.Init.Datatypes <> Some constr
+R6990:6993 Corelib.Init.Datatypes <> None constr
+R6998:7006 SLF.LibLogic <> arbitrary def
+def 7063:7068 <> remove
+binder 7070:7070 <> A:93
+binder 7072:7072 <> B:94
+R7077:7080 SLF.LibSepFmap <> fmap indrec
+R7084:7084 SLF.LibSepFmap <> B:94 var
+R7082:7082 SLF.LibSepFmap <> A:93 var
+binder 7075:7075 <> h:95
+R7090:7090 SLF.LibSepFmap <> A:93 var
+binder 7088:7088 <> x:96
+R7095:7098 SLF.LibSepFmap <> fmap indrec
+R7102:7102 SLF.LibSepFmap <> B:94 var
+R7100:7100 SLF.LibSepFmap <> A:93 var
+R7109:7112 SLF.LibSepFmap <> make constr
+R7115:7124 SLF.LibSepFmap <> map_remove def
+R7128:7128 SLF.LibSepFmap <> x:96 var
+R7126:7126 SLF.LibSepFmap <> h:95 var
+R7170:7186 SLF.LibSepFmap <> map_remove_finite def
+R7170:7186 SLF.LibSepFmap <> map_remove_finite def
+def 7241:7246 <> filter
+binder 7248:7248 <> A:97
+binder 7250:7250 <> B:98
+R7256:7257 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7255:7255 SLF.LibSepFmap <> A:97 var
+R7259:7260 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7258:7258 SLF.LibSepFmap <> B:98 var
+binder 7253:7253 <> F:99
+R7270:7273 SLF.LibSepFmap <> fmap indrec
+R7277:7277 SLF.LibSepFmap <> B:98 var
+R7275:7275 SLF.LibSepFmap <> A:97 var
+binder 7268:7268 <> h:100
+R7282:7285 SLF.LibSepFmap <> fmap indrec
+R7289:7289 SLF.LibSepFmap <> B:98 var
+R7287:7287 SLF.LibSepFmap <> A:97 var
+R7296:7299 SLF.LibSepFmap <> make constr
+R7302:7311 SLF.LibSepFmap <> map_filter def
+R7315:7315 SLF.LibSepFmap <> h:100 var
+R7313:7313 SLF.LibSepFmap <> F:99 var
+R7357:7373 SLF.LibSepFmap <> map_filter_finite def
+R7357:7373 SLF.LibSepFmap <> map_filter_finite def
+def 7448:7451 <> map_
+binder 7453:7453 <> A:101
+binder 7455:7456 <> B1:102
+binder 7458:7459 <> B2:103
+R7465:7466 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7464:7464 SLF.LibSepFmap <> A:101 var
+R7469:7470 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7467:7468 SLF.LibSepFmap <> B1:102 var
+R7471:7472 SLF.LibSepFmap <> B2:103 var
+binder 7462:7462 <> F:104
+R7478:7481 SLF.LibSepFmap <> fmap indrec
+R7485:7486 SLF.LibSepFmap <> B1:102 var
+R7483:7483 SLF.LibSepFmap <> A:101 var
+binder 7476:7476 <> h:105
+R7491:7494 SLF.LibSepFmap <> fmap indrec
+R7498:7499 SLF.LibSepFmap <> B2:103 var
+R7496:7496 SLF.LibSepFmap <> A:101 var
+R7506:7509 SLF.LibSepFmap <> make constr
+R7512:7518 SLF.LibSepFmap <> map_map def
+R7522:7522 SLF.LibSepFmap <> h:105 var
+R7520:7520 SLF.LibSepFmap <> F:104 var
+R7564:7577 SLF.LibSepFmap <> map_map_finite def
+R7564:7577 SLF.LibSepFmap <> map_map_finite def
+inst 7632:7641 <> Inhab_fmap
+binder 7643:7643 <> A:106
+binder 7645:7645 <> B:107
+R7649:7653 SLF.LibLogic <> Inhab class
+R7656:7659 SLF.LibSepFmap <> fmap indrec
+R7663:7663 SLF.LibSepFmap <> B:107 var
+R7661:7661 SLF.LibSepFmap <> A:106 var
+R7695:7706 SLF.LibLogic <> Inhab_of_val thm
+R7710:7714 SLF.LibSepFmap <> empty def
+R7695:7706 SLF.LibLogic <> Inhab_of_val thm
+R7710:7714 SLF.LibSepFmap <> empty def
+def 7921:7925 <> agree
+binder 7927:7927 <> A:108
+binder 7929:7929 <> B:109
+R7938:7941 SLF.LibSepFmap <> fmap indrec
+R7945:7945 SLF.LibSepFmap <> B:109 var
+R7943:7943 SLF.LibSepFmap <> A:108 var
+binder 7932:7933 <> h1:110
+binder 7935:7936 <> h2:111
+R7953:7961 SLF.LibSepFmap <> map_agree def
+R7966:7967 SLF.LibSepFmap <> h2:111 var
+R7963:7964 SLF.LibSepFmap <> h1:110 var
+def 8005:8012 <> disjoint
+binder 8014:8014 <> A:112
+binder 8016:8016 <> B:113
+R8027:8030 SLF.LibSepFmap <> fmap indrec
+R8034:8034 SLF.LibSepFmap <> B:113 var
+R8032:8032 SLF.LibSepFmap <> A:112 var
+binder 8019:8020 <> h1:114
+binder 8022:8023 <> h2:115
+R8049:8060 SLF.LibSepFmap <> map_disjoint def
+R8065:8066 SLF.LibSepFmap <> h2:115 var
+R8062:8063 SLF.LibSepFmap <> h1:114 var
+def 8150:8159 <> disjoint_3
+binder 8161:8161 <> A:116
+binder 8163:8163 <> B:117
+R8177:8180 SLF.LibSepFmap <> fmap indrec
+R8184:8184 SLF.LibSepFmap <> B:117 var
+R8182:8182 SLF.LibSepFmap <> A:116 var
+binder 8166:8167 <> h1:118
+binder 8169:8170 <> h2:119
+binder 8172:8173 <> h3:120
+R8209:8214 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8195:8202 SLF.LibSepFmap <> disjoint def
+R8207:8208 SLF.LibSepFmap <> h2:119 var
+R8204:8205 SLF.LibSepFmap <> h1:118 var
+R8229:8234 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8215:8222 SLF.LibSepFmap <> disjoint def
+R8227:8228 SLF.LibSepFmap <> h3:120 var
+R8224:8225 SLF.LibSepFmap <> h2:119 var
+R8235:8242 SLF.LibSepFmap <> disjoint def
+R8247:8248 SLF.LibSepFmap <> h3:120 var
+R8244:8245 SLF.LibSepFmap <> h1:118 var
+mod 8293:8315 <> NotationForFmapDisjoint
+R8343:8350 SLF.LibSepFmap <> disjoint def
+not 8328:8328 NotationForFmapDisjoint ::fmap_scope:'\#'_x_x
+R8465:8474 SLF.LibSepFmap <> disjoint_3 def
+not 8447:8447 NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x
+R8586:8608 SLF.LibSepFmap NotationForFmapDisjoint <> mod
+R8619:8641 SLF.LibSepFmap NotationForFmapDisjoint <> mod
+sec 8774:8781 <> FmapProp
+var 8795:8795 FmapProp A
+var 8797:8797 FmapProp B
+R8831:8834 SLF.LibSepFmap <> fmap indrec
+R8838:8838 SLF.LibSepFmap <> FmapProp.B var
+R8836:8836 SLF.LibSepFmap <> FmapProp.A var
+R8860:8860 SLF.LibSepFmap <> FmapProp.A var
+R8882:8882 SLF.LibSepFmap <> FmapProp.B var
+prf 8984:8990 <> make_eq
+R9008:9010 SLF.LibSepFmap <> map def
+R9014:9014 SLF.LibSepFmap <> FmapProp.B var
+R9012:9012 SLF.LibSepFmap <> FmapProp.A var
+binder 9002:9003 <> f1:125
+binder 9005:9006 <> f2:126
+binder 9017:9018 <> F1:127
+binder 9020:9021 <> F2:128
+R9026:9026 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9048:9054 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 9034:9034 <> x:129
+R9041:9043 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9037:9038 SLF.LibSepFmap <> f1:125 var
+R9040:9040 SLF.LibSepFmap <> x:129 var
+R9044:9045 SLF.LibSepFmap <> f2:126 var
+R9047:9047 SLF.LibSepFmap <> x:129 var
+R9065:9067 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9055:9058 SLF.LibSepFmap <> make constr
+R9063:9064 SLF.LibSepFmap <> F1:127 var
+R9060:9061 SLF.LibSepFmap <> f1:125 var
+R9068:9071 SLF.LibSepFmap <> make constr
+R9076:9077 SLF.LibSepFmap <> F2:128 var
+R9073:9074 SLF.LibSepFmap <> f2:126 var
+R9117:9119 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9117:9119 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9134:9136 SLF.LibSepFmap <> map def
+prf 9219:9237 <> eq_inv_fmap_data_eq
+binder 9248:9249 <> h1:130
+binder 9251:9252 <> h2:131
+R9264:9269 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9259:9261 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9257:9258 SLF.LibSepFmap <> h1:130 var
+R9262:9263 SLF.LibSepFmap <> h2:131 var
+binder 9277:9277 <> x:132
+R9294:9296 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9280:9288 SLF.LibSepFmap <> fmap_data proj
+R9293:9293 SLF.LibSepFmap <> x:132 var
+R9290:9291 SLF.LibSepFmap <> h1:130 var
+R9297:9305 SLF.LibSepFmap <> fmap_data proj
+R9310:9310 SLF.LibSepFmap <> x:132 var
+R9307:9308 SLF.LibSepFmap <> h2:131 var
+prf 9355:9365 <> fmap_extens
+binder 9376:9377 <> h1:133
+binder 9379:9380 <> h2:134
+R9385:9385 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9427:9433 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 9393:9393 <> x:135
+R9410:9412 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9396:9404 SLF.LibSepFmap <> fmap_data proj
+R9409:9409 SLF.LibSepFmap <> x:135 var
+R9406:9407 SLF.LibSepFmap <> h1:133 var
+R9413:9421 SLF.LibSepFmap <> fmap_data proj
+R9426:9426 SLF.LibSepFmap <> x:135 var
+R9423:9424 SLF.LibSepFmap <> h2:134 var
+R9436:9438 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9434:9435 SLF.LibSepFmap <> h1:133 var
+R9439:9440 SLF.LibSepFmap <> h2:134 var
+R9498:9504 SLF.LibSepFmap <> make_eq thm
+R9498:9504 SLF.LibSepFmap <> make_eq thm
+prf 9610:9624 <> indom_single_eq
+binder 9635:9635 <> x:136
+binder 9637:9637 <> y:137
+binder 9639:9639 <> v:138
+R9664:9667 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9673:9673 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9644:9648 SLF.LibSepFmap <> indom def
+R9663:9663 SLF.LibSepFmap <> y:137 var
+R9651:9656 SLF.LibSepFmap <> single def
+R9660:9660 SLF.LibSepFmap <> v:138 var
+R9658:9658 SLF.LibSepFmap <> x:136 var
+R9669:9671 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9668:9668 SLF.LibSepFmap <> x:136 var
+R9672:9672 SLF.LibSepFmap <> y:137 var
+R9706:9711 SLF.LibSepFmap <> single def
+R9714:9718 SLF.LibSepFmap <> indom def
+R9721:9729 SLF.LibSepFmap <> map_indom def
+prf 9780:9791 <> indom_single
+binder 9802:9802 <> x:139
+binder 9804:9804 <> v:140
+R9809:9813 SLF.LibSepFmap <> indom def
+R9828:9828 SLF.LibSepFmap <> x:139 var
+R9816:9821 SLF.LibSepFmap <> single def
+R9825:9825 SLF.LibSepFmap <> v:140 var
+R9823:9823 SLF.LibSepFmap <> x:139 var
+R9861:9875 SLF.LibSepFmap <> indom_single_eq thm
+R9861:9875 SLF.LibSepFmap <> indom_single_eq thm
+prf 9890:9903 <> indom_union_eq
+binder 9914:9915 <> h1:141
+binder 9917:9918 <> h2:142
+binder 9920:9920 <> x:143
+R9946:9949 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9974:9974 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9925:9929 SLF.LibSepFmap <> indom def
+R9945:9945 SLF.LibSepFmap <> x:143 var
+R9932:9936 SLF.LibSepFmap <> union def
+R9941:9942 SLF.LibSepFmap <> h2:142 var
+R9938:9939 SLF.LibSepFmap <> h1:141 var
+R9960:9963 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R9950:9954 SLF.LibSepFmap <> indom def
+R9959:9959 SLF.LibSepFmap <> x:143 var
+R9956:9957 SLF.LibSepFmap <> h1:141 var
+R9964:9968 SLF.LibSepFmap <> indom def
+R9973:9973 SLF.LibSepFmap <> x:143 var
+R9970:9971 SLF.LibSepFmap <> h2:142 var
+R10016:10020 SLF.LibSepFmap <> indom def
+R10023:10027 SLF.LibSepFmap <> union def
+R10030:10038 SLF.LibSepFmap <> map_indom def
+R10041:10049 SLF.LibSepFmap <> map_union def
+R10016:10020 SLF.LibSepFmap <> indom def
+R10023:10027 SLF.LibSepFmap <> union def
+R10030:10038 SLF.LibSepFmap <> map_indom def
+R10041:10049 SLF.LibSepFmap <> map_union def
+R10071:10079 SLF.LibSepFmap <> fmap_data proj
+R10097:10105 SLF.LibSepFmap <> fmap_data proj
+R10071:10079 SLF.LibSepFmap <> fmap_data proj
+R10097:10105 SLF.LibSepFmap <> fmap_data proj
+R10097:10105 SLF.LibSepFmap <> fmap_data proj
+prf 10139:10151 <> indom_union_l
+binder 10162:10163 <> h1:144
+binder 10165:10166 <> h2:145
+binder 10168:10168 <> x:146
+R10183:10188 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10173:10177 SLF.LibSepFmap <> indom def
+R10182:10182 SLF.LibSepFmap <> x:146 var
+R10179:10180 SLF.LibSepFmap <> h1:144 var
+R10189:10193 SLF.LibSepFmap <> indom def
+R10209:10209 SLF.LibSepFmap <> x:146 var
+R10196:10200 SLF.LibSepFmap <> union def
+R10205:10206 SLF.LibSepFmap <> h2:145 var
+R10202:10203 SLF.LibSepFmap <> h1:144 var
+R10242:10255 SLF.LibSepFmap <> indom_union_eq thm
+R10242:10255 SLF.LibSepFmap <> indom_union_eq thm
+prf 10270:10282 <> indom_union_r
+binder 10293:10294 <> h1:147
+binder 10296:10297 <> h2:148
+binder 10299:10299 <> x:149
+R10314:10319 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10304:10308 SLF.LibSepFmap <> indom def
+R10313:10313 SLF.LibSepFmap <> x:149 var
+R10310:10311 SLF.LibSepFmap <> h2:148 var
+R10320:10324 SLF.LibSepFmap <> indom def
+R10340:10340 SLF.LibSepFmap <> x:149 var
+R10327:10331 SLF.LibSepFmap <> union def
+R10336:10337 SLF.LibSepFmap <> h2:148 var
+R10333:10334 SLF.LibSepFmap <> h1:147 var
+R10373:10386 SLF.LibSepFmap <> indom_union_eq thm
+R10373:10386 SLF.LibSepFmap <> indom_union_eq thm
+prf 10401:10415 <> indom_update_eq
+binder 10426:10426 <> h:150
+binder 10428:10428 <> x:151
+binder 10430:10430 <> v:152
+binder 10432:10432 <> y:153
+R10459:10462 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10481:10481 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10437:10441 SLF.LibSepFmap <> indom def
+R10458:10458 SLF.LibSepFmap <> y:153 var
+R10444:10449 SLF.LibSepFmap <> update def
+R10455:10455 SLF.LibSepFmap <> v:152 var
+R10453:10453 SLF.LibSepFmap <> x:151 var
+R10451:10451 SLF.LibSepFmap <> h:150 var
+R10468:10471 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R10464:10466 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10463:10463 SLF.LibSepFmap <> x:151 var
+R10467:10467 SLF.LibSepFmap <> y:153 var
+R10472:10476 SLF.LibSepFmap <> indom def
+R10480:10480 SLF.LibSepFmap <> y:153 var
+R10478:10478 SLF.LibSepFmap <> h:150 var
+R10514:10519 SLF.LibSepFmap <> update def
+R10530:10543 SLF.LibSepFmap <> indom_union_eq thm
+R10546:10560 SLF.LibSepFmap <> indom_single_eq thm
+R10530:10543 SLF.LibSepFmap <> indom_union_eq thm
+R10530:10543 SLF.LibSepFmap <> indom_union_eq thm
+R10546:10560 SLF.LibSepFmap <> indom_single_eq thm
+R10546:10560 SLF.LibSepFmap <> indom_single_eq thm
+prf 10581:10595 <> indom_remove_eq
+binder 10606:10606 <> h:154
+binder 10608:10608 <> x:155
+binder 10610:10610 <> y:156
+R10635:10638 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10658:10658 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10615:10619 SLF.LibSepFmap <> indom def
+R10634:10634 SLF.LibSepFmap <> y:156 var
+R10622:10627 SLF.LibSepFmap <> remove def
+R10631:10631 SLF.LibSepFmap <> x:155 var
+R10629:10629 SLF.LibSepFmap <> h:154 var
+R10645:10648 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10640:10643 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R10639:10639 SLF.LibSepFmap <> x:155 var
+R10644:10644 SLF.LibSepFmap <> y:156 var
+R10649:10653 SLF.LibSepFmap <> indom def
+R10657:10657 SLF.LibSepFmap <> y:156 var
+R10655:10655 SLF.LibSepFmap <> h:154 var
+R10700:10704 SLF.LibSepFmap <> indom def
+R10707:10712 SLF.LibSepFmap <> remove def
+R10715:10723 SLF.LibSepFmap <> map_indom def
+R10726:10735 SLF.LibSepFmap <> map_remove def
+R10700:10704 SLF.LibSepFmap <> indom def
+R10707:10712 SLF.LibSepFmap <> remove def
+R10715:10723 SLF.LibSepFmap <> map_indom def
+R10726:10735 SLF.LibSepFmap <> map_remove def
+prf 10885:10895 <> disjoint_eq
+binder 10906:10907 <> h1:157
+binder 10909:10910 <> h2:158
+R10929:10932 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10976:10976 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10915:10922 SLF.LibSepFmap <> disjoint def
+R10927:10928 SLF.LibSepFmap <> h2:158 var
+R10924:10925 SLF.LibSepFmap <> h1:157 var
+binder 10940:10940 <> x:159
+R10953:10956 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10943:10947 SLF.LibSepFmap <> indom def
+R10952:10952 SLF.LibSepFmap <> x:159 var
+R10949:10950 SLF.LibSepFmap <> h1:157 var
+R10967:10970 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10957:10961 SLF.LibSepFmap <> indom def
+R10966:10966 SLF.LibSepFmap <> x:159 var
+R10963:10964 SLF.LibSepFmap <> h2:158 var
+R10971:10975 Corelib.Init.Logic <> False ind
+R11022:11036 SLF.LibSepFmap <> map_disjoint_eq thm
+R11022:11036 SLF.LibSepFmap <> map_disjoint_eq thm
+prf 11051:11062 <> disjoint_eq'
+binder 11073:11074 <> h1:160
+binder 11076:11077 <> h2:161
+R11096:11099 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11143:11143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11082:11089 SLF.LibSepFmap <> disjoint def
+R11094:11095 SLF.LibSepFmap <> h2:161 var
+R11091:11092 SLF.LibSepFmap <> h1:160 var
+binder 11107:11107 <> x:162
+R11120:11123 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11110:11114 SLF.LibSepFmap <> indom def
+R11119:11119 SLF.LibSepFmap <> x:162 var
+R11116:11117 SLF.LibSepFmap <> h1:160 var
+R11134:11137 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11124:11128 SLF.LibSepFmap <> indom def
+R11133:11133 SLF.LibSepFmap <> x:162 var
+R11130:11131 SLF.LibSepFmap <> h2:161 var
+R11138:11142 Corelib.Init.Logic <> False ind
+R11261:11265 SLF.LibSepFmap <> indom def
+R11268:11276 SLF.LibSepFmap <> map_indom def
+R11261:11265 SLF.LibSepFmap <> indom def
+R11268:11276 SLF.LibSepFmap <> map_indom def
+R11290:11300 SLF.LibLogic <> not_not_inv thm
+R11290:11300 SLF.LibLogic <> not_not_inv thm
+prf 11350:11375 <> disjoint_of_not_indom_both
+binder 11386:11387 <> h1:163
+binder 11389:11390 <> h2:164
+R11395:11395 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11439:11445 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 11403:11403 <> x:165
+R11416:11419 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11406:11410 SLF.LibSepFmap <> indom def
+R11415:11415 SLF.LibSepFmap <> x:165 var
+R11412:11413 SLF.LibSepFmap <> h1:163 var
+R11430:11433 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11420:11424 SLF.LibSepFmap <> indom def
+R11429:11429 SLF.LibSepFmap <> x:165 var
+R11426:11427 SLF.LibSepFmap <> h2:164 var
+R11434:11438 Corelib.Init.Logic <> False ind
+R11446:11453 SLF.LibSepFmap <> disjoint def
+R11458:11459 SLF.LibSepFmap <> h2:164 var
+R11455:11456 SLF.LibSepFmap <> h1:163 var
+R11494:11504 SLF.LibSepFmap <> disjoint_eq thm
+R11494:11504 SLF.LibSepFmap <> disjoint_eq thm
+prf 11519:11545 <> disjoint_inv_not_indom_both
+binder 11556:11557 <> h1:166
+binder 11559:11560 <> h2:167
+binder 11562:11562 <> x:168
+R11581:11586 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11567:11574 SLF.LibSepFmap <> disjoint def
+R11579:11580 SLF.LibSepFmap <> h2:167 var
+R11576:11577 SLF.LibSepFmap <> h1:166 var
+R11597:11602 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11587:11591 SLF.LibSepFmap <> indom def
+R11596:11596 SLF.LibSepFmap <> x:168 var
+R11593:11594 SLF.LibSepFmap <> h1:166 var
+R11613:11618 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11603:11607 SLF.LibSepFmap <> indom def
+R11612:11612 SLF.LibSepFmap <> x:168 var
+R11609:11610 SLF.LibSepFmap <> h2:167 var
+R11619:11623 Corelib.Init.Logic <> False ind
+R11656:11666 SLF.LibSepFmap <> disjoint_eq thm
+R11656:11666 SLF.LibSepFmap <> disjoint_eq thm
+prf 11681:11708 <> disjoint_single_of_not_indom
+binder 11719:11719 <> h:169
+binder 11721:11721 <> x:170
+binder 11723:11723 <> v:171
+R11739:11744 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11728:11729 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R11730:11734 SLF.LibSepFmap <> indom def
+R11738:11738 SLF.LibSepFmap <> x:170 var
+R11736:11736 SLF.LibSepFmap <> h:169 var
+R11745:11752 SLF.LibSepFmap <> disjoint def
+R11767:11767 SLF.LibSepFmap <> h:169 var
+R11755:11760 SLF.LibSepFmap <> single def
+R11764:11764 SLF.LibSepFmap <> v:171 var
+R11762:11762 SLF.LibSepFmap <> x:170 var
+R11803:11810 SLF.LibSepFmap <> disjoint def
+R11813:11824 SLF.LibSepFmap <> map_disjoint def
+R11803:11810 SLF.LibSepFmap <> disjoint def
+R11813:11824 SLF.LibSepFmap <> map_disjoint def
+R11835:11840 SLF.LibSepFmap <> single def
+R11843:11847 SLF.LibSepFmap <> indom def
+R11850:11858 SLF.LibSepFmap <> map_indom def
+R11835:11840 SLF.LibSepFmap <> single def
+R11843:11847 SLF.LibSepFmap <> indom def
+R11850:11858 SLF.LibSepFmap <> map_indom def
+prf 12139:12150 <> disjoint_sym
+binder 12161:12162 <> h1:172
+binder 12164:12165 <> h2:173
+R12178:12183 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12170:12172 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12175:12175 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12173:12174 SLF.LibSepFmap <> h1:172 var
+R12176:12177 SLF.LibSepFmap <> h2:173 var
+R12184:12186 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12189:12189 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12187:12188 SLF.LibSepFmap <> h2:173 var
+R12190:12191 SLF.LibSepFmap <> h1:172 var
+R12237:12252 SLF.LibSepFmap <> map_disjoint_sym thm
+R12237:12252 SLF.LibSepFmap <> map_disjoint_sym thm
+prf 12267:12279 <> disjoint_comm
+binder 12290:12291 <> h1:174
+binder 12293:12294 <> h2:175
+R12307:12309 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12299:12301 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12304:12304 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12302:12303 SLF.LibSepFmap <> h1:174 var
+R12305:12306 SLF.LibSepFmap <> h2:175 var
+R12310:12312 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12315:12315 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12313:12314 SLF.LibSepFmap <> h2:175 var
+R12316:12317 SLF.LibSepFmap <> h1:174 var
+R12339:12350 SLF.LibSepFmap <> disjoint_sym thm
+R12339:12350 SLF.LibSepFmap <> disjoint_sym thm
+prf 12374:12389 <> disjoint_empty_l
+binder 12400:12400 <> h:176
+R12405:12407 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12413:12413 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12408:12412 SLF.LibSepFmap <> empty def
+R12414:12414 SLF.LibSepFmap <> h:176 var
+prf 12467:12482 <> disjoint_empty_r
+binder 12493:12493 <> h:177
+R12498:12500 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12502:12502 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12501:12501 SLF.LibSepFmap <> h:177 var
+R12503:12507 SLF.LibSepFmap <> empty def
+prf 12638:12656 <> disjoint_union_eq_r
+binder 12667:12668 <> h1:178
+binder 12670:12671 <> h2:179
+binder 12673:12674 <> h3:180
+R12695:12700 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12721:12721 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12679:12681 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12684:12685 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12694:12694 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12682:12683 SLF.LibSepFmap <> h1:178 var
+R12688:12691 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R12686:12687 SLF.LibSepFmap <> h2:179 var
+R12692:12693 SLF.LibSepFmap <> h3:180 var
+R12709:12712 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R12701:12703 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12706:12706 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12704:12705 SLF.LibSepFmap <> h1:178 var
+R12707:12708 SLF.LibSepFmap <> h2:179 var
+R12713:12715 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12718:12718 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R12716:12717 SLF.LibSepFmap <> h1:178 var
+R12719:12720 SLF.LibSepFmap <> h3:180 var
+R12781:12788 SLF.LibSepFmap <> disjoint def
+R12791:12795 SLF.LibSepFmap <> union def
+R12781:12788 SLF.LibSepFmap <> disjoint def
+R12791:12795 SLF.LibSepFmap <> union def
+R12816:12827 SLF.LibSepFmap <> map_disjoint def
+R12830:12838 SLF.LibSepFmap <> map_union def
+R12816:12827 SLF.LibSepFmap <> map_disjoint def
+R12830:12838 SLF.LibSepFmap <> map_union def
+prf 13032:13050 <> disjoint_union_eq_l
+binder 13061:13062 <> h1:181
+binder 13064:13065 <> h2:182
+binder 13067:13068 <> h3:183
+R13089:13094 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13115:13115 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13073:13076 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13085:13086 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13079:13082 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R13077:13078 SLF.LibSepFmap <> h2:182 var
+R13083:13084 SLF.LibSepFmap <> h3:183 var
+R13087:13088 SLF.LibSepFmap <> h1:181 var
+R13103:13106 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13095:13097 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13100:13100 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13098:13099 SLF.LibSepFmap <> h1:181 var
+R13101:13102 SLF.LibSepFmap <> h2:182 var
+R13107:13109 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13112:13112 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13110:13111 SLF.LibSepFmap <> h1:181 var
+R13113:13114 SLF.LibSepFmap <> h3:183 var
+R13149:13161 SLF.LibSepFmap <> disjoint_comm thm
+R13149:13161 SLF.LibSepFmap <> disjoint_comm thm
+R13149:13161 SLF.LibSepFmap <> disjoint_comm thm
+R13172:13190 SLF.LibSepFmap <> disjoint_union_eq_r thm
+R13172:13190 SLF.LibSepFmap <> disjoint_union_eq_r thm
+prf 13205:13226 <> disjoint_single_single
+R13244:13244 SLF.LibSepFmap <> FmapProp.A var
+binder 13238:13239 <> x1:184
+binder 13241:13242 <> x2:185
+R13254:13254 SLF.LibSepFmap <> FmapProp.B var
+binder 13248:13249 <> v1:186
+binder 13251:13252 <> v2:187
+R13268:13273 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13262:13265 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R13260:13261 SLF.LibSepFmap <> x1:184 var
+R13266:13267 SLF.LibSepFmap <> x2:185 var
+R13274:13277 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13290:13292 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13305:13305 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13278:13283 SLF.LibSepFmap <> single def
+R13288:13289 SLF.LibSepFmap <> v1:186 var
+R13285:13286 SLF.LibSepFmap <> x1:184 var
+R13293:13298 SLF.LibSepFmap <> single def
+R13303:13304 SLF.LibSepFmap <> v2:187 var
+R13300:13301 SLF.LibSepFmap <> x2:185 var
+prf 13383:13413 <> disjoint_single_single_same_inv
+R13427:13427 SLF.LibSepFmap <> FmapProp.A var
+binder 13425:13425 <> x:188
+R13437:13437 SLF.LibSepFmap <> FmapProp.B var
+binder 13431:13432 <> v1:189
+binder 13434:13435 <> v2:190
+R13473:13478 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13443:13446 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13458:13460 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13472:13472 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13447:13452 SLF.LibSepFmap <> single def
+R13456:13457 SLF.LibSepFmap <> v1:189 var
+R13454:13454 SLF.LibSepFmap <> x:188 var
+R13461:13466 SLF.LibSepFmap <> single def
+R13470:13471 SLF.LibSepFmap <> v2:190 var
+R13468:13468 SLF.LibSepFmap <> x:188 var
+R13479:13483 Corelib.Init.Logic <> False ind
+prf 13579:13595 <> disjoint_3_unfold
+binder 13606:13607 <> h1:191
+binder 13609:13610 <> h2:192
+binder 13612:13613 <> h3:193
+R13629:13632 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13665:13665 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13618:13620 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R13623:13623 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R13626:13626 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R13621:13622 SLF.LibSepFmap <> h1:191 var
+R13624:13625 SLF.LibSepFmap <> h2:192 var
+R13627:13628 SLF.LibSepFmap <> h3:193 var
+R13641:13644 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13633:13635 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13638:13638 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13636:13637 SLF.LibSepFmap <> h1:191 var
+R13639:13640 SLF.LibSepFmap <> h2:192 var
+R13653:13656 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13645:13647 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13650:13650 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13648:13649 SLF.LibSepFmap <> h2:192 var
+R13651:13652 SLF.LibSepFmap <> h3:193 var
+R13657:13659 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13662:13662 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13660:13661 SLF.LibSepFmap <> h1:191 var
+R13663:13664 SLF.LibSepFmap <> h3:193 var
+prf 13699:13717 <> disjoint_single_set
+binder 13728:13728 <> h:194
+binder 13730:13730 <> l:195
+binder 13732:13733 <> v1:196
+binder 13735:13736 <> v2:197
+R13759:13764 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13741:13744 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13756:13757 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13745:13750 SLF.LibSepFmap <> single def
+R13754:13755 SLF.LibSepFmap <> v1:196 var
+R13752:13752 SLF.LibSepFmap <> l:195 var
+R13758:13758 SLF.LibSepFmap <> h:194 var
+R13765:13768 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13780:13781 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R13769:13774 SLF.LibSepFmap <> single def
+R13778:13779 SLF.LibSepFmap <> v2:197 var
+R13776:13776 SLF.LibSepFmap <> l:195 var
+R13782:13782 SLF.LibSepFmap <> h:194 var
+R13818:13825 SLF.LibSepFmap <> disjoint def
+R13828:13833 SLF.LibSepFmap <> single def
+R13836:13847 SLF.LibSepFmap <> map_disjoint def
+R13818:13825 SLF.LibSepFmap <> disjoint def
+R13828:13833 SLF.LibSepFmap <> single def
+R13836:13847 SLF.LibSepFmap <> map_disjoint def
+prf 13935:13951 <> disjoint_update_l
+binder 13962:13963 <> h1:198
+binder 13965:13966 <> h2:199
+binder 13968:13968 <> x:200
+binder 13970:13970 <> v:201
+R13989:13994 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13975:13982 SLF.LibSepFmap <> disjoint def
+R13987:13988 SLF.LibSepFmap <> h2:199 var
+R13984:13985 SLF.LibSepFmap <> h1:198 var
+R14005:14010 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13995:13999 SLF.LibSepFmap <> indom def
+R14004:14004 SLF.LibSepFmap <> x:200 var
+R14001:14002 SLF.LibSepFmap <> h1:198 var
+R14011:14018 SLF.LibSepFmap <> disjoint def
+R14036:14037 SLF.LibSepFmap <> h2:199 var
+R14021:14026 SLF.LibSepFmap <> update def
+R14033:14033 SLF.LibSepFmap <> v:201 var
+R14031:14031 SLF.LibSepFmap <> x:200 var
+R14028:14029 SLF.LibSepFmap <> h1:198 var
+R14077:14087 SLF.LibSepFmap <> disjoint_eq thm
+R14077:14087 SLF.LibSepFmap <> disjoint_eq thm
+R14077:14087 SLF.LibSepFmap <> disjoint_eq thm
+R14123:14137 SLF.LibSepFmap <> indom_update_eq thm
+R14123:14137 SLF.LibSepFmap <> indom_update_eq thm
+R14123:14137 SLF.LibSepFmap <> indom_update_eq thm
+prf 14214:14234 <> disjoint_update_not_r
+binder 14245:14246 <> h1:202
+binder 14248:14249 <> h2:203
+binder 14251:14251 <> x:204
+binder 14253:14253 <> v:205
+R14272:14277 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14258:14265 SLF.LibSepFmap <> disjoint def
+R14270:14271 SLF.LibSepFmap <> h2:203 var
+R14267:14268 SLF.LibSepFmap <> h1:202 var
+R14290:14295 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14278:14279 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R14280:14284 SLF.LibSepFmap <> indom def
+R14289:14289 SLF.LibSepFmap <> x:204 var
+R14286:14287 SLF.LibSepFmap <> h2:203 var
+R14296:14303 SLF.LibSepFmap <> disjoint def
+R14321:14322 SLF.LibSepFmap <> h2:203 var
+R14306:14311 SLF.LibSepFmap <> update def
+R14318:14318 SLF.LibSepFmap <> v:205 var
+R14316:14316 SLF.LibSepFmap <> x:204 var
+R14313:14314 SLF.LibSepFmap <> h1:202 var
+R14362:14372 SLF.LibSepFmap <> disjoint_eq thm
+R14362:14372 SLF.LibSepFmap <> disjoint_eq thm
+R14362:14372 SLF.LibSepFmap <> disjoint_eq thm
+R14408:14422 SLF.LibSepFmap <> indom_update_eq thm
+R14408:14422 SLF.LibSepFmap <> indom_update_eq thm
+R14408:14422 SLF.LibSepFmap <> indom_update_eq thm
+prf 14498:14514 <> disjoint_remove_l
+binder 14525:14526 <> h1:206
+binder 14528:14529 <> h2:207
+binder 14531:14531 <> x:208
+R14550:14555 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14536:14543 SLF.LibSepFmap <> disjoint def
+R14548:14549 SLF.LibSepFmap <> h2:207 var
+R14545:14546 SLF.LibSepFmap <> h1:206 var
+R14556:14563 SLF.LibSepFmap <> disjoint def
+R14579:14580 SLF.LibSepFmap <> h2:207 var
+R14566:14571 SLF.LibSepFmap <> remove def
+R14576:14576 SLF.LibSepFmap <> x:208 var
+R14573:14574 SLF.LibSepFmap <> h1:206 var
+R14616:14626 SLF.LibSepFmap <> disjoint_eq thm
+R14616:14626 SLF.LibSepFmap <> disjoint_eq thm
+R14616:14626 SLF.LibSepFmap <> disjoint_eq thm
+R14663:14677 SLF.LibSepFmap <> indom_remove_eq thm
+R14663:14677 SLF.LibSepFmap <> indom_remove_eq thm
+prf 14788:14797 <> union_self
+binder 14808:14808 <> h:209
+R14819:14821 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14814:14817 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R14813:14813 SLF.LibSepFmap <> h:209 var
+R14818:14818 SLF.LibSepFmap <> h:209 var
+R14822:14822 SLF.LibSepFmap <> h:209 var
+R14861:14867 SLF.LibSepFmap <> make_eq thm
+R14861:14867 SLF.LibSepFmap <> make_eq thm
+R14896:14904 SLF.LibSepFmap <> map_union def
+prf 14933:14945 <> union_empty_l
+binder 14956:14956 <> h:210
+R14971:14973 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14966:14969 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R14961:14965 SLF.LibSepFmap <> empty def
+R14970:14970 SLF.LibSepFmap <> h:210 var
+R14974:14974 SLF.LibSepFmap <> h:210 var
+R15013:15017 SLF.LibSepFmap <> union def
+R15020:15028 SLF.LibSepFmap <> map_union def
+R15031:15035 SLF.LibSepFmap <> empty def
+R15054:15060 SLF.LibSepFmap <> make_eq thm
+R15054:15060 SLF.LibSepFmap <> make_eq thm
+prf 15075:15087 <> union_empty_r
+binder 15098:15098 <> h:211
+R15113:15115 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15104:15107 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15103:15103 SLF.LibSepFmap <> h:211 var
+R15108:15112 SLF.LibSepFmap <> empty def
+R15116:15116 SLF.LibSepFmap <> h:211 var
+R15155:15159 SLF.LibSepFmap <> union def
+R15162:15170 SLF.LibSepFmap <> map_union def
+R15173:15177 SLF.LibSepFmap <> empty def
+R15195:15201 SLF.LibSepFmap <> make_eq thm
+R15195:15201 SLF.LibSepFmap <> make_eq thm
+prf 15243:15262 <> union_eq_empty_inv_l
+binder 15273:15274 <> h1:212
+binder 15276:15277 <> h2:213
+R15298:15303 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15290:15292 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15284:15287 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15282:15283 SLF.LibSepFmap <> h1:212 var
+R15288:15289 SLF.LibSepFmap <> h2:213 var
+R15293:15297 SLF.LibSepFmap <> empty def
+R15306:15308 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15304:15305 SLF.LibSepFmap <> h1:212 var
+R15309:15313 SLF.LibSepFmap <> empty def
+R15382:15388 SLF.LibSepFmap <> make_eq thm
+R15382:15388 SLF.LibSepFmap <> make_eq thm
+R15411:15419 SLF.LibSepFmap <> map_union def
+R15411:15419 SLF.LibSepFmap <> map_union def
+R15430:15437 SLF.LibEqual <> fun_eq_1 thm
+R15430:15437 SLF.LibEqual <> fun_eq_1 thm
+prf 15484:15503 <> union_eq_empty_inv_r
+binder 15514:15515 <> h1:214
+binder 15517:15518 <> h2:215
+R15539:15544 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15531:15533 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15525:15528 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15523:15524 SLF.LibSepFmap <> h1:214 var
+R15529:15530 SLF.LibSepFmap <> h2:215 var
+R15534:15538 SLF.LibSepFmap <> empty def
+R15547:15549 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15545:15546 SLF.LibSepFmap <> h2:215 var
+R15550:15554 SLF.LibSepFmap <> empty def
+R15623:15629 SLF.LibSepFmap <> make_eq thm
+R15623:15629 SLF.LibSepFmap <> make_eq thm
+R15652:15660 SLF.LibSepFmap <> map_union def
+R15652:15660 SLF.LibSepFmap <> map_union def
+R15671:15678 SLF.LibEqual <> fun_eq_1 thm
+R15671:15678 SLF.LibEqual <> fun_eq_1 thm
+prf 15725:15746 <> union_comm_of_disjoint
+binder 15757:15758 <> h1:216
+binder 15760:15761 <> h2:217
+R15774:15779 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15766:15768 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R15771:15771 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R15769:15770 SLF.LibSepFmap <> h1:216 var
+R15772:15773 SLF.LibSepFmap <> h2:217 var
+R15788:15790 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15782:15785 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15780:15781 SLF.LibSepFmap <> h1:216 var
+R15786:15787 SLF.LibSepFmap <> h2:217 var
+R15793:15796 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15791:15792 SLF.LibSepFmap <> h2:217 var
+R15797:15798 SLF.LibSepFmap <> h1:216 var
+R15856:15862 SLF.LibSepFmap <> make_eq thm
+R15856:15862 SLF.LibSepFmap <> make_eq thm
+R15891:15904 SLF.LibSepFmap <> map_union_comm thm
+R15891:15904 SLF.LibSepFmap <> map_union_comm thm
+prf 15919:15937 <> union_comm_of_agree
+binder 15948:15949 <> h1:218
+binder 15951:15952 <> h2:219
+R15968:15973 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15957:15961 SLF.LibSepFmap <> agree def
+R15966:15967 SLF.LibSepFmap <> h2:219 var
+R15963:15964 SLF.LibSepFmap <> h1:218 var
+R15982:15984 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15976:15979 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15974:15975 SLF.LibSepFmap <> h1:218 var
+R15980:15981 SLF.LibSepFmap <> h2:219 var
+R15987:15990 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R15985:15986 SLF.LibSepFmap <> h2:219 var
+R15991:15992 SLF.LibSepFmap <> h1:218 var
+R16050:16056 SLF.LibSepFmap <> make_eq thm
+R16050:16056 SLF.LibSepFmap <> make_eq thm
+R16103:16111 SLF.LibSepFmap <> map_union def
+R16103:16111 SLF.LibSepFmap <> map_union def
+prf 16190:16200 <> union_assoc
+binder 16211:16212 <> h1:220
+binder 16214:16215 <> h2:221
+binder 16217:16218 <> h3:222
+R16239:16241 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16223:16223 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16232:16236 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16226:16229 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16224:16225 SLF.LibSepFmap <> h1:220 var
+R16230:16231 SLF.LibSepFmap <> h2:221 var
+R16237:16238 SLF.LibSepFmap <> h3:222 var
+R16244:16248 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16257:16257 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16242:16243 SLF.LibSepFmap <> h1:220 var
+R16251:16254 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16249:16250 SLF.LibSepFmap <> h2:221 var
+R16255:16256 SLF.LibSepFmap <> h3:222 var
+R16315:16319 SLF.LibSepFmap <> union def
+R16315:16319 SLF.LibSepFmap <> union def
+R16338:16344 SLF.LibSepFmap <> make_eq thm
+R16338:16344 SLF.LibSepFmap <> make_eq thm
+R16364:16372 SLF.LibSepFmap <> map_union def
+prf 16405:16428 <> union_eq_inv_of_disjoint
+binder 16439:16440 <> h2:223
+binder 16442:16443 <> h1:224
+binder 16445:16447 <> h1':225
+R16460:16465 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16452:16454 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R16457:16457 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R16455:16456 SLF.LibSepFmap <> h1:224 var
+R16458:16459 SLF.LibSepFmap <> h2:223 var
+R16475:16480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16466:16468 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R16472:16472 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R16469:16471 SLF.LibSepFmap <> h1':225 var
+R16473:16474 SLF.LibSepFmap <> h2:223 var
+R16501:16506 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16489:16491 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16483:16486 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16481:16482 SLF.LibSepFmap <> h1:224 var
+R16487:16488 SLF.LibSepFmap <> h2:223 var
+R16495:16498 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R16492:16494 SLF.LibSepFmap <> h1':225 var
+R16499:16500 SLF.LibSepFmap <> h2:223 var
+R16509:16511 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16507:16508 SLF.LibSepFmap <> h1:224 var
+R16512:16514 SLF.LibSepFmap <> h1':225 var
+R16582:16588 SLF.LibSepFmap <> make_eq thm
+R16582:16588 SLF.LibSepFmap <> make_eq thm
+R16647:16665 SLF.LibSepFmap <> eq_inv_fmap_data_eq thm
+R16668:16669 SLF.LibTactics <> rm def
+R16647:16665 SLF.LibSepFmap <> eq_inv_fmap_data_eq thm
+R16668:16669 SLF.LibTactics <> rm def
+R16695:16703 SLF.LibSepFmap <> map_union def
+R16695:16703 SLF.LibSepFmap <> map_union def
+prf 16911:16920 <> agree_refl
+binder 16931:16931 <> h:226
+R16936:16940 SLF.LibSepFmap <> agree def
+R16944:16944 SLF.LibSepFmap <> h:226 var
+R16942:16942 SLF.LibSepFmap <> h:226 var
+prf 17010:17018 <> agree_sym
+binder 17029:17030 <> f1:227
+binder 17032:17033 <> f2:228
+R17049:17054 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17038:17042 SLF.LibSepFmap <> agree def
+R17047:17048 SLF.LibSepFmap <> f2:228 var
+R17044:17045 SLF.LibSepFmap <> f1:227 var
+R17055:17059 SLF.LibSepFmap <> agree def
+R17064:17065 SLF.LibSepFmap <> f1:227 var
+R17061:17062 SLF.LibSepFmap <> f2:228 var
+prf 17149:17165 <> agree_of_disjoint
+binder 17176:17177 <> h1:229
+binder 17179:17180 <> h2:230
+R17199:17204 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17185:17192 SLF.LibSepFmap <> disjoint def
+R17197:17198 SLF.LibSepFmap <> h2:230 var
+R17194:17195 SLF.LibSepFmap <> h1:229 var
+R17205:17209 SLF.LibSepFmap <> agree def
+R17214:17215 SLF.LibSepFmap <> h2:230 var
+R17211:17212 SLF.LibSepFmap <> h1:229 var
+prf 17302:17314 <> agree_empty_l
+binder 17325:17325 <> h:231
+R17330:17334 SLF.LibSepFmap <> agree def
+R17342:17342 SLF.LibSepFmap <> h:231 var
+R17336:17340 SLF.LibSepFmap <> empty def
+prf 17409:17421 <> agree_empty_r
+binder 17432:17432 <> h:232
+R17437:17441 SLF.LibSepFmap <> agree def
+R17445:17449 SLF.LibSepFmap <> empty def
+R17443:17443 SLF.LibSepFmap <> h:232 var
+R17472:17480 SLF.LibSepFmap <> agree_sym thm
+R17483:17495 SLF.LibSepFmap <> agree_empty_l thm
+R17472:17480 SLF.LibSepFmap <> agree_sym thm
+R17483:17495 SLF.LibSepFmap <> agree_empty_l thm
+prf 17517:17529 <> agree_union_l
+binder 17540:17541 <> f1:233
+binder 17543:17544 <> f2:234
+binder 17546:17547 <> f3:235
+R17563:17568 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17552:17556 SLF.LibSepFmap <> agree def
+R17561:17562 SLF.LibSepFmap <> f3:235 var
+R17558:17559 SLF.LibSepFmap <> f1:233 var
+R17580:17585 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17569:17573 SLF.LibSepFmap <> agree def
+R17578:17579 SLF.LibSepFmap <> f3:235 var
+R17575:17576 SLF.LibSepFmap <> f2:234 var
+R17586:17590 SLF.LibSepFmap <> agree def
+R17603:17604 SLF.LibSepFmap <> f3:235 var
+R17595:17598 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R17593:17594 SLF.LibSepFmap <> f1:233 var
+R17599:17600 SLF.LibSepFmap <> f2:234 var
+R17714:17722 SLF.LibSepFmap <> map_union def
+R17714:17722 SLF.LibSepFmap <> map_union def
+R17732:17740 SLF.LibSepFmap <> fmap_data proj
+R17732:17740 SLF.LibSepFmap <> fmap_data proj
+prf 17809:17821 <> agree_union_r
+binder 17832:17833 <> f1:236
+binder 17835:17836 <> f2:237
+binder 17838:17839 <> f3:238
+R17855:17860 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17844:17848 SLF.LibSepFmap <> agree def
+R17853:17854 SLF.LibSepFmap <> f2:237 var
+R17850:17851 SLF.LibSepFmap <> f1:236 var
+R17872:17877 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17861:17865 SLF.LibSepFmap <> agree def
+R17870:17871 SLF.LibSepFmap <> f3:238 var
+R17867:17868 SLF.LibSepFmap <> f1:236 var
+R17878:17882 SLF.LibSepFmap <> agree def
+R17890:17893 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R17888:17889 SLF.LibSepFmap <> f2:237 var
+R17894:17895 SLF.LibSepFmap <> f3:238 var
+R17884:17885 SLF.LibSepFmap <> f1:236 var
+R17919:17927 SLF.LibSepFmap <> agree_sym thm
+R17930:17942 SLF.LibSepFmap <> agree_union_l thm
+R17919:17927 SLF.LibSepFmap <> agree_sym thm
+R17930:17942 SLF.LibSepFmap <> agree_union_l thm
+prf 17964:17977 <> agree_union_lr
+binder 17988:17989 <> f1:239
+binder 17991:17992 <> g1:240
+binder 17994:17995 <> f2:241
+binder 17997:17998 <> g2:242
+R18014:18019 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18003:18007 SLF.LibSepFmap <> agree def
+R18012:18013 SLF.LibSepFmap <> g2:242 var
+R18009:18010 SLF.LibSepFmap <> g1:240 var
+R18039:18044 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18020:18022 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R18025:18025 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R18028:18029 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R18038:18038 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R18023:18024 SLF.LibSepFmap <> f1:239 var
+R18026:18027 SLF.LibSepFmap <> f2:241 var
+R18032:18035 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18030:18031 SLF.LibSepFmap <> g1:240 var
+R18036:18037 SLF.LibSepFmap <> g2:242 var
+R18045:18049 SLF.LibSepFmap <> agree def
+R18065:18068 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18063:18064 SLF.LibSepFmap <> f2:241 var
+R18069:18070 SLF.LibSepFmap <> g2:242 var
+R18054:18057 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18052:18053 SLF.LibSepFmap <> f1:239 var
+R18058:18059 SLF.LibSepFmap <> g1:240 var
+R18124:18142 SLF.LibSepFmap <> disjoint_union_eq_r thm
+R18124:18142 SLF.LibSepFmap <> disjoint_union_eq_r thm
+R18124:18142 SLF.LibSepFmap <> disjoint_union_eq_r thm
+R18159:18171 SLF.LibSepFmap <> agree_union_l thm
+R18181:18193 SLF.LibSepFmap <> agree_union_r thm
+R18220:18236 SLF.LibSepFmap <> agree_of_disjoint thm
+R18159:18171 SLF.LibSepFmap <> agree_union_l thm
+R18181:18193 SLF.LibSepFmap <> agree_union_r thm
+R18181:18193 SLF.LibSepFmap <> agree_union_r thm
+R18220:18236 SLF.LibSepFmap <> agree_of_disjoint thm
+R18220:18236 SLF.LibSepFmap <> agree_of_disjoint thm
+R18220:18236 SLF.LibSepFmap <> agree_of_disjoint thm
+R18220:18236 SLF.LibSepFmap <> agree_of_disjoint thm
+prf 18261:18278 <> agree_union_ll_inv
+binder 18289:18290 <> f1:243
+binder 18292:18293 <> f2:244
+binder 18295:18296 <> f3:245
+R18320:18325 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18301:18305 SLF.LibSepFmap <> agree def
+R18318:18319 SLF.LibSepFmap <> f3:245 var
+R18310:18313 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18308:18309 SLF.LibSepFmap <> f1:243 var
+R18314:18315 SLF.LibSepFmap <> f2:244 var
+R18326:18330 SLF.LibSepFmap <> agree def
+R18335:18336 SLF.LibSepFmap <> f3:245 var
+R18332:18333 SLF.LibSepFmap <> f1:243 var
+R18421:18429 SLF.LibSepFmap <> map_union def
+R18421:18429 SLF.LibSepFmap <> map_union def
+prf 18474:18491 <> agree_union_rl_inv
+binder 18502:18503 <> f1:246
+binder 18505:18506 <> f2:247
+binder 18508:18509 <> f3:248
+R18533:18538 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18514:18518 SLF.LibSepFmap <> agree def
+R18526:18529 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18524:18525 SLF.LibSepFmap <> f2:247 var
+R18530:18531 SLF.LibSepFmap <> f3:248 var
+R18520:18521 SLF.LibSepFmap <> f1:246 var
+R18539:18543 SLF.LibSepFmap <> agree def
+R18548:18549 SLF.LibSepFmap <> f2:247 var
+R18545:18546 SLF.LibSepFmap <> f1:246 var
+R18572:18589 SLF.LibSepFmap <> agree_union_ll_inv thm
+R18592:18600 SLF.LibSepFmap <> agree_sym thm
+R18572:18589 SLF.LibSepFmap <> agree_union_ll_inv thm
+R18592:18600 SLF.LibSepFmap <> agree_sym thm
+prf 18622:18651 <> agree_union_lr_inv_agree_agree
+binder 18662:18663 <> f1:249
+binder 18665:18666 <> f2:250
+binder 18668:18669 <> f3:251
+R18693:18698 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18674:18678 SLF.LibSepFmap <> agree def
+R18691:18692 SLF.LibSepFmap <> f3:251 var
+R18683:18686 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18681:18682 SLF.LibSepFmap <> f1:249 var
+R18687:18688 SLF.LibSepFmap <> f2:250 var
+R18710:18715 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18699:18703 SLF.LibSepFmap <> agree def
+R18708:18709 SLF.LibSepFmap <> f2:250 var
+R18705:18706 SLF.LibSepFmap <> f1:249 var
+R18716:18720 SLF.LibSepFmap <> agree def
+R18725:18726 SLF.LibSepFmap <> f3:251 var
+R18722:18723 SLF.LibSepFmap <> f2:250 var
+R18767:18785 SLF.LibSepFmap <> union_comm_of_agree thm
+R18767:18785 SLF.LibSepFmap <> union_comm_of_agree thm
+R18810:18827 SLF.LibSepFmap <> agree_union_ll_inv thm
+R18810:18827 SLF.LibSepFmap <> agree_union_ll_inv thm
+prf 18842:18865 <> agree_union_rr_inv_agree
+binder 18876:18877 <> f1:252
+binder 18879:18880 <> f2:253
+binder 18882:18883 <> f3:254
+R18907:18912 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18888:18892 SLF.LibSepFmap <> agree def
+R18900:18903 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R18898:18899 SLF.LibSepFmap <> f2:253 var
+R18904:18905 SLF.LibSepFmap <> f3:254 var
+R18894:18895 SLF.LibSepFmap <> f1:252 var
+R18924:18929 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18913:18917 SLF.LibSepFmap <> agree def
+R18922:18923 SLF.LibSepFmap <> f3:254 var
+R18919:18920 SLF.LibSepFmap <> f2:253 var
+R18930:18934 SLF.LibSepFmap <> agree def
+R18939:18940 SLF.LibSepFmap <> f3:254 var
+R18936:18937 SLF.LibSepFmap <> f1:252 var
+R18963:18992 SLF.LibSepFmap <> agree_union_lr_inv_agree_agree thm
+R18995:19003 SLF.LibSepFmap <> agree_sym thm
+R18963:18992 SLF.LibSepFmap <> agree_union_lr_inv_agree_agree thm
+R18995:19003 SLF.LibSepFmap <> agree_sym thm
+prf 19025:19041 <> agree_union_l_inv
+binder 19052:19053 <> f1:255
+binder 19055:19056 <> f2:256
+binder 19058:19059 <> f3:257
+R19083:19088 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19064:19068 SLF.LibSepFmap <> agree def
+R19081:19082 SLF.LibSepFmap <> f3:257 var
+R19073:19076 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R19071:19072 SLF.LibSepFmap <> f1:255 var
+R19077:19078 SLF.LibSepFmap <> f2:256 var
+R19100:19108 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19089:19093 SLF.LibSepFmap <> agree def
+R19098:19099 SLF.LibSepFmap <> f2:256 var
+R19095:19096 SLF.LibSepFmap <> f1:255 var
+R19120:19125 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R19109:19113 SLF.LibSepFmap <> agree def
+R19118:19119 SLF.LibSepFmap <> f3:257 var
+R19115:19116 SLF.LibSepFmap <> f1:255 var
+R19126:19130 SLF.LibSepFmap <> agree def
+R19135:19136 SLF.LibSepFmap <> f3:257 var
+R19132:19133 SLF.LibSepFmap <> f2:256 var
+R19187:19204 SLF.LibSepFmap <> agree_union_ll_inv thm
+R19187:19204 SLF.LibSepFmap <> agree_union_ll_inv thm
+R19221:19250 SLF.LibSepFmap <> agree_union_lr_inv_agree_agree thm
+R19221:19250 SLF.LibSepFmap <> agree_union_lr_inv_agree_agree thm
+prf 19267:19283 <> agree_union_r_inv
+binder 19294:19295 <> f1:258
+binder 19297:19298 <> f2:259
+binder 19300:19301 <> f3:260
+R19325:19330 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19306:19310 SLF.LibSepFmap <> agree def
+R19318:19321 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R19316:19317 SLF.LibSepFmap <> f2:259 var
+R19322:19323 SLF.LibSepFmap <> f3:260 var
+R19312:19313 SLF.LibSepFmap <> f1:258 var
+R19342:19350 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19331:19335 SLF.LibSepFmap <> agree def
+R19340:19341 SLF.LibSepFmap <> f3:260 var
+R19337:19338 SLF.LibSepFmap <> f2:259 var
+R19362:19367 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R19351:19355 SLF.LibSepFmap <> agree def
+R19360:19361 SLF.LibSepFmap <> f2:259 var
+R19357:19358 SLF.LibSepFmap <> f1:258 var
+R19368:19372 SLF.LibSepFmap <> agree def
+R19377:19378 SLF.LibSepFmap <> f3:260 var
+R19374:19375 SLF.LibSepFmap <> f1:258 var
+R19401:19409 SLF.LibSepFmap <> agree_sym thm
+R19401:19409 SLF.LibSepFmap <> agree_sym thm
+R19441:19457 SLF.LibSepFmap <> agree_union_l_inv thm
+R19441:19457 SLF.LibSepFmap <> agree_union_l_inv thm
+prf 19569:19579 <> read_single
+R19594:19598 SLF.LibLogic <> Inhab class
+R19600:19600 SLF.LibSepFmap <> FmapProp.B var
+binder 19591:19592 <> IB:261
+binder 19603:19603 <> x:262
+binder 19605:19605 <> v:263
+R19629:19631 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19610:19613 SLF.LibSepFmap <> read def
+R19628:19628 SLF.LibSepFmap <> x:262 var
+R19616:19621 SLF.LibSepFmap <> single def
+R19625:19625 SLF.LibSepFmap <> v:263 var
+R19623:19623 SLF.LibSepFmap <> x:262 var
+R19632:19632 SLF.LibSepFmap <> v:263 var
+R19665:19668 SLF.LibSepFmap <> read def
+R19671:19676 SLF.LibSepFmap <> single def
+prf 19708:19719 <> read_union_l
+R19734:19738 SLF.LibLogic <> Inhab class
+R19740:19740 SLF.LibSepFmap <> FmapProp.B var
+binder 19731:19732 <> IB:264
+binder 19743:19744 <> h1:265
+binder 19746:19747 <> h2:266
+binder 19749:19749 <> x:267
+R19764:19769 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19754:19758 SLF.LibSepFmap <> indom def
+R19763:19763 SLF.LibSepFmap <> x:267 var
+R19760:19761 SLF.LibSepFmap <> h1:265 var
+R19790:19792 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19770:19773 SLF.LibSepFmap <> read def
+R19789:19789 SLF.LibSepFmap <> x:267 var
+R19776:19780 SLF.LibSepFmap <> union def
+R19785:19786 SLF.LibSepFmap <> h2:266 var
+R19782:19783 SLF.LibSepFmap <> h1:265 var
+R19793:19796 SLF.LibSepFmap <> read def
+R19801:19801 SLF.LibSepFmap <> x:267 var
+R19798:19799 SLF.LibSepFmap <> h1:265 var
+R19834:19837 SLF.LibSepFmap <> read def
+R19840:19844 SLF.LibSepFmap <> union def
+R19847:19855 SLF.LibSepFmap <> map_union def
+R19876:19884 SLF.LibSepFmap <> fmap_data proj
+R19876:19884 SLF.LibSepFmap <> fmap_data proj
+prf 19917:19928 <> read_union_r
+R19943:19947 SLF.LibLogic <> Inhab class
+R19949:19949 SLF.LibSepFmap <> FmapProp.B var
+binder 19940:19941 <> IB:268
+binder 19952:19953 <> h1:269
+binder 19955:19956 <> h2:270
+binder 19958:19958 <> x:271
+R19975:19980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19963:19964 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R19965:19969 SLF.LibSepFmap <> indom def
+R19974:19974 SLF.LibSepFmap <> x:271 var
+R19971:19972 SLF.LibSepFmap <> h1:269 var
+R20001:20003 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19981:19984 SLF.LibSepFmap <> read def
+R20000:20000 SLF.LibSepFmap <> x:271 var
+R19987:19991 SLF.LibSepFmap <> union def
+R19996:19997 SLF.LibSepFmap <> h2:270 var
+R19993:19994 SLF.LibSepFmap <> h1:269 var
+R20004:20007 SLF.LibSepFmap <> read def
+R20012:20012 SLF.LibSepFmap <> x:271 var
+R20009:20010 SLF.LibSepFmap <> h2:270 var
+R20045:20048 SLF.LibSepFmap <> read def
+R20051:20055 SLF.LibSepFmap <> union def
+R20058:20066 SLF.LibSepFmap <> map_union def
+R20087:20095 SLF.LibSepFmap <> fmap_data proj
+R20087:20095 SLF.LibSepFmap <> fmap_data proj
+prf 20264:20285 <> update_eq_union_single
+binder 20296:20296 <> h:272
+binder 20298:20298 <> x:273
+binder 20300:20300 <> v:274
+R20317:20319 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20305:20310 SLF.LibSepFmap <> update def
+R20316:20316 SLF.LibSepFmap <> v:274 var
+R20314:20314 SLF.LibSepFmap <> x:273 var
+R20312:20312 SLF.LibSepFmap <> h:272 var
+R20320:20324 SLF.LibSepFmap <> union def
+R20339:20339 SLF.LibSepFmap <> h:272 var
+R20327:20332 SLF.LibSepFmap <> single def
+R20336:20336 SLF.LibSepFmap <> v:274 var
+R20334:20334 SLF.LibSepFmap <> x:273 var
+prf 20373:20384 <> update_empty
+binder 20395:20395 <> x:275
+binder 20397:20397 <> v:276
+R20418:20420 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20402:20407 SLF.LibSepFmap <> update def
+R20417:20417 SLF.LibSepFmap <> v:276 var
+R20415:20415 SLF.LibSepFmap <> x:275 var
+R20409:20413 SLF.LibSepFmap <> empty def
+R20421:20426 SLF.LibSepFmap <> single def
+R20430:20430 SLF.LibSepFmap <> v:276 var
+R20428:20428 SLF.LibSepFmap <> x:275 var
+R20464:20485 SLF.LibSepFmap <> update_eq_union_single thm
+R20464:20485 SLF.LibSepFmap <> update_eq_union_single thm
+R20464:20485 SLF.LibSepFmap <> update_eq_union_single thm
+R20497:20509 SLF.LibSepFmap <> union_empty_r thm
+R20497:20509 SLF.LibSepFmap <> union_empty_r thm
+prf 20524:20536 <> update_single
+binder 20547:20547 <> x:277
+binder 20549:20549 <> v:278
+binder 20551:20551 <> w:279
+R20579:20581 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20556:20561 SLF.LibSepFmap <> update def
+R20578:20578 SLF.LibSepFmap <> w:279 var
+R20576:20576 SLF.LibSepFmap <> x:277 var
+R20564:20569 SLF.LibSepFmap <> single def
+R20573:20573 SLF.LibSepFmap <> v:278 var
+R20571:20571 SLF.LibSepFmap <> x:277 var
+R20582:20587 SLF.LibSepFmap <> single def
+R20591:20591 SLF.LibSepFmap <> w:279 var
+R20589:20589 SLF.LibSepFmap <> x:277 var
+R20625:20646 SLF.LibSepFmap <> update_eq_union_single thm
+R20625:20646 SLF.LibSepFmap <> update_eq_union_single thm
+R20625:20646 SLF.LibSepFmap <> update_eq_union_single thm
+R20658:20664 SLF.LibSepFmap <> make_eq thm
+R20658:20664 SLF.LibSepFmap <> make_eq thm
+R20686:20694 SLF.LibSepFmap <> map_union def
+R20697:20702 SLF.LibSepFmap <> single def
+prf 20734:20747 <> update_union_l
+binder 20758:20759 <> h1:280
+binder 20761:20762 <> h2:281
+binder 20764:20764 <> x:282
+binder 20766:20766 <> v:283
+R20781:20786 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20771:20775 SLF.LibSepFmap <> indom def
+R20780:20780 SLF.LibSepFmap <> x:282 var
+R20777:20778 SLF.LibSepFmap <> h1:280 var
+R20811:20813 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20787:20792 SLF.LibSepFmap <> update def
+R20810:20810 SLF.LibSepFmap <> v:283 var
+R20808:20808 SLF.LibSepFmap <> x:282 var
+R20795:20799 SLF.LibSepFmap <> union def
+R20804:20805 SLF.LibSepFmap <> h2:281 var
+R20801:20802 SLF.LibSepFmap <> h1:280 var
+R20814:20818 SLF.LibSepFmap <> union def
+R20836:20837 SLF.LibSepFmap <> h2:281 var
+R20821:20826 SLF.LibSepFmap <> update def
+R20833:20833 SLF.LibSepFmap <> v:283 var
+R20831:20831 SLF.LibSepFmap <> x:282 var
+R20828:20829 SLF.LibSepFmap <> h1:280 var
+R20876:20897 SLF.LibSepFmap <> update_eq_union_single thm
+R20876:20897 SLF.LibSepFmap <> update_eq_union_single thm
+R20876:20897 SLF.LibSepFmap <> update_eq_union_single thm
+R20876:20897 SLF.LibSepFmap <> update_eq_union_single thm
+R20876:20897 SLF.LibSepFmap <> update_eq_union_single thm
+R20909:20915 SLF.LibSepFmap <> make_eq thm
+R20909:20915 SLF.LibSepFmap <> make_eq thm
+R20937:20945 SLF.LibSepFmap <> map_union def
+R20948:20952 SLF.LibSepFmap <> union def
+R20955:20963 SLF.LibSepFmap <> map_union def
+prf 20995:21008 <> update_union_r
+binder 21019:21020 <> h1:284
+binder 21022:21023 <> h2:285
+binder 21025:21025 <> x:286
+binder 21027:21027 <> v:287
+R21044:21049 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21032:21033 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R21034:21038 SLF.LibSepFmap <> indom def
+R21043:21043 SLF.LibSepFmap <> x:286 var
+R21040:21041 SLF.LibSepFmap <> h1:284 var
+R21074:21076 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21050:21055 SLF.LibSepFmap <> update def
+R21073:21073 SLF.LibSepFmap <> v:287 var
+R21071:21071 SLF.LibSepFmap <> x:286 var
+R21058:21062 SLF.LibSepFmap <> union def
+R21067:21068 SLF.LibSepFmap <> h2:285 var
+R21064:21065 SLF.LibSepFmap <> h1:284 var
+R21077:21081 SLF.LibSepFmap <> union def
+R21087:21092 SLF.LibSepFmap <> update def
+R21099:21099 SLF.LibSepFmap <> v:287 var
+R21097:21097 SLF.LibSepFmap <> x:286 var
+R21094:21095 SLF.LibSepFmap <> h2:285 var
+R21083:21084 SLF.LibSepFmap <> h1:284 var
+R21141:21145 SLF.LibLogic <> Inhab class
+R21147:21147 SLF.LibSepFmap <> FmapProp.B var
+R21141:21145 SLF.LibLogic <> Inhab class
+R21147:21147 SLF.LibSepFmap <> FmapProp.B var
+R21160:21171 SLF.LibLogic <> Inhab_of_val thm
+R21160:21171 SLF.LibLogic <> Inhab_of_val thm
+R21193:21214 SLF.LibSepFmap <> update_eq_union_single thm
+R21193:21214 SLF.LibSepFmap <> update_eq_union_single thm
+R21193:21214 SLF.LibSepFmap <> update_eq_union_single thm
+R21193:21214 SLF.LibSepFmap <> update_eq_union_single thm
+R21193:21214 SLF.LibSepFmap <> update_eq_union_single thm
+R21226:21232 SLF.LibSepFmap <> make_eq thm
+R21226:21232 SLF.LibSepFmap <> make_eq thm
+R21254:21262 SLF.LibSepFmap <> map_union def
+R21265:21269 SLF.LibSepFmap <> union def
+R21272:21280 SLF.LibSepFmap <> map_union def
+R21320:21328 SLF.LibSepFmap <> fmap_data proj
+R21320:21328 SLF.LibSepFmap <> fmap_data proj
+prf 21405:21422 <> update_union_not_r
+binder 21433:21434 <> h1:288
+binder 21436:21437 <> h2:289
+binder 21439:21439 <> x:290
+binder 21441:21441 <> v:291
+R21458:21463 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21446:21447 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R21448:21452 SLF.LibSepFmap <> indom def
+R21457:21457 SLF.LibSepFmap <> x:290 var
+R21454:21455 SLF.LibSepFmap <> h2:289 var
+R21488:21490 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21464:21469 SLF.LibSepFmap <> update def
+R21487:21487 SLF.LibSepFmap <> v:291 var
+R21485:21485 SLF.LibSepFmap <> x:290 var
+R21472:21476 SLF.LibSepFmap <> union def
+R21481:21482 SLF.LibSepFmap <> h2:289 var
+R21478:21479 SLF.LibSepFmap <> h1:288 var
+R21491:21495 SLF.LibSepFmap <> union def
+R21513:21514 SLF.LibSepFmap <> h2:289 var
+R21498:21503 SLF.LibSepFmap <> update def
+R21510:21510 SLF.LibSepFmap <> v:291 var
+R21508:21508 SLF.LibSepFmap <> x:290 var
+R21505:21506 SLF.LibSepFmap <> h1:288 var
+R21553:21574 SLF.LibSepFmap <> update_eq_union_single thm
+R21553:21574 SLF.LibSepFmap <> update_eq_union_single thm
+R21553:21574 SLF.LibSepFmap <> update_eq_union_single thm
+R21553:21574 SLF.LibSepFmap <> update_eq_union_single thm
+R21553:21574 SLF.LibSepFmap <> update_eq_union_single thm
+R21586:21592 SLF.LibSepFmap <> make_eq thm
+R21586:21592 SLF.LibSepFmap <> make_eq thm
+R21614:21622 SLF.LibSepFmap <> map_union def
+R21625:21629 SLF.LibSepFmap <> union def
+R21632:21640 SLF.LibSepFmap <> map_union def
+prf 21672:21689 <> update_union_not_l
+binder 21700:21701 <> h1:292
+binder 21703:21704 <> h2:293
+binder 21706:21706 <> x:294
+binder 21708:21708 <> v:295
+R21725:21730 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21713:21714 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R21715:21719 SLF.LibSepFmap <> indom def
+R21724:21724 SLF.LibSepFmap <> x:294 var
+R21721:21722 SLF.LibSepFmap <> h1:292 var
+R21755:21757 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21731:21736 SLF.LibSepFmap <> update def
+R21754:21754 SLF.LibSepFmap <> v:295 var
+R21752:21752 SLF.LibSepFmap <> x:294 var
+R21739:21743 SLF.LibSepFmap <> union def
+R21748:21749 SLF.LibSepFmap <> h2:293 var
+R21745:21746 SLF.LibSepFmap <> h1:292 var
+R21758:21762 SLF.LibSepFmap <> union def
+R21768:21773 SLF.LibSepFmap <> update def
+R21780:21780 SLF.LibSepFmap <> v:295 var
+R21778:21778 SLF.LibSepFmap <> x:294 var
+R21775:21776 SLF.LibSepFmap <> h2:293 var
+R21764:21765 SLF.LibSepFmap <> h1:292 var
+R21822:21826 SLF.LibLogic <> Inhab class
+R21828:21828 SLF.LibSepFmap <> FmapProp.B var
+R21822:21826 SLF.LibLogic <> Inhab class
+R21828:21828 SLF.LibSepFmap <> FmapProp.B var
+R21841:21852 SLF.LibLogic <> Inhab_of_val thm
+R21841:21852 SLF.LibLogic <> Inhab_of_val thm
+R21874:21895 SLF.LibSepFmap <> update_eq_union_single thm
+R21874:21895 SLF.LibSepFmap <> update_eq_union_single thm
+R21874:21895 SLF.LibSepFmap <> update_eq_union_single thm
+R21874:21895 SLF.LibSepFmap <> update_eq_union_single thm
+R21874:21895 SLF.LibSepFmap <> update_eq_union_single thm
+R21907:21913 SLF.LibSepFmap <> make_eq thm
+R21907:21913 SLF.LibSepFmap <> make_eq thm
+R21935:21943 SLF.LibSepFmap <> map_union def
+R21946:21950 SLF.LibSepFmap <> union def
+R21953:21961 SLF.LibSepFmap <> map_union def
+R22001:22009 SLF.LibSepFmap <> fmap_data proj
+R22001:22009 SLF.LibSepFmap <> fmap_data proj
+prf 22177:22189 <> remove_single
+binder 22200:22200 <> x:296
+binder 22202:22202 <> v:297
+R22228:22230 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22207:22212 SLF.LibSepFmap <> remove def
+R22227:22227 SLF.LibSepFmap <> x:296 var
+R22215:22220 SLF.LibSepFmap <> single def
+R22224:22224 SLF.LibSepFmap <> v:297 var
+R22222:22222 SLF.LibSepFmap <> x:296 var
+R22231:22235 SLF.LibSepFmap <> empty def
+R22268:22278 SLF.LibSepFmap <> fmap_extens thm
+R22268:22278 SLF.LibSepFmap <> fmap_extens thm
+R22300:22305 SLF.LibSepFmap <> remove def
+R22308:22317 SLF.LibSepFmap <> map_remove def
+R22320:22325 SLF.LibSepFmap <> single def
+R22328:22332 SLF.LibSepFmap <> empty def
+prf 22376:22398 <> remove_disjoint_union_l
+binder 22409:22410 <> h1:298
+binder 22412:22413 <> h2:299
+binder 22415:22415 <> x:300
+R22430:22435 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22420:22424 SLF.LibSepFmap <> indom def
+R22429:22429 SLF.LibSepFmap <> x:300 var
+R22426:22427 SLF.LibSepFmap <> h1:298 var
+R22450:22455 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22436:22443 SLF.LibSepFmap <> disjoint def
+R22448:22449 SLF.LibSepFmap <> h2:299 var
+R22445:22446 SLF.LibSepFmap <> h1:298 var
+R22478:22480 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22456:22461 SLF.LibSepFmap <> remove def
+R22477:22477 SLF.LibSepFmap <> x:300 var
+R22464:22468 SLF.LibSepFmap <> union def
+R22473:22474 SLF.LibSepFmap <> h2:299 var
+R22470:22471 SLF.LibSepFmap <> h1:298 var
+R22481:22485 SLF.LibSepFmap <> union def
+R22501:22502 SLF.LibSepFmap <> h2:299 var
+R22488:22493 SLF.LibSepFmap <> remove def
+R22498:22498 SLF.LibSepFmap <> x:300 var
+R22495:22496 SLF.LibSepFmap <> h1:298 var
+R22539:22549 SLF.LibSepFmap <> fmap_extens thm
+R22539:22549 SLF.LibSepFmap <> fmap_extens thm
+R22572:22582 SLF.LibSepFmap <> disjoint_eq thm
+R22572:22582 SLF.LibSepFmap <> disjoint_eq thm
+R22572:22582 SLF.LibSepFmap <> disjoint_eq thm
+R22621:22622 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R22623:22627 SLF.LibSepFmap <> indom def
+R22621:22622 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R22623:22627 SLF.LibSepFmap <> indom def
+R22645:22650 SLF.LibSepFmap <> remove def
+R22653:22662 SLF.LibSepFmap <> map_remove def
+R22665:22669 SLF.LibSepFmap <> union def
+R22672:22680 SLF.LibSepFmap <> map_union def
+R22683:22688 SLF.LibSepFmap <> single def
+R22744:22748 SLF.LibSepFmap <> indom def
+R22751:22759 SLF.LibSepFmap <> map_indom def
+R22744:22748 SLF.LibSepFmap <> indom def
+R22751:22759 SLF.LibSepFmap <> map_indom def
+prf 22825:22845 <> remove_union_single_l
+binder 22856:22856 <> h:301
+binder 22858:22858 <> x:302
+binder 22860:22860 <> v:303
+R22876:22881 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22865:22866 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R22867:22871 SLF.LibSepFmap <> indom def
+R22875:22875 SLF.LibSepFmap <> x:302 var
+R22873:22873 SLF.LibSepFmap <> h:301 var
+R22913:22915 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22882:22887 SLF.LibSepFmap <> remove def
+R22912:22912 SLF.LibSepFmap <> x:302 var
+R22890:22894 SLF.LibSepFmap <> union def
+R22909:22909 SLF.LibSepFmap <> h:301 var
+R22897:22902 SLF.LibSepFmap <> single def
+R22906:22906 SLF.LibSepFmap <> v:303 var
+R22904:22904 SLF.LibSepFmap <> x:302 var
+R22916:22916 SLF.LibSepFmap <> h:301 var
+R22951:22961 SLF.LibSepFmap <> fmap_extens thm
+R22951:22961 SLF.LibSepFmap <> fmap_extens thm
+R22983:22988 SLF.LibSepFmap <> remove def
+R22991:23000 SLF.LibSepFmap <> map_remove def
+R23003:23007 SLF.LibSepFmap <> union def
+R23010:23018 SLF.LibSepFmap <> map_union def
+R23021:23026 SLF.LibSepFmap <> single def
+R23079:23083 SLF.LibSepFmap <> indom def
+R23086:23094 SLF.LibSepFmap <> map_indom def
+R23079:23083 SLF.LibSepFmap <> indom def
+R23086:23094 SLF.LibSepFmap <> map_indom def
+R23157:23164 SLF.LibSepFmap FmapProp <> sec
+R23203:23213 SLF.LibSepFmap <> union_assoc thm
+R23203:23213 SLF.LibSepFmap <> union_assoc thm
+R23234:23255 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R23234:23255 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R23276:23294 SLF.LibSepFmap <> union_comm_of_agree thm
+R23276:23294 SLF.LibSepFmap <> union_comm_of_agree thm
+mod 23762:23774 <> DisjointHints
+R23852:23864 SLF.LibSepFmap DisjointHints <> mod
+R23893:23911 SLF.LibSepFmap <> disjoint_union_eq_l thm
+R23915:23933 SLF.LibSepFmap <> disjoint_union_eq_r thm
+R23937:23953 SLF.LibSepFmap <> disjoint_3_unfold thm
+prf 24256:24268 <> disjoint_demo
+binder 24279:24279 <> A:304
+binder 24281:24281 <> B:305
+R24299:24302 SLF.LibSepFmap <> fmap indrec
+R24306:24306 SLF.LibSepFmap <> B:305 var
+R24304:24304 SLF.LibSepFmap <> A:304 var
+binder 24284:24285 <> h1:306
+binder 24287:24288 <> h2:307
+binder 24290:24291 <> h3:308
+binder 24293:24294 <> h4:309
+binder 24296:24297 <> h5:310
+R24325:24330 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24314:24316 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24312:24313 SLF.LibSepFmap <> h1:306 var
+R24319:24322 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R24317:24318 SLF.LibSepFmap <> h2:307 var
+R24323:24324 SLF.LibSepFmap <> h3:308 var
+R24339:24344 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24331:24333 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R24336:24336 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R24334:24335 SLF.LibSepFmap <> h2:307 var
+R24337:24338 SLF.LibSepFmap <> h3:308 var
+R24356:24361 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24345:24347 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24350:24350 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24353:24353 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24348:24349 SLF.LibSepFmap <> h1:306 var
+R24351:24352 SLF.LibSepFmap <> h4:309 var
+R24354:24355 SLF.LibSepFmap <> h5:310 var
+R24373:24376 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R24362:24364 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24367:24367 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24370:24370 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R24365:24366 SLF.LibSepFmap <> h3:308 var
+R24368:24369 SLF.LibSepFmap <> h2:307 var
+R24371:24372 SLF.LibSepFmap <> h5:310 var
+R24377:24379 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R24382:24382 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R24380:24381 SLF.LibSepFmap <> h4:309 var
+R24383:24384 SLF.LibSepFmap <> h5:310 var
+R24659:24669 SLF.LibSepFmap <> union_assoc thm
+R24673:24685 SLF.LibSepFmap <> union_empty_l thm
+R24689:24701 SLF.LibSepFmap <> union_empty_r thm
+sec 25050:25056 <> StateEq
+var 25070:25070 StateEq A
+var 25072:25072 StateEq B
+R25102:25105 SLF.LibSepFmap <> fmap indrec
+R25109:25109 SLF.LibSepFmap <> StateEq.B var
+R25107:25107 SLF.LibSepFmap <> StateEq.A var
+prf 25368:25384 <> union_eq_cancel_1
+binder 25395:25396 <> h1:315
+binder 25398:25399 <> h2:316
+binder 25401:25403 <> h2':317
+R25416:25421 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25410:25412 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25408:25409 SLF.LibSepFmap <> h2:316 var
+R25413:25415 SLF.LibSepFmap <> h2':317 var
+R25430:25432 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25424:25427 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25422:25423 SLF.LibSepFmap <> h1:315 var
+R25428:25429 SLF.LibSepFmap <> h2:316 var
+R25435:25438 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25433:25434 SLF.LibSepFmap <> h1:315 var
+R25439:25441 SLF.LibSepFmap <> h2':317 var
+prf 25490:25507 <> union_eq_cancel_1'
+binder 25518:25519 <> h1:318
+R25526:25528 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25524:25525 SLF.LibSepFmap <> h1:318 var
+R25529:25530 SLF.LibSepFmap <> h1:318 var
+prf 25572:25588 <> union_eq_cancel_2
+binder 25599:25600 <> h1:319
+binder 25602:25604 <> h1':320
+binder 25606:25607 <> h2:321
+binder 25609:25611 <> h2':322
+R25625:25630 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25616:25618 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R25621:25621 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R25619:25620 SLF.LibSepFmap <> h1:319 var
+R25622:25624 SLF.LibSepFmap <> h1':320 var
+R25646:25651 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25633:25635 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25631:25632 SLF.LibSepFmap <> h2:321 var
+R25639:25642 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25636:25638 SLF.LibSepFmap <> h1':320 var
+R25643:25645 SLF.LibSepFmap <> h2':322 var
+R25660:25662 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25654:25657 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25652:25653 SLF.LibSepFmap <> h1:319 var
+R25658:25659 SLF.LibSepFmap <> h2:321 var
+R25666:25669 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25663:25665 SLF.LibSepFmap <> h1':320 var
+R25672:25675 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25670:25671 SLF.LibSepFmap <> h1:319 var
+R25676:25678 SLF.LibSepFmap <> h2':322 var
+R25722:25732 SLF.LibSepFmap <> union_assoc thm
+R25722:25732 SLF.LibSepFmap <> union_assoc thm
+R25722:25732 SLF.LibSepFmap <> union_assoc thm
+R25746:25767 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R25746:25767 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R25746:25767 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R25746:25767 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R25789:25799 SLF.LibSepFmap <> union_assoc thm
+R25789:25799 SLF.LibSepFmap <> union_assoc thm
+prf 25820:25837 <> union_eq_cancel_2'
+binder 25848:25849 <> h1:323
+binder 25851:25853 <> h1':324
+binder 25855:25856 <> h2:325
+R25870:25875 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25861:25863 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R25866:25866 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R25864:25865 SLF.LibSepFmap <> h1:323 var
+R25867:25869 SLF.LibSepFmap <> h1':324 var
+R25884:25889 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25878:25880 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25876:25877 SLF.LibSepFmap <> h2:325 var
+R25881:25883 SLF.LibSepFmap <> h1':324 var
+R25898:25900 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25892:25895 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25890:25891 SLF.LibSepFmap <> h1:323 var
+R25896:25897 SLF.LibSepFmap <> h2:325 var
+R25904:25907 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R25901:25903 SLF.LibSepFmap <> h1':324 var
+R25908:25909 SLF.LibSepFmap <> h1:323 var
+R25949:25970 SLF.LibSepFmap <> union_comm_of_disjoint thm
+R25949:25970 SLF.LibSepFmap <> union_comm_of_disjoint thm
+prf 25985:26001 <> union_eq_cancel_3
+binder 26012:26013 <> h1:326
+binder 26015:26017 <> h1':327
+binder 26019:26020 <> h2:328
+binder 26022:26024 <> h2':329
+binder 26026:26028 <> h3':330
+R26051:26056 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26033:26035 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26038:26039 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26050:26050 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26036:26037 SLF.LibSepFmap <> h1:326 var
+R26043:26046 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26040:26042 SLF.LibSepFmap <> h1':327 var
+R26047:26049 SLF.LibSepFmap <> h2':329 var
+R26079:26084 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26059:26061 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26057:26058 SLF.LibSepFmap <> h2:328 var
+R26065:26068 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26062:26064 SLF.LibSepFmap <> h1':327 var
+R26072:26075 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26069:26071 SLF.LibSepFmap <> h2':329 var
+R26076:26078 SLF.LibSepFmap <> h3':330 var
+R26093:26095 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26087:26090 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26085:26086 SLF.LibSepFmap <> h1:326 var
+R26091:26092 SLF.LibSepFmap <> h2:328 var
+R26099:26102 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26096:26098 SLF.LibSepFmap <> h1':327 var
+R26106:26109 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26103:26105 SLF.LibSepFmap <> h2':329 var
+R26112:26115 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26110:26111 SLF.LibSepFmap <> h1:326 var
+R26116:26118 SLF.LibSepFmap <> h3':330 var
+R26165:26175 SLF.LibSepFmap <> union_assoc thm
+R26165:26175 SLF.LibSepFmap <> union_assoc thm
+R26165:26175 SLF.LibSepFmap <> union_assoc thm
+R26205:26215 SLF.LibSepFmap <> union_assoc thm
+R26228:26231 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26205:26215 SLF.LibSepFmap <> union_assoc thm
+R26228:26231 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26205:26215 SLF.LibSepFmap <> union_assoc thm
+R26228:26231 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26248:26264 SLF.LibSepFmap <> union_eq_cancel_2 thm
+R26248:26264 SLF.LibSepFmap <> union_eq_cancel_2 thm
+prf 26279:26296 <> union_eq_cancel_3'
+binder 26307:26308 <> h1:331
+binder 26310:26312 <> h1':332
+binder 26314:26315 <> h2:333
+binder 26317:26319 <> h2':334
+R26342:26347 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26324:26326 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26329:26330 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26341:26341 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26327:26328 SLF.LibSepFmap <> h1:331 var
+R26334:26337 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26331:26333 SLF.LibSepFmap <> h1':332 var
+R26338:26340 SLF.LibSepFmap <> h2':334 var
+R26363:26368 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26350:26352 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26348:26349 SLF.LibSepFmap <> h2:333 var
+R26356:26359 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26353:26355 SLF.LibSepFmap <> h1':332 var
+R26360:26362 SLF.LibSepFmap <> h2':334 var
+R26377:26379 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26371:26374 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26369:26370 SLF.LibSepFmap <> h1:331 var
+R26375:26376 SLF.LibSepFmap <> h2:333 var
+R26383:26386 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26380:26382 SLF.LibSepFmap <> h1':332 var
+R26390:26393 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26387:26389 SLF.LibSepFmap <> h2':334 var
+R26394:26395 SLF.LibSepFmap <> h1:331 var
+R26442:26452 SLF.LibSepFmap <> union_assoc thm
+R26442:26452 SLF.LibSepFmap <> union_assoc thm
+R26442:26452 SLF.LibSepFmap <> union_assoc thm
+R26476:26493 SLF.LibSepFmap <> union_eq_cancel_2' thm
+R26476:26493 SLF.LibSepFmap <> union_eq_cancel_2' thm
+prf 26508:26524 <> union_eq_cancel_4
+binder 26535:26536 <> h1:335
+binder 26538:26540 <> h1':336
+binder 26542:26543 <> h2:337
+binder 26545:26547 <> h2':338
+binder 26549:26551 <> h3':339
+binder 26553:26555 <> h4':340
+R26587:26592 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26560:26562 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26565:26566 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26586:26586 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26563:26564 SLF.LibSepFmap <> h1:335 var
+R26567:26567 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26578:26582 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26571:26574 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26568:26570 SLF.LibSepFmap <> h1':336 var
+R26575:26577 SLF.LibSepFmap <> h2':338 var
+R26583:26585 SLF.LibSepFmap <> h3':339 var
+R26622:26627 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26595:26597 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26593:26594 SLF.LibSepFmap <> h2:337 var
+R26601:26604 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26598:26600 SLF.LibSepFmap <> h1':336 var
+R26608:26611 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26605:26607 SLF.LibSepFmap <> h2':338 var
+R26615:26618 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26612:26614 SLF.LibSepFmap <> h3':339 var
+R26619:26621 SLF.LibSepFmap <> h4':340 var
+R26636:26638 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26630:26633 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26628:26629 SLF.LibSepFmap <> h1:335 var
+R26634:26635 SLF.LibSepFmap <> h2:337 var
+R26642:26645 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26639:26641 SLF.LibSepFmap <> h1':336 var
+R26649:26652 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26646:26648 SLF.LibSepFmap <> h2':338 var
+R26656:26659 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26653:26655 SLF.LibSepFmap <> h3':339 var
+R26662:26665 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26660:26661 SLF.LibSepFmap <> h1:335 var
+R26666:26668 SLF.LibSepFmap <> h4':340 var
+R26715:26725 SLF.LibSepFmap <> union_assoc thm
+R26739:26742 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26715:26725 SLF.LibSepFmap <> union_assoc thm
+R26739:26742 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26715:26725 SLF.LibSepFmap <> union_assoc thm
+R26739:26742 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26764:26774 SLF.LibSepFmap <> union_assoc thm
+R26788:26791 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26794:26797 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26764:26774 SLF.LibSepFmap <> union_assoc thm
+R26788:26791 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26794:26797 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26764:26774 SLF.LibSepFmap <> union_assoc thm
+R26788:26791 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26794:26797 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26814:26830 SLF.LibSepFmap <> union_eq_cancel_3 thm
+R26814:26830 SLF.LibSepFmap <> union_eq_cancel_3 thm
+prf 26845:26862 <> union_eq_cancel_4'
+binder 26873:26874 <> h1:341
+binder 26876:26878 <> h1':342
+binder 26880:26881 <> h2:343
+binder 26883:26885 <> h2':344
+binder 26887:26889 <> h3':345
+R26919:26924 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26894:26896 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26899:26900 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26918:26918 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R26897:26898 SLF.LibSepFmap <> h1:341 var
+R26904:26907 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26901:26903 SLF.LibSepFmap <> h1':342 var
+R26911:26914 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26908:26910 SLF.LibSepFmap <> h2':344 var
+R26915:26917 SLF.LibSepFmap <> h3':345 var
+R26947:26952 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26927:26929 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26925:26926 SLF.LibSepFmap <> h2:343 var
+R26933:26936 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26930:26932 SLF.LibSepFmap <> h1':342 var
+R26940:26943 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26937:26939 SLF.LibSepFmap <> h2':344 var
+R26944:26946 SLF.LibSepFmap <> h3':345 var
+R26961:26963 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26955:26958 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26953:26954 SLF.LibSepFmap <> h1:341 var
+R26959:26960 SLF.LibSepFmap <> h2:343 var
+R26967:26970 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26964:26966 SLF.LibSepFmap <> h1':342 var
+R26974:26977 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26971:26973 SLF.LibSepFmap <> h2':344 var
+R26981:26984 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R26978:26980 SLF.LibSepFmap <> h3':345 var
+R26985:26986 SLF.LibSepFmap <> h1:341 var
+R27033:27043 SLF.LibSepFmap <> union_assoc thm
+R27033:27043 SLF.LibSepFmap <> union_assoc thm
+R27033:27043 SLF.LibSepFmap <> union_assoc thm
+R27067:27084 SLF.LibSepFmap <> union_eq_cancel_3' thm
+R27067:27084 SLF.LibSepFmap <> union_eq_cancel_3' thm
+R27097:27103 SLF.LibSepFmap StateEq <> sec
+R27180:27182 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27180:27182 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27229:27231 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27222:27225 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27235:27238 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27229:27231 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27222:27225 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27235:27238 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27285:27287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27278:27281 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27292:27295 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27285:27287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27278:27281 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27292:27295 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27342:27344 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27335:27338 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27349:27352 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27356:27359 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27342:27344 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27335:27338 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27349:27352 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27356:27359 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27406:27408 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27399:27402 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27413:27416 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27421:27424 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27406:27408 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27399:27402 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27413:27416 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27421:27424 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27471:27473 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27464:27467 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27478:27481 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27486:27489 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27493:27496 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27471:27473 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27464:27467 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27478:27481 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27486:27489 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27493:27496 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27543:27545 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27536:27539 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27550:27553 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27558:27561 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27566:27569 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27543:27545 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27536:27539 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27550:27553 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27558:27561 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27566:27569 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27616:27618 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27609:27612 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27623:27626 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27631:27634 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27639:27642 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27646:27649 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27616:27618 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27609:27612 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27623:27626 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27631:27634 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27639:27642 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27646:27649 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R27664:27680 SLF.LibSepFmap <> union_eq_cancel_4 thm
+R27583:27600 SLF.LibSepFmap <> union_eq_cancel_4' thm
+R27511:27527 SLF.LibSepFmap <> union_eq_cancel_3 thm
+R27438:27455 SLF.LibSepFmap <> union_eq_cancel_3' thm
+R27374:27390 SLF.LibSepFmap <> union_eq_cancel_2 thm
+R27309:27326 SLF.LibSepFmap <> union_eq_cancel_2' thm
+R27253:27269 SLF.LibSepFmap <> union_eq_cancel_1 thm
+R27196:27213 SLF.LibSepFmap <> union_eq_cancel_1' thm
+R27830:27832 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R27834:27834 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R27830:27832 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R27834:27834 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R27861:27863 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R27865:27865 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R27867:27867 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R27861:27863 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R27865:27865 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R27867:27867 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+prf 28014:28025 <> fmap_eq_demo
+binder 28036:28036 <> A:346
+binder 28038:28038 <> B:347
+R28056:28059 SLF.LibSepFmap <> fmap indrec
+R28063:28063 SLF.LibSepFmap <> B:347 var
+R28061:28061 SLF.LibSepFmap <> A:346 var
+binder 28041:28042 <> h1:348
+binder 28044:28045 <> h2:349
+binder 28047:28048 <> h3:350
+binder 28050:28051 <> h4:351
+binder 28053:28054 <> h5:352
+R28080:28085 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28069:28071 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28074:28074 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28077:28077 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28072:28073 SLF.LibSepFmap <> h1:348 var
+R28075:28076 SLF.LibSepFmap <> h2:349 var
+R28078:28079 SLF.LibSepFmap <> h3:350 var
+R28111:28116 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28086:28089 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28104:28105 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28108:28108 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x_x not
+R28092:28095 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28090:28091 SLF.LibSepFmap <> h1:348 var
+R28098:28101 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28096:28097 SLF.LibSepFmap <> h2:349 var
+R28102:28103 SLF.LibSepFmap <> h3:350 var
+R28106:28107 SLF.LibSepFmap <> h4:351 var
+R28109:28110 SLF.LibSepFmap <> h5:352 var
+R28130:28135 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28119:28121 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28117:28118 SLF.LibSepFmap <> h1:348 var
+R28124:28127 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28122:28123 SLF.LibSepFmap <> h2:349 var
+R28128:28129 SLF.LibSepFmap <> h3:350 var
+R28150:28152 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28138:28141 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28136:28137 SLF.LibSepFmap <> h4:351 var
+R28144:28147 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28142:28143 SLF.LibSepFmap <> h1:348 var
+R28148:28149 SLF.LibSepFmap <> h5:352 var
+R28155:28158 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28153:28154 SLF.LibSepFmap <> h2:349 var
+R28161:28164 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28159:28160 SLF.LibSepFmap <> h5:352 var
+R28167:28170 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28165:28166 SLF.LibSepFmap <> h4:351 var
+R28171:28172 SLF.LibSepFmap <> h3:350 var
+R28243:28244 Corelib.Init.Datatypes <> tt constr
+R28279:28280 Corelib.Init.Datatypes <> tt constr
+R28300:28301 Corelib.Init.Datatypes <> tt constr
+def 28673:28678 <> conseq
+binder 28681:28681 <> B:353
+R28693:28696 Corelib.Init.Datatypes <> list ind
+R28698:28698 SLF.LibSepFmap <> B:353 var
+binder 28690:28691 <> vs:354
+R28704:28706 Corelib.Init.Datatypes <> nat ind
+binder 28702:28702 <> l:355
+R28711:28714 SLF.LibSepFmap <> fmap indrec
+R28720:28720 SLF.LibSepFmap <> B:353 var
+R28716:28718 Corelib.Init.Datatypes <> nat ind
+R28733:28734 SLF.LibSepFmap <> vs:354 var
+R28745:28747 Corelib.Init.Datatypes <> nil constr
+R28752:28756 SLF.LibSepFmap <> empty def
+R28763:28764 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R28772:28772 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28783:28788 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28805:28805 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28773:28778 SLF.LibSepFmap <> single def
+R28780:28780 SLF.LibSepFmap <> l:355 var
+R28789:28794 SLF.LibSepFmap <> conseq:356 def
+R28801:28801 Corelib.Init.Datatypes <> S constr
+R28803:28803 SLF.LibSepFmap <> l:355 var
+prf 28821:28830 <> conseq_nil
+binder 28841:28841 <> B:358
+R28846:28848 Corelib.Init.Datatypes <> nat ind
+binder 28844:28844 <> l:359
+R28871:28873 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28854:28859 SLF.LibSepFmap <> conseq def
+R28870:28870 SLF.LibSepFmap <> l:359 var
+R28863:28865 Corelib.Init.Datatypes <> nil constr
+R28867:28867 SLF.LibSepFmap <> B:358 var
+R28874:28878 SLF.LibSepFmap <> empty def
+prf 28912:28922 <> conseq_cons
+binder 28933:28933 <> B:360
+R28938:28940 Corelib.Init.Datatypes <> nat ind
+binder 28936:28936 <> l:361
+R28946:28946 SLF.LibSepFmap <> B:360 var
+binder 28944:28944 <> v:362
+R28953:28956 Corelib.Init.Datatypes <> list ind
+R28958:28958 SLF.LibSepFmap <> B:360 var
+binder 28950:28951 <> vs:363
+R28980:28982 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28964:28969 SLF.LibSepFmap <> conseq def
+R28979:28979 SLF.LibSepFmap <> l:361 var
+R28973:28974 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R28972:28972 SLF.LibSepFmap <> v:362 var
+R28975:28976 SLF.LibSepFmap <> vs:363 var
+R28983:28983 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28994:28999 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R29015:29015 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R28984:28989 SLF.LibSepFmap <> single def
+R28993:28993 SLF.LibSepFmap <> v:362 var
+R28991:28991 SLF.LibSepFmap <> l:361 var
+R29000:29005 SLF.LibSepFmap <> conseq def
+R29011:29011 Corelib.Init.Datatypes <> S constr
+R29013:29013 SLF.LibSepFmap <> l:361 var
+R29007:29008 SLF.LibSepFmap <> vs:363 var
+prf 29049:29060 <> conseq_cons'
+binder 29071:29071 <> B:364
+R29076:29078 Corelib.Init.Datatypes <> nat ind
+binder 29074:29074 <> l:365
+R29084:29084 SLF.LibSepFmap <> B:364 var
+binder 29082:29082 <> v:366
+R29091:29094 Corelib.Init.Datatypes <> list ind
+R29096:29096 SLF.LibSepFmap <> B:364 var
+binder 29088:29089 <> vs:367
+R29118:29120 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29102:29107 SLF.LibSepFmap <> conseq def
+R29117:29117 SLF.LibSepFmap <> l:365 var
+R29111:29112 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R29110:29110 SLF.LibSepFmap <> v:366 var
+R29113:29114 SLF.LibSepFmap <> vs:367 var
+R29121:29121 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R29132:29137 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R29153:29153 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R29122:29127 SLF.LibSepFmap <> single def
+R29131:29131 SLF.LibSepFmap <> v:366 var
+R29129:29129 SLF.LibSepFmap <> l:365 var
+R29138:29143 SLF.LibSepFmap <> conseq def
+R29150:29150 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R29149:29149 SLF.LibSepFmap <> l:365 var
+R29145:29146 SLF.LibSepFmap <> vs:367 var
+R29194:29196 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29192:29192 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R29197:29197 Corelib.Init.Datatypes <> S constr
+R29194:29196 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29192:29192 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R29197:29197 Corelib.Init.Datatypes <> S constr
+R29214:29224 SLF.LibSepFmap <> conseq_cons thm
+R29214:29224 SLF.LibSepFmap <> conseq_cons thm
+R29247:29252 SLF.LibSepFmap <> conseq def
+R29279:29288 SLF.LibSepFmap <> conseq_nil thm
+R29290:29300 SLF.LibSepFmap <> conseq_cons thm
+def 29439:29451 <> loc_fresh_gen
+R29458:29461 Corelib.Init.Datatypes <> list ind
+R29463:29465 Corelib.Init.Datatypes <> nat ind
+binder 29454:29454 <> L:368
+R29475:29477 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R29478:29487 SLF.LibList <> fold_right def
+R29496:29496 SLF.LibSepFmap <> L:368 var
+R29494:29494 Corelib.Init.Datatypes <> O constr
+R29489:29492 Corelib.Init.Peano <> plus abbrev
+prf 29511:29523 <> loc_fresh_ind
+binder 29534:29534 <> l:369
+binder 29536:29536 <> L:370
+R29548:29553 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29541:29543 SLF.LibList <> mem ind
+R29547:29547 SLF.LibSepFmap <> L:370 var
+R29545:29545 SLF.LibSepFmap <> l:369 var
+R29556:29558 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R29555:29555 SLF.LibSepFmap <> l:369 var
+R29559:29571 SLF.LibSepFmap <> loc_fresh_gen def
+R29573:29573 SLF.LibSepFmap <> L:370 var
+R29615:29627 SLF.LibSepFmap <> loc_fresh_gen def
+prf 29729:29744 <> loc_fresh_nat_ge
+R29758:29761 Corelib.Init.Datatypes <> list ind
+R29763:29765 Corelib.Init.Datatypes <> nat ind
+binder 29756:29756 <> L:371
+R29771:29778 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R29784:29786 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R29781:29783 Corelib.Init.Datatypes <> nat ind
+binder 29779:29779 <> l:372
+R29797:29799 Corelib.Init.Datatypes <> nat ind
+binder 29795:29795 <> i:373
+R29803:29804 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R29805:29807 SLF.LibList <> mem ind
+R29819:29819 SLF.LibSepFmap <> L:371 var
+R29811:29811 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R29810:29810 SLF.LibSepFmap <> l:372 var
+R29812:29812 SLF.LibSepFmap <> i:373 var
+R29855:29867 SLF.LibSepFmap <> loc_fresh_gen def
+R29855:29867 SLF.LibSepFmap <> loc_fresh_gen def
+R29893:29905 SLF.LibSepFmap <> loc_fresh_ind thm
+R29893:29905 SLF.LibSepFmap <> loc_fresh_ind thm
+prf 30041:30053 <> loc_fresh_nat
+R30067:30070 Corelib.Init.Datatypes <> list ind
+R30072:30074 Corelib.Init.Datatypes <> nat ind
+binder 30065:30065 <> L:374
+R30080:30087 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R30093:30095 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R30090:30092 Corelib.Init.Datatypes <> nat ind
+binder 30088:30088 <> l:375
+R30096:30097 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R30098:30100 SLF.LibList <> mem ind
+R30104:30104 SLF.LibSepFmap <> L:374 var
+R30102:30102 SLF.LibSepFmap <> l:375 var
+R30148:30163 SLF.LibSepFmap <> loc_fresh_nat_ge thm
+R30148:30163 SLF.LibSepFmap <> loc_fresh_nat_ge thm
+sec 30241:30249 <> FmapFresh
+var 30263:30263 FmapFresh B
+R30293:30296 SLF.LibSepFmap <> fmap indrec
+R30302:30302 SLF.LibSepFmap <> FmapFresh.B var
+R30298:30300 Corelib.Init.Datatypes <> nat ind
+prf 30415:30426 <> exists_fresh
+binder 30437:30440 <> null:378
+binder 30442:30442 <> h:379
+R30447:30453 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R30455:30456 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 30454:30454 <> l:380
+R30468:30471 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30457:30458 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R30459:30463 SLF.LibSepFmap <> indom def
+R30467:30467 SLF.LibSepFmap <> l:380 var
+R30465:30465 SLF.LibSepFmap <> h:379 var
+R30473:30476 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R30472:30472 SLF.LibSepFmap <> l:380 var
+R30477:30480 SLF.LibSepFmap <> null:378 var
+R30528:30532 SLF.LibSepFmap <> indom def
+R30535:30543 SLF.LibSepFmap <> map_indom def
+R30568:30580 SLF.LibSepFmap <> loc_fresh_nat thm
+R30587:30588 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R30568:30580 SLF.LibSepFmap <> loc_fresh_nat thm
+R30587:30588 SLF.LibList <> ::liblist_scope:x_'::'_x not
+prf 30848:30859 <> single_fresh
+binder 30870:30873 <> null:381
+binder 30875:30875 <> h:382
+binder 30877:30877 <> v:383
+R30882:30888 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R30890:30891 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 30889:30889 <> l:384
+R30909:30912 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30892:30895 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R30906:30907 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R30896:30901 SLF.LibSepFmap <> single def
+R30905:30905 SLF.LibSepFmap <> v:383 var
+R30903:30903 SLF.LibSepFmap <> l:384 var
+R30908:30908 SLF.LibSepFmap <> h:382 var
+R30914:30917 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R30913:30913 SLF.LibSepFmap <> l:384 var
+R30918:30921 SLF.LibSepFmap <> null:381 var
+R30965:30976 SLF.LibSepFmap <> exists_fresh thm
+R30965:30976 SLF.LibSepFmap <> exists_fresh thm
+R31014:31041 SLF.LibSepFmap <> disjoint_single_of_not_indom thm
+R31014:31041 SLF.LibSepFmap <> disjoint_single_of_not_indom thm
+prf 31056:31067 <> conseq_fresh
+binder 31078:31081 <> null:385
+binder 31083:31083 <> h:386
+binder 31085:31086 <> vs:387
+R31091:31097 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R31099:31100 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 31098:31098 <> l:388
+R31119:31122 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31101:31104 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R31116:31117 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R31105:31110 SLF.LibSepFmap <> conseq def
+R31115:31115 SLF.LibSepFmap <> l:388 var
+R31112:31113 SLF.LibSepFmap <> vs:387 var
+R31118:31118 SLF.LibSepFmap <> h:386 var
+R31124:31127 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R31123:31123 SLF.LibSepFmap <> l:388 var
+R31128:31131 SLF.LibSepFmap <> null:385 var
+R31184:31191 SLF.LibSepFmap <> disjoint def
+R31194:31205 SLF.LibSepFmap <> map_disjoint def
+R31230:31245 SLF.LibSepFmap <> loc_fresh_nat_ge thm
+R31252:31253 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R31230:31245 SLF.LibSepFmap <> loc_fresh_nat_ge thm
+R31252:31253 SLF.LibList <> ::liblist_scope:x_'::'_x not
+R31365:31375 SLF.LibSepFmap <> conseq_cons thm
+R31365:31375 SLF.LibSepFmap <> conseq_cons thm
+R31365:31375 SLF.LibSepFmap <> conseq_cons thm
+R31395:31395 Corelib.Init.Datatypes <> S constr
+R31395:31395 Corelib.Init.Datatypes <> S constr
+R31445:31445 Corelib.Init.Datatypes <> S constr
+R31445:31445 Corelib.Init.Datatypes <> S constr
+R31494:31502 SLF.LibSepFmap <> map_union def
+R31546:31556 SLF.LibLogic <> not_not_inv thm
+R31546:31556 SLF.LibLogic <> not_not_inv thm
+R31626:31628 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31624:31624 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R31626:31628 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31624:31624 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+prf 31736:31757 <> disjoint_single_conseq
+binder 31768:31768 <> B:389
+binder 31770:31770 <> l:390
+binder 31772:31773 <> l':391
+binder 31775:31775 <> L:392
+R31780:31780 SLF.LibSepFmap <> B:389 var
+binder 31778:31778 <> v:393
+R31824:31829 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31798:31801 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R31788:31790 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R31787:31787 SLF.LibSepFmap <> l:390 var
+R31791:31792 SLF.LibSepFmap <> l':391 var
+R31804:31807 Corelib.Init.Peano <> ::nat_scope:x_'>='_x not
+R31803:31803 SLF.LibSepFmap <> l:390 var
+R31810:31810 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R31808:31809 SLF.LibSepFmap <> l':391 var
+R31811:31816 SLF.LibList <> length def
+R31818:31818 SLF.LibSepFmap <> L:392 var
+R31830:31833 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R31844:31846 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R31858:31858 SLF.LibSepFmap NotationForFmapDisjoint ::fmap_scope:'\#'_x_x not
+R31834:31839 SLF.LibSepFmap <> single def
+R31843:31843 SLF.LibSepFmap <> v:393 var
+R31841:31841 SLF.LibSepFmap <> l:390 var
+R31847:31852 SLF.LibSepFmap <> conseq def
+R31856:31857 SLF.LibSepFmap <> l':391 var
+R31854:31854 SLF.LibSepFmap <> L:392 var
+R31937:31946 SLF.LibSepFmap <> conseq_nil thm
+R31937:31946 SLF.LibSepFmap <> conseq_nil thm
+R31978:31988 SLF.LibSepFmap <> conseq_cons thm
+R31978:31988 SLF.LibSepFmap <> conseq_cons thm
+R31978:31988 SLF.LibSepFmap <> conseq_cons thm
+R32025:32046 SLF.LibSepFmap <> disjoint_single_single thm
+R32025:32046 SLF.LibSepFmap <> disjoint_single_single thm
+def 32376:32380 <> fresh
+R32388:32390 Corelib.Init.Datatypes <> nat ind
+binder 32383:32386 <> null:394
+R32396:32399 SLF.LibSepFmap <> fmap indrec
+R32405:32405 SLF.LibSepFmap <> FmapFresh.B var
+R32401:32403 Corelib.Init.Datatypes <> nat ind
+binder 32394:32394 <> h:395
+R32411:32413 Corelib.Init.Datatypes <> nat ind
+binder 32409:32409 <> l:396
+R32439:32442 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32428:32429 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32430:32434 SLF.LibSepFmap <> indom def
+R32438:32438 SLF.LibSepFmap <> l:396 var
+R32436:32436 SLF.LibSepFmap <> h:395 var
+R32444:32447 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R32443:32443 SLF.LibSepFmap <> l:396 var
+R32448:32451 SLF.LibSepFmap <> null:394 var
+def 32466:32479 <> smallest_fresh
+R32487:32489 Corelib.Init.Datatypes <> nat ind
+binder 32482:32485 <> null:397
+R32495:32498 SLF.LibSepFmap <> fmap indrec
+R32504:32504 SLF.LibSepFmap <> FmapFresh.B var
+R32500:32502 Corelib.Init.Datatypes <> nat ind
+binder 32493:32493 <> h:398
+R32510:32512 Corelib.Init.Datatypes <> nat ind
+binder 32508:32508 <> l:399
+R32541:32545 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32584:32584 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32527:32531 SLF.LibSepFmap <> fresh def
+R32540:32540 SLF.LibSepFmap <> l:399 var
+R32538:32538 SLF.LibSepFmap <> h:398 var
+R32533:32536 SLF.LibSepFmap <> null:397 var
+binder 32553:32554 <> l':400
+R32563:32566 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32559:32561 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R32557:32558 SLF.LibSepFmap <> l':400 var
+R32562:32562 SLF.LibSepFmap <> l:399 var
+R32567:32568 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32569:32573 SLF.LibSepFmap <> fresh def
+R32582:32583 SLF.LibSepFmap <> l':400 var
+R32580:32580 SLF.LibSepFmap <> h:398 var
+R32575:32578 SLF.LibSepFmap <> null:397 var
+prf 32594:32614 <> exists_smallest_fresh
+binder 32625:32628 <> null:401
+binder 32630:32630 <> h:402
+R32635:32641 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R32643:32644 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 32642:32642 <> l:403
+R32645:32658 SLF.LibSepFmap <> smallest_fresh def
+R32667:32667 SLF.LibSepFmap <> l:403 var
+R32665:32665 SLF.LibSepFmap <> h:402 var
+R32660:32663 SLF.LibSepFmap <> null:401 var
+binder 32711:32712 <> l0:404
+R32730:32745 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32715:32719 SLF.LibSepFmap <> fresh def
+R32728:32729 SLF.LibSepFmap <> l0:404 var
+R32746:32752 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R32754:32755 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 32753:32753 <> l:405
+R32770:32793 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32832:32832 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32756:32760 SLF.LibSepFmap <> fresh def
+R32769:32769 SLF.LibSepFmap <> l:405 var
+binder 32801:32802 <> l':406
+R32811:32814 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32807:32809 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R32805:32806 SLF.LibSepFmap <> l':406 var
+R32810:32810 SLF.LibSepFmap <> l:405 var
+R32815:32816 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32817:32821 SLF.LibSepFmap <> fresh def
+R32830:32831 SLF.LibSepFmap <> l':406 var
+binder 32711:32712 <> l0:407
+R32730:32745 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32715:32719 SLF.LibSepFmap <> fresh def
+R32728:32729 SLF.LibSepFmap <> l0:407 var
+R32746:32752 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R32754:32755 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 32753:32753 <> l:408
+R32770:32793 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32832:32832 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R32756:32760 SLF.LibSepFmap <> fresh def
+R32769:32769 SLF.LibSepFmap <> l:408 var
+binder 32801:32802 <> l':409
+R32811:32814 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32807:32809 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R32805:32806 SLF.LibSepFmap <> l':409 var
+R32810:32810 SLF.LibSepFmap <> l:408 var
+R32815:32816 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32817:32821 SLF.LibSepFmap <> fresh def
+R32830:32831 SLF.LibSepFmap <> l':409 var
+R32855:32866 SLF.LibSepFmap <> exists_fresh thm
+R32855:32866 SLF.LibSepFmap <> exists_fresh thm
+R32929:32933 SLF.LibWf <> wf_lt thm
+R32929:32933 SLF.LibWf <> wf_lt thm
+binder 32968:32969 <> l':410
+R32979:32982 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32974:32976 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R32972:32973 SLF.LibSepFmap <> l':410 var
+R32983:32984 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32985:32989 SLF.LibSepFmap <> fresh def
+R32998:32999 SLF.LibSepFmap <> l':410 var
+binder 32968:32969 <> l':411
+R32979:32982 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32974:32976 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R32972:32973 SLF.LibSepFmap <> l':411 var
+R32983:32984 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32985:32989 SLF.LibSepFmap <> fresh def
+R32998:32999 SLF.LibSepFmap <> l':411 var
+prf 33339:33354 <> exists_not_empty
+R33370:33374 SLF.LibLogic <> Inhab class
+R33376:33376 SLF.LibSepFmap <> FmapFresh.B var
+binder 33367:33368 <> IB:412
+R33382:33389 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R33402:33404 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R33392:33395 SLF.LibSepFmap <> fmap indrec
+R33401:33401 SLF.LibSepFmap <> FmapFresh.B var
+R33397:33399 Corelib.Init.Datatypes <> nat ind
+binder 33390:33390 <> h:413
+R33406:33409 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R33405:33405 SLF.LibSepFmap <> h:413 var
+R33410:33414 SLF.LibSepFmap <> empty def
+R33464:33469 SLF.LibSepFmap <> single def
+R33474:33482 SLF.LibLogic <> arbitrary def
+R33488:33488 SLF.LibSepFmap <> FmapFresh.B var
+R33464:33469 SLF.LibSepFmap <> single def
+R33474:33482 SLF.LibLogic <> arbitrary def
+R33488:33488 SLF.LibSepFmap <> FmapFresh.B var
+R33534:33537 SLF.LibSepFmap <> fmap indrec
+R33543:33543 SLF.LibSepFmap <> FmapFresh.B var
+R33539:33541 Corelib.Init.Datatypes <> nat ind
+R33528:33532 SLF.LibSepFmap <> empty def
+R33534:33537 SLF.LibSepFmap <> fmap indrec
+R33543:33543 SLF.LibSepFmap <> FmapFresh.B var
+R33539:33541 Corelib.Init.Datatypes <> nat ind
+R33528:33532 SLF.LibSepFmap <> empty def
+R33562:33566 SLF.LibSepFmap <> indom def
+R33562:33566 SLF.LibSepFmap <> indom def
+R33585:33596 SLF.LibSepFmap <> indom_single thm
+R33585:33596 SLF.LibSepFmap <> indom_single thm
+R33616:33617 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R33618:33622 SLF.LibSepFmap <> indom def
+R33616:33617 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R33618:33622 SLF.LibSepFmap <> indom def
+R33644:33648 SLF.LibSepFmap <> indom def
+R33651:33659 SLF.LibSepFmap <> map_indom def
+R33663:33667 SLF.LibSepFmap <> empty def
+R33644:33648 SLF.LibSepFmap <> indom def
+R33651:33659 SLF.LibSepFmap <> map_indom def
+R33663:33667 SLF.LibSepFmap <> empty def
+R33729:33737 SLF.LibSepFmap FmapFresh <> sec

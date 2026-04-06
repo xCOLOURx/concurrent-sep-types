@@ -1,0 +1,1704 @@
+DIGEST 496a88db24842a170c8feb7413ae9368
+FStaged.HeapF
+R25:33 SLF.LibString <> <> lib
+R35:41 SLF.LibCore <> <> lib
+R68:82 SLF.LibSepTLCbuffer <> <> lib
+R102:112 SLF.LibSepSimpl <> <> lib
+R143:149 Staged.LibFmap <> <> lib
+modtype 165:170 <> Params
+ax 184:188 Params value
+R203:208 Staged.HeapF Params <> modtype
+R235:240 Staged.HeapF Params <> modtype
+mod 220:228 <> HeapSetup
+R252:252 Staged.HeapF V <> mod
+abbrev 270:272 HeapSetup val
+R277:283 Staged.HeapF V value defax
+def 323:325 HeapSetup loc
+R337:339 Corelib.Init.Datatypes <> nat ind
+def 353:356 HeapSetup null
+R360:362 Staged.HeapF HeapSetup loc def
+def 385:388 HeapSetup heap
+R400:403 SLF.LibSepFmap <> fmap indrec
+R409:411 Staged.HeapF HeapSetup val abbrev
+R405:407 Staged.HeapF HeapSetup loc def
+R486:495 Staged.LibFmap Fmap union def
+not 471:471 HeapSetup :::x_'\u'_x
+mod 974:985 <> HeapSetup.SepSimplArgs
+def 1210:1214 HeapSetup.SepSimplArgs hprop
+R1223:1226 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1219:1222 Staged.HeapF HeapSetup heap def
+R1321:1325 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R1350:1351 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1347:1349 Staged.HeapF HeapSetup val abbrev
+R1352:1356 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+def 1463:1467 HeapSetup.SepSimplArgs himpl
+R1476:1480 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 1470:1471 <> H1:3
+binder 1473:1474 <> H2:4
+binder 1502:1502 <> h:5
+R1509:1512 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1505:1506 Staged.HeapF <> H1:3 var
+R1508:1508 Staged.HeapF <> h:5 var
+R1513:1514 Staged.HeapF <> H2:4 var
+R1516:1516 Staged.HeapF <> h:5 var
+R1545:1549 Staged.HeapF HeapSetup.SepSimplArgs himpl def
+not 1529:1529 HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x
+def 1664:1668 HeapSetup.SepSimplArgs qimpl
+binder 1670:1670 <> A:6
+R1680:1681 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1679:1679 Staged.HeapF <> A:6 var
+R1682:1686 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 1673:1674 <> Q1:7
+binder 1676:1677 <> Q2:8
+R1711:1711 Staged.HeapF <> A:6 var
+binder 1709:1709 <> v:9
+R1719:1723 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R1715:1716 Staged.HeapF <> Q1:7 var
+R1718:1718 Staged.HeapF <> v:9 var
+R1724:1725 Staged.HeapF <> Q2:8 var
+R1727:1727 Staged.HeapF <> v:9 var
+R1757:1761 Staged.HeapF HeapSetup.SepSimplArgs qimpl def
+not 1740:1740 HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x
+def 2557:2562 HeapSetup.SepSimplArgs hempty
+R2566:2570 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2581:2581 <> h:10
+R2588:2590 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2587:2587 Staged.HeapF <> h:10 var
+R2591:2600 Staged.LibFmap Fmap empty def
+def 2616:2622 HeapSetup.SepSimplArgs hsingle
+R2627:2629 Staged.HeapF HeapSetup loc def
+binder 2625:2625 <> p:11
+R2635:2637 Staged.HeapF HeapSetup val abbrev
+binder 2633:2633 <> v:12
+R2642:2646 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2657:2657 <> h:13
+R2664:2666 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2663:2663 Staged.HeapF <> h:13 var
+R2667:2677 Staged.LibFmap Fmap single def
+R2681:2681 Staged.HeapF <> v:12 var
+R2679:2679 Staged.HeapF <> p:11 var
+def 2697:2701 HeapSetup.SepSimplArgs hstar
+R2712:2716 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2704:2705 <> H1:14
+binder 2707:2708 <> H2:15
+R2721:2725 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2736:2736 <> h:16
+R2741:2747 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2753:2754 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2748:2749 <> h1:17
+binder 2751:2752 <> h2:18
+R2760:2793 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2755:2756 Staged.HeapF <> H1:14 var
+R2758:2759 Staged.HeapF <> h1:17 var
+R2799:2832 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2794:2795 Staged.HeapF <> H2:15 var
+R2797:2798 Staged.HeapF <> h2:18 var
+R2852:2885 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2833:2845 Staged.LibFmap Fmap disjoint def
+R2850:2851 Staged.HeapF <> h2:18 var
+R2847:2848 Staged.HeapF <> h1:17 var
+R2887:2889 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2886:2886 Staged.HeapF <> h:16 var
+R2890:2899 Staged.LibFmap Fmap union def
+R2904:2905 Staged.HeapF <> h2:18 var
+R2901:2902 Staged.HeapF <> h1:17 var
+def 2920:2926 HeapSetup.SepSimplArgs hexists
+binder 2928:2928 <> A:19
+R2934:2935 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2933:2933 Staged.HeapF <> A:19 var
+R2936:2940 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2931:2931 <> J:20
+R2945:2949 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 2960:2960 <> h:21
+R2965:2971 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2973:2974 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2972:2972 <> x:22
+R2975:2975 Staged.HeapF <> J:20 var
+R2979:2979 Staged.HeapF <> h:21 var
+R2977:2977 Staged.HeapF <> x:22 var
+def 2994:3000 HeapSetup.SepSimplArgs hforall
+binder 3003:3003 <> A:23
+R3019:3022 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3018:3018 Staged.HeapF <> A:23 var
+R3023:3027 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 3014:3014 <> J:24
+R3032:3036 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 3047:3047 <> h:25
+binder 3059:3059 <> x:26
+R3062:3062 Staged.HeapF <> J:24 var
+R3066:3066 Staged.HeapF <> h:25 var
+R3064:3064 Staged.HeapF <> x:26 var
+R3089:3094 Staged.HeapF HeapSetup.SepSimplArgs hempty def
+not 3079:3079 HeapSetup.SepSimplArgs ::hprop_scope:'\[]'
+R3153:3159 Staged.HeapF HeapSetup.SepSimplArgs hsingle def
+not 3137:3137 HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x
+R3222:3226 Staged.HeapF HeapSetup.SepSimplArgs hstar def
+not 3205:3205 HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x
+R3328:3334 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+binder 3341:3342 <> x1:27
+R3351:3357 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+binder 3364:3365 <> xn:28
+not 3297:3297 HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x
+R3556:3562 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+binder 3569:3570 <> x1:29
+R3579:3585 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+binder 3592:3593 <> xn:30
+not 3525:3525 HeapSetup.SepSimplArgs ::hprop_scope:'\forall'_x_'..'_x_','_x
+def 3976:3980 HeapSetup.SepSimplArgs hpure
+binder 3983:3983 <> P:31
+R3993:3997 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R4004:4012 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R4016:4018 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R4015:4015 Staged.HeapF <> P:31 var
+binder 4013:4013 <> p:32
+R4019:4021 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+def 4036:4039 HeapSetup.SepSimplArgs htop
+R4043:4047 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R4054:4062 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R4070:4072 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R4065:4069 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 4063:4063 <> H:33
+R4073:4073 Staged.HeapF <> H:33 var
+def 4088:4092 HeapSetup.SepSimplArgs hwand
+R4103:4107 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 4095:4096 <> H1:34
+binder 4098:4099 <> H2:35
+R4112:4116 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R4123:4130 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R4133:4134 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 4131:4132 <> H0:36
+R4137:4140 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R4135:4136 Staged.HeapF <> H0:36 var
+R4141:4145 Staged.HeapF HeapSetup.SepSimplArgs hpure def
+R4148:4148 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R4157:4162 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R4151:4154 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R4149:4150 Staged.HeapF <> H1:34 var
+R4155:4156 Staged.HeapF <> H0:36 var
+R4163:4164 Staged.HeapF <> H2:35 var
+def 4180:4184 HeapSetup.SepSimplArgs qwand
+binder 4186:4186 <> A:37
+R4196:4197 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4195:4195 Staged.HeapF <> A:37 var
+R4198:4202 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 4189:4190 <> Q1:38
+binder 4192:4193 <> Q2:39
+R4207:4211 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R4218:4225 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\forall'_x_'..'_x_','_x not
+R4227:4228 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\forall'_x_'..'_x_','_x not
+binder 4226:4226 <> x:40
+R4229:4233 Staged.HeapF HeapSetup.SepSimplArgs hwand def
+R4243:4244 Staged.HeapF <> Q2:39 var
+R4246:4246 Staged.HeapF <> x:40 var
+R4236:4237 Staged.HeapF <> Q1:38 var
+R4239:4239 Staged.HeapF <> x:40 var
+R4273:4277 Staged.HeapF HeapSetup.SepSimplArgs hpure def
+not 4260:4260 HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']'
+R4350:4353 Staged.HeapF HeapSetup.SepSimplArgs htop def
+not 4339:4339 HeapSetup.SepSimplArgs ::hprop_scope:'\Top'
+binder 4399:4399 <> x:41
+R4404:4408 Staged.HeapF HeapSetup.SepSimplArgs hstar def
+R4413:4413 Staged.HeapF <> x:41 var
+not 4381:4381 HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x
+R4476:4480 Staged.HeapF HeapSetup.SepSimplArgs hwand def
+not 4460:4460 HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x
+R4568:4572 Staged.HeapF HeapSetup.SepSimplArgs qwand def
+not 4551:4551 HeapSetup.SepSimplArgs ::hprop_scope:x_'\--*'_x
+R5027:5029 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5031:5034 Corelib.Init.Logic <> ::type_scope:x_'='_x_':>'_x not
+R5035:5038 Staged.HeapF HeapSetup heap def
+R5360:5377 Staged.LibFmap Fmap.DisjointHints <> mod
+R5480:5492 Staged.LibFmap Fmap disjoint def
+prf 5646:5655 HeapSetup.SepSimplArgs himpl_refl
+binder 5666:5666 <> H:42
+R5672:5676 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5671:5671 Staged.HeapF <> H:42 var
+R5677:5677 Staged.HeapF <> H:42 var
+prf 5757:5767 HeapSetup.SepSimplArgs himpl_trans
+binder 5778:5779 <> H2:43
+binder 5781:5782 <> H1:44
+binder 5784:5785 <> H3:45
+R5790:5790 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5800:5806 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5793:5797 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5791:5792 Staged.HeapF <> H1:44 var
+R5798:5799 Staged.HeapF <> H2:43 var
+R5807:5807 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5817:5824 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5834:5834 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5810:5814 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5808:5809 Staged.HeapF <> H2:43 var
+R5815:5816 Staged.HeapF <> H3:45 var
+R5827:5831 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5825:5826 Staged.HeapF <> H1:44 var
+R5832:5833 Staged.HeapF <> H3:45 var
+R5873:5877 Staged.HeapF HeapSetup.SepSimplArgs himpl def
+R5873:5877 Staged.HeapF HeapSetup.SepSimplArgs himpl def
+prf 5892:5904 HeapSetup.SepSimplArgs himpl_trans_r
+binder 5915:5916 <> H2:46
+binder 5918:5919 <> H1:47
+binder 5921:5922 <> H3:48
+R5937:5943 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5930:5934 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5928:5929 Staged.HeapF <> H2:46 var
+R5935:5936 Staged.HeapF <> H3:48 var
+R5953:5959 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5946:5950 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5944:5945 Staged.HeapF <> H1:47 var
+R5951:5952 Staged.HeapF <> H2:46 var
+R5962:5966 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R5960:5961 Staged.HeapF <> H1:47 var
+R5967:5968 Staged.HeapF <> H3:48 var
+R6006:6016 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+R6006:6016 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+prf 6037:6049 HeapSetup.SepSimplArgs himpl_antisym
+binder 6060:6061 <> H1:49
+binder 6063:6064 <> H2:50
+R6069:6069 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6079:6085 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6072:6076 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R6070:6071 Staged.HeapF <> H1:49 var
+R6077:6078 Staged.HeapF <> H2:50 var
+R6086:6086 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6096:6103 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6111:6111 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6089:6093 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R6087:6088 Staged.HeapF <> H2:50 var
+R6094:6095 Staged.HeapF <> H1:49 var
+R6106:6108 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6104:6105 Staged.HeapF <> H1:49 var
+R6109:6110 Staged.HeapF <> H2:50 var
+R6148:6157 SLF.LibEqual <> pred_ext_1 thm
+R6148:6157 SLF.LibEqual <> pred_ext_1 thm
+prf 6188:6200 HeapSetup.SepSimplArgs hprop_op_comm
+R6220:6221 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6215:6219 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R6227:6228 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6222:6226 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R6229:6233 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 6212:6213 <> op:51
+R6239:6239 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6275:6282 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6316:6316 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 6247:6248 <> H1:52
+binder 6250:6251 <> H2:53
+R6262:6266 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R6254:6255 Staged.HeapF <> op:51 var
+R6260:6261 Staged.HeapF <> H2:53 var
+R6257:6258 Staged.HeapF <> H1:52 var
+R6267:6268 Staged.HeapF <> op:51 var
+R6273:6274 Staged.HeapF <> H1:52 var
+R6270:6271 Staged.HeapF <> H2:53 var
+binder 6290:6291 <> H1:54
+binder 6293:6294 <> H2:55
+R6305:6307 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6297:6298 Staged.HeapF <> op:51 var
+R6303:6304 Staged.HeapF <> H2:55 var
+R6300:6301 Staged.HeapF <> H1:54 var
+R6308:6309 Staged.HeapF <> op:51 var
+R6314:6315 Staged.HeapF <> H1:54 var
+R6311:6312 Staged.HeapF <> H2:55 var
+R6357:6369 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R6357:6369 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+prf 6394:6403 HeapSetup.SepSimplArgs qimpl_refl
+binder 6414:6414 <> A:56
+R6420:6421 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6419:6419 Staged.HeapF <> A:56 var
+R6422:6426 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 6417:6417 <> Q:57
+R6433:6438 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R6432:6432 Staged.HeapF <> Q:57 var
+R6439:6439 Staged.HeapF <> Q:57 var
+prf 6628:6639 HeapSetup.SepSimplArgs hempty_intro
+R6645:6658 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R6649:6658 Staged.LibFmap Fmap empty def
+prf 6696:6705 HeapSetup.SepSimplArgs hempty_inv
+binder 6716:6716 <> h:58
+R6726:6731 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6721:6725 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R6725:6725 Staged.HeapF <> h:58 var
+R6733:6735 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6732:6732 Staged.HeapF <> h:58 var
+R6736:6745 Staged.LibFmap Fmap empty def
+prf 6885:6895 HeapSetup.SepSimplArgs hstar_intro
+binder 6906:6907 <> H1:59
+binder 6909:6910 <> H2:60
+binder 6912:6913 <> h1:61
+binder 6915:6916 <> h2:62
+R6926:6931 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6921:6922 Staged.HeapF <> H1:59 var
+R6924:6925 Staged.HeapF <> h1:61 var
+R6937:6942 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6932:6933 Staged.HeapF <> H2:60 var
+R6935:6936 Staged.HeapF <> h2:62 var
+R6962:6967 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6943:6955 Staged.LibFmap Fmap disjoint def
+R6960:6961 Staged.HeapF <> h2:62 var
+R6957:6958 Staged.HeapF <> h1:61 var
+R6968:6968 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R6971:6974 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R6977:6996 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R6969:6970 Staged.HeapF <> H1:59 var
+R6975:6976 Staged.HeapF <> H2:60 var
+R6980:6989 Staged.LibFmap Fmap union def
+R6994:6995 Staged.HeapF <> h2:62 var
+R6991:6992 Staged.HeapF <> h1:61 var
+prf 7047:7055 HeapSetup.SepSimplArgs hstar_inv
+binder 7066:7067 <> H1:63
+binder 7069:7070 <> H2:64
+binder 7072:7072 <> h:65
+R7089:7094 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7077:7077 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7080:7083 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7086:7088 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7078:7079 Staged.HeapF <> H1:63 var
+R7084:7085 Staged.HeapF <> H2:64 var
+R7088:7088 Staged.HeapF <> h:65 var
+R7095:7101 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R7107:7108 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 7102:7103 <> h1:66
+binder 7105:7106 <> h2:67
+R7114:7117 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7109:7110 Staged.HeapF <> H1:63 var
+R7112:7113 Staged.HeapF <> h1:66 var
+R7123:7126 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7118:7119 Staged.HeapF <> H2:64 var
+R7121:7122 Staged.HeapF <> h2:67 var
+R7146:7149 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7127:7139 Staged.LibFmap Fmap disjoint def
+R7144:7145 Staged.HeapF <> h2:67 var
+R7141:7142 Staged.HeapF <> h1:66 var
+R7151:7153 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7150:7150 Staged.HeapF <> h:65 var
+R7154:7163 Staged.LibFmap Fmap union def
+R7168:7169 Staged.HeapF <> h2:67 var
+R7165:7166 Staged.HeapF <> h1:66 var
+prf 7217:7226 HeapSetup.SepSimplArgs hstar_comm
+binder 7237:7238 <> H1:68
+binder 7240:7241 <> H2:69
+R7255:7257 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7249:7252 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7247:7248 Staged.HeapF <> H1:68 var
+R7253:7254 Staged.HeapF <> H2:69 var
+R7260:7263 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7258:7259 Staged.HeapF <> H2:69 var
+R7264:7265 Staged.HeapF <> H1:68 var
+R7290:7302 Staged.HeapF HeapSetup.SepSimplArgs hprop_op_comm thm
+R7290:7302 Staged.HeapF HeapSetup.SepSimplArgs hprop_op_comm thm
+R7312:7316 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+R7319:7323 Staged.HeapF HeapSetup.SepSimplArgs hstar def
+R7379:7405 Staged.LibFmap Fmap union_comm_of_disjoint thm
+R7379:7405 Staged.LibFmap Fmap union_comm_of_disjoint thm
+prf 7442:7452 HeapSetup.SepSimplArgs hstar_assoc
+binder 7463:7464 <> H1:70
+binder 7466:7467 <> H2:71
+binder 7469:7470 <> H3:72
+R7491:7493 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7475:7475 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7484:7488 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7478:7481 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7476:7477 Staged.HeapF <> H1:70 var
+R7482:7483 Staged.HeapF <> H2:71 var
+R7489:7490 Staged.HeapF <> H3:72 var
+R7496:7500 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7509:7509 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7494:7495 Staged.HeapF <> H1:70 var
+R7503:7506 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7501:7502 Staged.HeapF <> H2:71 var
+R7507:7508 Staged.HeapF <> H3:72 var
+R7551:7563 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R7551:7563 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R7650:7653 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R7650:7653 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R7678:7688 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+R7678:7688 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+R7766:7769 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R7766:7769 SLF.LibSepFmap <> ::fmap_scope:x_'\+'_x not
+R7797:7807 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+R7797:7807 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+prf 7826:7839 HeapSetup.SepSimplArgs hstar_hempty_l
+binder 7850:7850 <> H:73
+R7863:7865 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7858:7861 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R7855:7857 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R7862:7862 Staged.HeapF <> H:73 var
+R7866:7866 Staged.HeapF <> H:73 var
+R7899:7911 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R7899:7911 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R7966:7975 Staged.HeapF HeapSetup.SepSimplArgs hempty_inv thm
+R7966:7975 Staged.HeapF HeapSetup.SepSimplArgs hempty_inv thm
+R8001:8018 Staged.LibFmap Fmap union_empty_l thm
+R8001:8018 Staged.LibFmap Fmap union_empty_l thm
+R8056:8059 Staged.HeapF HeapSetup heap def
+R8045:8054 Staged.LibFmap Fmap empty def
+R8056:8059 Staged.HeapF HeapSetup heap def
+R8045:8054 Staged.LibFmap Fmap empty def
+R8083:8094 Staged.HeapF HeapSetup.SepSimplArgs hempty_intro thm
+R8083:8094 Staged.HeapF HeapSetup.SepSimplArgs hempty_intro thm
+prf 8113:8126 HeapSetup.SepSimplArgs hstar_hempty_r
+binder 8137:8137 <> H:74
+R8150:8152 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8143:8146 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8142:8142 Staged.HeapF <> H:74 var
+R8147:8149 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R8153:8153 Staged.HeapF <> H:74 var
+R8178:8204 SLF.LibOperation <> neutral_r_of_comm_neutral_l thm
+R8178:8204 SLF.LibOperation <> neutral_r_of_comm_neutral_l thm
+R8215:8224 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8215:8224 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8235:8248 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R8235:8248 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+prf 8263:8275 HeapSetup.SepSimplArgs hstar_hexists
+binder 8286:8286 <> A:75
+R8292:8293 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8291:8291 Staged.HeapF <> A:75 var
+R8294:8298 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 8289:8289 <> J:76
+binder 8301:8301 <> H:77
+R8322:8324 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8306:8306 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8316:8320 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8307:8313 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R8315:8315 Staged.HeapF <> J:76 var
+R8321:8321 Staged.HeapF <> H:77 var
+R8325:8331 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+binder 8338:8338 <> x:78
+R8343:8343 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8347:8351 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8344:8344 Staged.HeapF <> J:76 var
+R8346:8346 Staged.HeapF <> x:78 var
+R8352:8352 Staged.HeapF <> H:77 var
+R8386:8398 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R8386:8398 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+prf 8550:8562 HeapSetup.SepSimplArgs hstar_hforall
+binder 8573:8573 <> H:79
+binder 8575:8575 <> A:80
+R8581:8582 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8580:8580 Staged.HeapF <> A:80 var
+R8583:8587 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 8578:8578 <> J:81
+R8609:8613 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8593:8593 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8603:8607 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8594:8600 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R8602:8602 Staged.HeapF <> J:81 var
+R8608:8608 Staged.HeapF <> H:79 var
+R8614:8620 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R8624:8628 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R8623:8623 Staged.HeapF <> J:81 var
+R8629:8629 Staged.HeapF <> H:79 var
+prf 8738:8750 HeapSetup.SepSimplArgs himpl_frame_l
+binder 8761:8762 <> H2:82
+binder 8764:8765 <> H1:83
+binder 8767:8769 <> H1':84
+R8784:8789 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8776:8780 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8774:8775 Staged.HeapF <> H1:83 var
+R8781:8783 Staged.HeapF <> H1':84 var
+R8790:8790 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8799:8805 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8815:8815 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8793:8796 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8791:8792 Staged.HeapF <> H1:83 var
+R8797:8798 Staged.HeapF <> H2:82 var
+R8809:8812 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8806:8808 Staged.HeapF <> H1':84 var
+R8813:8814 Staged.HeapF <> H2:82 var
+prf 8878:8890 HeapSetup.SepSimplArgs himpl_frame_r
+binder 8901:8902 <> H1:85
+binder 8904:8905 <> H2:86
+binder 8907:8909 <> H2':87
+R8924:8929 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8916:8920 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8914:8915 Staged.HeapF <> H2:86 var
+R8921:8923 Staged.HeapF <> H2':87 var
+R8930:8930 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8939:8945 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8955:8955 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R8933:8936 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8931:8932 Staged.HeapF <> H1:85 var
+R8937:8938 Staged.HeapF <> H2:86 var
+R8948:8951 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R8946:8947 Staged.HeapF <> H1:85 var
+R8952:8954 Staged.HeapF <> H2':87 var
+R8998:9007 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8998:9007 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8998:9007 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8998:9007 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R8998:9007 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R9022:9034 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+R9022:9034 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+prf 9049:9062 HeapSetup.SepSimplArgs himpl_frame_lr
+binder 9073:9074 <> H1:88
+binder 9076:9078 <> H1':89
+binder 9080:9081 <> H2:90
+binder 9083:9085 <> H2':91
+R9100:9105 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9092:9096 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9090:9091 Staged.HeapF <> H1:88 var
+R9097:9099 Staged.HeapF <> H1':89 var
+R9116:9121 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9108:9112 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9106:9107 Staged.HeapF <> H2:90 var
+R9113:9115 Staged.HeapF <> H2':91 var
+R9122:9122 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9131:9137 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9148:9148 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9125:9128 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9123:9124 Staged.HeapF <> H1:88 var
+R9129:9130 Staged.HeapF <> H2:90 var
+R9141:9144 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9138:9140 Staged.HeapF <> H1':89 var
+R9145:9147 Staged.HeapF <> H2':91 var
+R9187:9197 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+R9187:9197 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+R9208:9220 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+R9208:9220 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+R9234:9246 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R9234:9246 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+prf 9261:9279 HeapSetup.SepSimplArgs himpl_hstar_trans_l
+binder 9290:9291 <> H1:92
+binder 9293:9294 <> H2:93
+binder 9296:9297 <> H3:94
+binder 9299:9300 <> H4:95
+R9314:9319 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9307:9311 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9305:9306 Staged.HeapF <> H1:92 var
+R9312:9313 Staged.HeapF <> H2:93 var
+R9335:9340 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9328:9332 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9322:9325 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9320:9321 Staged.HeapF <> H2:93 var
+R9326:9327 Staged.HeapF <> H3:94 var
+R9333:9334 Staged.HeapF <> H4:95 var
+R9349:9353 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9343:9346 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9341:9342 Staged.HeapF <> H1:92 var
+R9347:9348 Staged.HeapF <> H3:94 var
+R9354:9355 Staged.HeapF <> H4:95 var
+R9394:9406 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R9394:9406 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R9419:9431 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+R9419:9431 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_l thm
+prf 9449:9467 HeapSetup.SepSimplArgs himpl_hstar_trans_r
+binder 9478:9479 <> H1:96
+binder 9481:9482 <> H2:97
+binder 9484:9485 <> H3:98
+binder 9487:9488 <> H4:99
+R9502:9507 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9495:9499 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9493:9494 Staged.HeapF <> H1:96 var
+R9500:9501 Staged.HeapF <> H2:97 var
+R9523:9528 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9516:9520 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9510:9513 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9508:9509 Staged.HeapF <> H3:98 var
+R9514:9515 Staged.HeapF <> H2:97 var
+R9521:9522 Staged.HeapF <> H4:99 var
+R9537:9541 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R9531:9534 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9529:9530 Staged.HeapF <> H3:98 var
+R9535:9536 Staged.HeapF <> H1:96 var
+R9542:9543 Staged.HeapF <> H4:99 var
+R9582:9594 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R9582:9594 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R9607:9619 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R9607:9619 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+prf 9744:9754 HeapSetup.SepSimplArgs hpure_intro
+binder 9765:9765 <> P:100
+R9771:9776 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9770:9770 Staged.HeapF <> P:100 var
+R9777:9778 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9780:9791 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9779:9779 Staged.HeapF <> P:100 var
+R9782:9791 Staged.LibFmap Fmap empty def
+prf 9849:9857 HeapSetup.SepSimplArgs hpure_inv
+binder 9868:9868 <> P:101
+binder 9870:9870 <> h:102
+R9881:9886 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9875:9876 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9878:9880 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9877:9877 Staged.HeapF <> P:101 var
+R9880:9880 Staged.HeapF <> h:102 var
+R9888:9891 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9887:9887 Staged.HeapF <> P:101 var
+R9893:9895 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9892:9892 Staged.HeapF <> h:102 var
+R9896:9905 Staged.LibFmap Fmap empty def
+prf 9955:9967 HeapSetup.SepSimplArgs hstar_hpure_l
+binder 9978:9978 <> P:103
+binder 9980:9980 <> H:104
+binder 9982:9982 <> h:105
+R10000:10003 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10012:10012 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9987:9987 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9992:9995 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9997:9999 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R9988:9989 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9991:9991 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R9990:9990 Staged.HeapF <> P:103 var
+R9996:9996 Staged.HeapF <> H:104 var
+R9999:9999 Staged.HeapF <> h:105 var
+R10005:10008 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10004:10004 Staged.HeapF <> P:103 var
+R10009:10009 Staged.HeapF <> H:104 var
+R10011:10011 Staged.HeapF <> h:105 var
+R10044:10051 SLF.LibAxioms <> prop_ext prfax
+R10044:10051 SLF.LibAxioms <> prop_ext prfax
+R10061:10065 Staged.HeapF HeapSetup.SepSimplArgs hpure def
+R10078:10090 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R10078:10090 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R10078:10090 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R10102:10115 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R10102:10115 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+prf 10176:10188 HeapSetup.SepSimplArgs hstar_hpure_r
+binder 10199:10199 <> P:106
+binder 10201:10201 <> H:107
+binder 10203:10203 <> h:108
+R10221:10224 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10233:10233 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10208:10208 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R10210:10213 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R10218:10220 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R10209:10209 Staged.HeapF <> H:107 var
+R10214:10215 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10217:10217 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10216:10216 Staged.HeapF <> P:106 var
+R10220:10220 Staged.HeapF <> h:108 var
+R10228:10231 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10225:10225 Staged.HeapF <> H:107 var
+R10227:10227 Staged.HeapF <> h:108 var
+R10232:10232 Staged.HeapF <> P:106 var
+R10267:10276 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R10267:10276 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R10267:10276 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R10287:10299 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10287:10299 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10287:10299 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10309:10316 SLF.LibAxioms <> prop_ext prfax
+R10309:10316 SLF.LibAxioms <> prop_ext prfax
+prf 10331:10349 HeapSetup.SepSimplArgs himpl_hstar_hpure_r
+binder 10360:10360 <> P:109
+binder 10362:10362 <> H:110
+binder 10364:10365 <> H':111
+R10371:10376 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10370:10370 Staged.HeapF <> P:109 var
+R10377:10377 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10386:10392 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10379:10383 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10378:10378 Staged.HeapF <> H:110 var
+R10384:10385 Staged.HeapF <> H':111 var
+R10394:10399 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10410:10410 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10393:10393 Staged.HeapF <> H:110 var
+R10404:10407 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R10400:10401 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10403:10403 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10402:10402 Staged.HeapF <> P:109 var
+R10408:10409 Staged.HeapF <> H':111 var
+R10460:10472 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10460:10472 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+prf 10487:10502 HeapSetup.SepSimplArgs hpure_inv_hempty
+binder 10513:10513 <> P:112
+binder 10515:10515 <> h:113
+R10526:10531 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10520:10521 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10523:10525 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10522:10522 Staged.HeapF <> P:112 var
+R10525:10525 Staged.HeapF <> h:113 var
+R10533:10536 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10532:10532 Staged.HeapF <> P:112 var
+R10537:10541 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R10541:10541 Staged.HeapF <> h:113 var
+R10580:10592 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10580:10592 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10580:10592 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R10604:10617 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R10604:10617 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+prf 10632:10649 HeapSetup.SepSimplArgs hpure_intro_hempty
+binder 10660:10660 <> P:114
+binder 10662:10662 <> h:115
+R10672:10677 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10667:10671 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R10671:10671 Staged.HeapF <> h:115 var
+R10679:10684 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10678:10678 Staged.HeapF <> P:114 var
+R10685:10686 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10688:10690 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10687:10687 Staged.HeapF <> P:114 var
+R10690:10690 Staged.HeapF <> h:115 var
+R10732:10745 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R10747:10748 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10750:10750 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10732:10745 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R10747:10748 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10750:10750 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10732:10745 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R10747:10748 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10750:10750 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10763:10775 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_r thm
+R10763:10775 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_r thm
+prf 10790:10807 HeapSetup.SepSimplArgs himpl_hempty_hpure
+binder 10818:10818 <> P:116
+R10824:10829 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10823:10823 Staged.HeapF <> P:116 var
+R10833:10837 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10830:10832 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R10838:10839 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10841:10841 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10840:10840 Staged.HeapF <> P:116 var
+R10889:10906 Staged.HeapF HeapSetup.SepSimplArgs hpure_intro_hempty thm
+R10889:10906 Staged.HeapF HeapSetup.SepSimplArgs hpure_intro_hempty thm
+prf 10921:10939 HeapSetup.SepSimplArgs himpl_hstar_hpure_l
+binder 10950:10950 <> P:117
+binder 10952:10952 <> H:118
+binder 10954:10955 <> H':119
+R10960:10960 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10974:10980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10962:10965 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10961:10961 Staged.HeapF <> P:117 var
+R10967:10971 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10966:10966 Staged.HeapF <> H:118 var
+R10972:10973 Staged.HeapF <> H':119 var
+R10981:10981 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10991:10996 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R10986:10989 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R10982:10983 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10985:10985 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R10984:10984 Staged.HeapF <> P:117 var
+R10990:10990 Staged.HeapF <> H:118 var
+R10997:10998 Staged.HeapF <> H':119 var
+R11037:11049 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11037:11049 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11037:11049 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+prf 11081:11100 HeapSetup.SepSimplArgs hempty_eq_hpure_true
+R11109:11111 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11106:11108 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R11112:11113 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11118:11118 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11114:11117 Corelib.Init.Logic <> True ind
+R11143:11155 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R11143:11155 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R11182:11199 Staged.HeapF HeapSetup.SepSimplArgs hpure_intro_hempty thm
+R11182:11199 Staged.HeapF HeapSetup.SepSimplArgs hpure_intro_hempty thm
+R11219:11234 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv_hempty thm
+R11219:11234 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv_hempty thm
+prf 11253:11268 HeapSetup.SepSimplArgs hfalse_hstar_any
+binder 11279:11279 <> H:120
+R11297:11299 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11292:11295 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R11284:11285 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11291:11291 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11286:11290 Corelib.Init.Logic <> False ind
+R11296:11296 Staged.HeapF <> H:120 var
+R11300:11301 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11307:11307 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R11302:11306 Corelib.Init.Logic <> False ind
+R11340:11352 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R11373:11385 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11340:11352 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R11373:11385 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11373:11385 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11373:11385 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11373:11385 Staged.HeapF HeapSetup.SepSimplArgs hstar_hpure_l thm
+R11420:11435 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv_hempty thm
+R11420:11435 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv_hempty thm
+prf 11570:11582 HeapSetup.SepSimplArgs hexists_intro
+binder 11593:11593 <> A:121
+R11598:11598 Staged.HeapF <> A:121 var
+binder 11596:11596 <> x:122
+R11605:11606 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11604:11604 Staged.HeapF <> A:121 var
+R11607:11611 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 11602:11602 <> J:123
+binder 11614:11614 <> h:124
+R11624:11629 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11619:11619 Staged.HeapF <> J:123 var
+R11623:11623 Staged.HeapF <> h:124 var
+R11621:11621 Staged.HeapF <> x:122 var
+R11631:11637 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R11639:11639 Staged.HeapF <> J:123 var
+R11642:11642 Staged.HeapF <> h:124 var
+prf 11689:11699 HeapSetup.SepSimplArgs hexists_inv
+binder 11710:11710 <> A:125
+R11716:11717 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11715:11715 Staged.HeapF <> A:125 var
+R11718:11722 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 11713:11713 <> J:126
+binder 11725:11725 <> h:127
+R11743:11748 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11731:11737 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R11739:11739 Staged.HeapF <> J:126 var
+R11742:11742 Staged.HeapF <> h:127 var
+R11749:11755 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R11757:11758 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 11756:11756 <> x:128
+R11759:11759 Staged.HeapF <> J:126 var
+R11763:11763 Staged.HeapF <> h:127 var
+R11761:11761 Staged.HeapF <> x:128 var
+prf 11831:11845 HeapSetup.SepSimplArgs himpl_hexists_l
+binder 11856:11856 <> A:129
+binder 11858:11858 <> H:130
+R11864:11865 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11863:11863 Staged.HeapF <> A:129 var
+R11866:11870 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 11861:11861 <> J:131
+R11876:11876 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11896:11902 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 11884:11884 <> x:132
+R11890:11894 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R11887:11887 Staged.HeapF <> J:131 var
+R11889:11889 Staged.HeapF <> x:132 var
+R11895:11895 Staged.HeapF <> H:130 var
+R11903:11903 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R11913:11918 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R11904:11910 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R11912:11912 Staged.HeapF <> J:131 var
+R11919:11919 Staged.HeapF <> H:130 var
+prf 11985:11999 HeapSetup.SepSimplArgs himpl_hexists_r
+binder 12010:12010 <> A:133
+R12015:12015 Staged.HeapF <> A:133 var
+binder 12013:12013 <> x:134
+binder 12018:12018 <> H:135
+binder 12020:12020 <> J:136
+R12025:12025 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12035:12041 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12027:12031 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12026:12026 Staged.HeapF <> H:135 var
+R12032:12032 Staged.HeapF <> J:136 var
+R12034:12034 Staged.HeapF <> x:134 var
+R12043:12048 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12058:12058 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12042:12042 Staged.HeapF <> H:135 var
+R12049:12055 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R12057:12057 Staged.HeapF <> J:136 var
+prf 12126:12138 HeapSetup.SepSimplArgs himpl_hexists
+binder 12149:12149 <> A:137
+R12159:12160 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12158:12158 Staged.HeapF <> A:137 var
+R12161:12165 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12152:12153 <> J1:138
+binder 12155:12156 <> J2:139
+R12181:12186 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12173:12178 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R12171:12172 Staged.HeapF <> J1:138 var
+R12179:12180 Staged.HeapF <> J2:139 var
+R12197:12201 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12187:12193 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R12195:12196 Staged.HeapF <> J1:138 var
+R12202:12208 Staged.HeapF HeapSetup.SepSimplArgs hexists def
+R12210:12211 Staged.HeapF <> J2:139 var
+R12246:12260 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_l thm
+R12246:12260 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_l thm
+R12280:12294 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_r thm
+R12280:12294 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_r thm
+prf 12419:12431 HeapSetup.SepSimplArgs hforall_intro
+binder 12442:12442 <> A:140
+R12448:12449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12447:12447 Staged.HeapF <> A:140 var
+R12450:12454 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12445:12445 <> J:141
+binder 12457:12457 <> h:142
+R12462:12462 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12478:12484 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 12470:12470 <> x:143
+R12473:12473 Staged.HeapF <> J:141 var
+R12477:12477 Staged.HeapF <> h:142 var
+R12475:12475 Staged.HeapF <> x:143 var
+R12486:12492 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R12494:12494 Staged.HeapF <> J:141 var
+R12497:12497 Staged.HeapF <> h:142 var
+prf 12546:12556 HeapSetup.SepSimplArgs hforall_inv
+binder 12567:12567 <> A:144
+R12573:12574 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12572:12572 Staged.HeapF <> A:144 var
+R12575:12579 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12570:12570 <> J:145
+binder 12582:12582 <> h:146
+R12600:12605 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12588:12594 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R12596:12596 Staged.HeapF <> J:145 var
+R12599:12599 Staged.HeapF <> h:146 var
+binder 12613:12613 <> x:147
+R12616:12616 Staged.HeapF <> J:145 var
+R12620:12620 Staged.HeapF <> h:146 var
+R12618:12618 Staged.HeapF <> x:147 var
+prf 12669:12683 HeapSetup.SepSimplArgs himpl_hforall_r
+binder 12694:12694 <> A:148
+R12700:12701 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12699:12699 Staged.HeapF <> A:148 var
+R12702:12706 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12697:12697 <> J:149
+binder 12709:12709 <> H:150
+R12714:12714 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12734:12740 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 12722:12722 <> x:151
+R12726:12730 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12725:12725 Staged.HeapF <> H:150 var
+R12731:12731 Staged.HeapF <> J:149 var
+R12733:12733 Staged.HeapF <> x:151 var
+R12742:12747 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12757:12757 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12741:12741 Staged.HeapF <> H:150 var
+R12748:12754 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R12756:12756 Staged.HeapF <> J:149 var
+prf 12820:12834 HeapSetup.SepSimplArgs himpl_hforall_l
+binder 12845:12845 <> A:152
+binder 12847:12847 <> x:153
+R12853:12854 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12852:12852 Staged.HeapF <> A:152 var
+R12855:12859 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12850:12850 <> J:154
+binder 12862:12862 <> H:155
+R12867:12867 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12877:12883 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12871:12875 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12868:12868 Staged.HeapF <> J:154 var
+R12870:12870 Staged.HeapF <> x:153 var
+R12876:12876 Staged.HeapF <> H:155 var
+R12884:12884 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12894:12899 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R12885:12891 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R12893:12893 Staged.HeapF <> J:154 var
+R12900:12900 Staged.HeapF <> H:155 var
+prf 12961:12978 HeapSetup.SepSimplArgs hforall_specialize
+binder 12989:12989 <> A:156
+R12994:12994 Staged.HeapF <> A:156 var
+binder 12992:12992 <> x:157
+R13001:13002 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13000:13000 Staged.HeapF <> A:156 var
+R13003:13007 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 12998:12998 <> J:158
+R13013:13013 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13023:13029 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13033:13033 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13014:13020 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R13022:13022 Staged.HeapF <> J:158 var
+R13030:13030 Staged.HeapF <> J:158 var
+R13032:13032 Staged.HeapF <> x:157 var
+R13065:13079 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R13065:13079 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+prf 13096:13108 HeapSetup.SepSimplArgs himpl_hforall
+binder 13119:13119 <> A:159
+R13129:13130 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13128:13128 Staged.HeapF <> A:159 var
+R13131:13135 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 13122:13123 <> J1:160
+binder 13125:13126 <> J2:161
+R13151:13156 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13143:13148 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R13141:13142 Staged.HeapF <> J1:160 var
+R13149:13150 Staged.HeapF <> J2:161 var
+R13167:13171 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13157:13163 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R13165:13166 Staged.HeapF <> J1:160 var
+R13172:13178 Staged.HeapF HeapSetup.SepSimplArgs hforall def
+R13180:13181 Staged.HeapF <> J2:161 var
+R13216:13230 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_r thm
+R13216:13230 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_r thm
+R13250:13264 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R13250:13264 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+prf 13387:13397 HeapSetup.SepSimplArgs hwand_equiv
+binder 13408:13409 <> H0:162
+binder 13411:13412 <> H1:163
+binder 13414:13415 <> H2:164
+R13420:13420 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R13437:13443 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R13459:13459 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R13423:13427 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13421:13422 Staged.HeapF <> H0:162 var
+R13430:13434 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R13428:13429 Staged.HeapF <> H1:163 var
+R13435:13436 Staged.HeapF <> H2:164 var
+R13452:13456 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13446:13449 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13444:13445 Staged.HeapF <> H1:163 var
+R13450:13451 Staged.HeapF <> H0:162 var
+R13457:13458 Staged.HeapF <> H2:164 var
+R13484:13488 Staged.HeapF HeapSetup.SepSimplArgs hwand def
+R13510:13519 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13510:13519 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13510:13519 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13529:13547 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_l thm
+R13550:13551 SLF.LibTactics <> rm def
+R13529:13547 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_l thm
+R13550:13551 SLF.LibTactics <> rm def
+R13569:13581 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R13569:13581 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R13569:13581 Staged.HeapF HeapSetup.SepSimplArgs hstar_hexists thm
+R13591:13605 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_l thm
+R13591:13605 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_l thm
+R13631:13640 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13631:13640 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13631:13640 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13654:13664 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R13654:13664 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R13654:13664 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R13680:13689 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13680:13689 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13680:13689 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R13706:13724 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_l thm
+R13706:13724 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_l thm
+R13740:13754 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_r thm
+R13740:13754 Staged.HeapF HeapSetup.SepSimplArgs himpl_hexists_r thm
+R13776:13789 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R13776:13789 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R13776:13789 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R13812:13824 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R13812:13824 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R13834:13851 Staged.HeapF HeapSetup.SepSimplArgs himpl_hempty_hpure thm
+R13834:13851 Staged.HeapF HeapSetup.SepSimplArgs himpl_hempty_hpure thm
+prf 13870:13882 HeapSetup.SepSimplArgs himpl_hwand_r
+binder 13893:13894 <> H1:165
+binder 13896:13897 <> H2:166
+binder 13899:13900 <> H3:167
+R13920:13925 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13913:13917 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13907:13910 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13905:13906 Staged.HeapF <> H2:166 var
+R13911:13912 Staged.HeapF <> H1:165 var
+R13918:13919 Staged.HeapF <> H3:167 var
+R13928:13933 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13943:13943 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13926:13927 Staged.HeapF <> H1:165 var
+R13936:13940 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R13934:13935 Staged.HeapF <> H2:166 var
+R13941:13942 Staged.HeapF <> H3:167 var
+R13978:13988 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R13978:13988 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+prf 14003:14019 HeapSetup.SepSimplArgs himpl_hwand_r_inv
+binder 14030:14031 <> H1:168
+binder 14033:14034 <> H2:169
+binder 14036:14037 <> H3:170
+R14060:14065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14044:14049 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14059:14059 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14042:14043 Staged.HeapF <> H1:168 var
+R14052:14056 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14050:14051 Staged.HeapF <> H2:169 var
+R14057:14058 Staged.HeapF <> H3:170 var
+R14074:14078 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14068:14071 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14066:14067 Staged.HeapF <> H2:169 var
+R14072:14073 Staged.HeapF <> H1:168 var
+R14079:14080 Staged.HeapF <> H3:170 var
+R14118:14128 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14118:14128 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+prf 14143:14154 HeapSetup.SepSimplArgs hwand_cancel
+binder 14165:14166 <> H1:171
+binder 14168:14169 <> H2:172
+R14191:14195 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14176:14180 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14190:14190 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14174:14175 Staged.HeapF <> H1:171 var
+R14183:14187 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14181:14182 Staged.HeapF <> H1:171 var
+R14188:14189 Staged.HeapF <> H2:172 var
+R14196:14197 Staged.HeapF <> H2:172 var
+R14228:14244 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r_inv thm
+R14228:14244 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r_inv thm
+R14254:14263 Staged.HeapF HeapSetup.SepSimplArgs himpl_refl thm
+R14254:14263 Staged.HeapF HeapSetup.SepSimplArgs himpl_refl thm
+R14282:14293 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R14282:14293 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+prf 14321:14343 HeapSetup.SepSimplArgs himpl_hempty_hwand_same
+binder 14354:14354 <> H:173
+R14362:14367 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14375:14375 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14359:14361 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R14369:14373 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14368:14368 Staged.HeapF <> H:173 var
+R14374:14374 Staged.HeapF <> H:173 var
+R14405:14417 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R14405:14417 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R14429:14442 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R14429:14442 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+prf 14457:14470 HeapSetup.SepSimplArgs hwand_hempty_l
+binder 14481:14481 <> H:174
+R14486:14486 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14496:14499 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14490:14494 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14487:14489 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R14495:14495 Staged.HeapF <> H:174 var
+R14500:14500 Staged.HeapF <> H:174 var
+R14533:14545 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R14533:14545 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R14563:14576 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R14563:14576 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R14563:14576 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R14591:14602 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R14591:14602 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R14619:14629 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14619:14629 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14619:14629 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14641:14654 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+R14641:14654 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_l thm
+prf 14671:14683 HeapSetup.SepSimplArgs hwand_hpure_l
+binder 14694:14694 <> P:175
+binder 14696:14696 <> H:176
+R14702:14707 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14701:14701 Staged.HeapF <> P:175 var
+R14708:14708 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14719:14722 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14713:14717 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14709:14710 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14712:14712 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14711:14711 Staged.HeapF <> P:175 var
+R14718:14718 Staged.HeapF <> H:176 var
+R14723:14723 Staged.HeapF <> H:176 var
+R14759:14771 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R14759:14771 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R14786:14797 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R14799:14800 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14802:14802 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14786:14797 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R14799:14800 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14802:14802 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14814:14826 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R14814:14826 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans_r thm
+R14843:14861 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_r thm
+R14843:14861 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_r thm
+R14878:14888 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14878:14888 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14878:14888 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R14899:14917 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_l thm
+R14899:14917 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_hpure_l thm
+prf 14934:14944 HeapSetup.SepSimplArgs hwand_curry
+binder 14955:14956 <> H1:177
+binder 14958:14959 <> H2:178
+binder 14961:14962 <> H3:179
+R14984:14988 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14967:14967 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14976:14981 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14970:14973 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14968:14969 Staged.HeapF <> H1:177 var
+R14974:14975 Staged.HeapF <> H2:178 var
+R14982:14983 Staged.HeapF <> H3:179 var
+R14991:14996 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15006:15006 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14989:14990 Staged.HeapF <> H1:177 var
+R14999:15003 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R14997:14998 Staged.HeapF <> H2:178 var
+R15004:15005 Staged.HeapF <> H3:179 var
+R15038:15050 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R15038:15050 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R15059:15071 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R15059:15071 Staged.HeapF HeapSetup.SepSimplArgs himpl_hwand_r thm
+R15087:15097 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15087:15097 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15087:15097 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15109:15118 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15109:15118 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15109:15118 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15137:15148 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R15137:15148 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+prf 15163:15175 HeapSetup.SepSimplArgs hwand_uncurry
+binder 15186:15187 <> H1:180
+binder 15189:15190 <> H2:181
+binder 15192:15193 <> H3:182
+R15216:15220 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R15200:15205 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15215:15215 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15198:15199 Staged.HeapF <> H1:180 var
+R15208:15212 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15206:15207 Staged.HeapF <> H2:181 var
+R15213:15214 Staged.HeapF <> H3:182 var
+R15221:15221 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15230:15235 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15224:15227 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15222:15223 Staged.HeapF <> H1:180 var
+R15228:15229 Staged.HeapF <> H2:181 var
+R15236:15237 Staged.HeapF <> H3:182 var
+R15271:15281 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R15271:15281 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R15271:15281 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R15293:15302 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15293:15302 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15293:15302 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R15322:15332 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15322:15332 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15322:15332 Staged.HeapF HeapSetup.SepSimplArgs hstar_assoc thm
+R15342:15360 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_r thm
+R15342:15360 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_r thm
+R15374:15385 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R15374:15385 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R15399:15410 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R15399:15410 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+prf 15427:15440 HeapSetup.SepSimplArgs hwand_curry_eq
+binder 15451:15452 <> H1:183
+binder 15454:15455 <> H2:184
+binder 15457:15458 <> H3:185
+R15480:15482 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15463:15463 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15472:15477 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15466:15469 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15464:15465 Staged.HeapF <> H1:183 var
+R15470:15471 Staged.HeapF <> H2:184 var
+R15478:15479 Staged.HeapF <> H3:185 var
+R15485:15490 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15500:15500 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15483:15484 Staged.HeapF <> H1:183 var
+R15493:15497 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15491:15492 Staged.HeapF <> H2:184 var
+R15498:15499 Staged.HeapF <> H3:185 var
+R15533:15545 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R15533:15545 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R15559:15569 Staged.HeapF HeapSetup.SepSimplArgs hwand_curry thm
+R15559:15569 Staged.HeapF HeapSetup.SepSimplArgs hwand_curry thm
+R15585:15597 Staged.HeapF HeapSetup.SepSimplArgs hwand_uncurry thm
+R15585:15597 Staged.HeapF HeapSetup.SepSimplArgs hwand_uncurry thm
+prf 15614:15622 HeapSetup.SepSimplArgs hwand_inv
+binder 15633:15634 <> h1:186
+binder 15636:15637 <> h2:187
+binder 15639:15640 <> H1:188
+binder 15642:15643 <> H2:189
+R15662:15667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15648:15648 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15651:15655 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15658:15661 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R15649:15650 Staged.HeapF <> H1:188 var
+R15656:15657 Staged.HeapF <> H2:189 var
+R15660:15661 Staged.HeapF <> h2:187 var
+R15673:15678 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15668:15669 Staged.HeapF <> H1:188 var
+R15671:15672 Staged.HeapF <> h1:186 var
+R15698:15703 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15679:15691 Staged.LibFmap Fmap disjoint def
+R15696:15697 Staged.HeapF <> h2:187 var
+R15693:15694 Staged.HeapF <> h1:186 var
+R15704:15705 Staged.HeapF <> H2:189 var
+R15710:15713 Staged.HeapF HeapSetup :::x_'\u'_x not
+R15708:15709 Staged.HeapF <> h1:186 var
+R15714:15715 Staged.HeapF <> h2:187 var
+R15758:15762 Staged.HeapF HeapSetup.SepSimplArgs hwand def
+R15758:15762 Staged.HeapF HeapSetup.SepSimplArgs hwand def
+R15779:15789 Staged.HeapF HeapSetup.SepSimplArgs hexists_inv thm
+R15779:15789 Staged.HeapF HeapSetup.SepSimplArgs hexists_inv thm
+R15822:15830 Staged.HeapF HeapSetup.SepSimplArgs hstar_inv thm
+R15822:15830 Staged.HeapF HeapSetup.SepSimplArgs hstar_inv thm
+R15850:15858 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv thm
+R15850:15858 Staged.HeapF HeapSetup.SepSimplArgs hpure_inv thm
+R15887:15899 SLF.LibSepFmap <> union_empty_r thm
+R15887:15899 SLF.LibSepFmap <> union_empty_r thm
+R15887:15899 SLF.LibSepFmap <> union_empty_r thm
+R15926:15936 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+R15926:15936 Staged.HeapF HeapSetup.SepSimplArgs hstar_intro thm
+prf 16055:16065 HeapSetup.SepSimplArgs qwand_equiv
+binder 16076:16076 <> H:190
+binder 16078:16078 <> A:191
+R16088:16089 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16087:16087 Staged.HeapF <> A:191 var
+R16090:16094 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 16081:16082 <> Q1:192
+binder 16084:16085 <> Q2:193
+R16118:16122 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R16101:16106 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16117:16117 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16100:16100 Staged.HeapF <> H:190 var
+R16109:16114 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\--*'_x not
+R16107:16108 Staged.HeapF <> Q1:192 var
+R16115:16116 Staged.HeapF <> Q2:193 var
+R16123:16123 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R16132:16138 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R16126:16130 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R16124:16125 Staged.HeapF <> Q1:192 var
+R16131:16131 Staged.HeapF <> H:190 var
+R16139:16140 Staged.HeapF <> Q2:193 var
+R16165:16169 Staged.HeapF HeapSetup.SepSimplArgs qwand def
+R16201:16210 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16201:16210 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16201:16210 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16220:16238 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_l thm
+R16241:16242 SLF.LibTactics <> rm def
+R16220:16238 Staged.HeapF HeapSetup.SepSimplArgs himpl_hstar_trans_l thm
+R16241:16242 SLF.LibTactics <> rm def
+R16259:16269 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+R16259:16269 Staged.HeapF HeapSetup.SepSimplArgs himpl_trans thm
+R16279:16291 Staged.HeapF HeapSetup.SepSimplArgs hstar_hforall thm
+R16279:16291 Staged.HeapF HeapSetup.SepSimplArgs hstar_hforall thm
+R16312:16326 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R16312:16326 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R16339:16348 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16339:16348 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16339:16348 Staged.HeapF HeapSetup.SepSimplArgs hstar_comm thm
+R16358:16369 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R16358:16369 Staged.HeapF HeapSetup.SepSimplArgs hwand_cancel thm
+R16385:16399 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_r thm
+R16385:16399 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_r thm
+R16421:16431 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+R16421:16431 Staged.HeapF HeapSetup.SepSimplArgs hwand_equiv thm
+prf 16448:16459 HeapSetup.SepSimplArgs qwand_cancel
+binder 16470:16470 <> A:194
+R16480:16481 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16479:16479 Staged.HeapF <> A:194 var
+R16482:16486 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 16473:16474 <> Q1:195
+binder 16476:16477 <> Q2:196
+R16511:16516 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R16494:16499 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R16510:16510 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R16492:16493 Staged.HeapF <> Q1:195 var
+R16502:16507 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\--*'_x not
+R16500:16501 Staged.HeapF <> Q1:195 var
+R16508:16509 Staged.HeapF <> Q2:196 var
+R16517:16518 Staged.HeapF <> Q2:196 var
+R16553:16563 Staged.HeapF HeapSetup.SepSimplArgs qwand_equiv thm
+R16553:16563 Staged.HeapF HeapSetup.SepSimplArgs qwand_equiv thm
+R16553:16563 Staged.HeapF HeapSetup.SepSimplArgs qwand_equiv thm
+R16573:16582 Staged.HeapF HeapSetup.SepSimplArgs qimpl_refl thm
+R16573:16582 Staged.HeapF HeapSetup.SepSimplArgs qimpl_refl thm
+prf 16597:16609 HeapSetup.SepSimplArgs himpl_qwand_r
+binder 16620:16620 <> A:197
+R16630:16631 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16629:16629 Staged.HeapF <> A:197 var
+R16632:16636 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 16623:16624 <> Q1:198
+binder 16626:16627 <> Q2:199
+binder 16639:16639 <> H:200
+R16660:16665 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16652:16657 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'===>'_x not
+R16646:16650 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R16644:16645 Staged.HeapF <> Q1:198 var
+R16651:16651 Staged.HeapF <> H:200 var
+R16658:16659 Staged.HeapF <> Q2:199 var
+R16667:16672 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16683:16683 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16666:16666 Staged.HeapF <> H:200 var
+R16675:16680 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\--*'_x not
+R16673:16674 Staged.HeapF <> Q1:198 var
+R16681:16682 Staged.HeapF <> Q2:199 var
+R16718:16728 Staged.HeapF HeapSetup.SepSimplArgs qwand_equiv thm
+R16718:16728 Staged.HeapF HeapSetup.SepSimplArgs qwand_equiv thm
+R16747:16759 Staged.HeapF HeapSetup.SepSimplArgs himpl_qwand_r thm
+R16747:16759 Staged.HeapF HeapSetup.SepSimplArgs himpl_qwand_r thm
+prf 16773:16788 HeapSetup.SepSimplArgs qwand_specialize
+binder 16799:16799 <> A:201
+R16804:16804 Staged.HeapF <> A:201 var
+binder 16802:16802 <> x:202
+R16815:16816 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16814:16814 Staged.HeapF <> A:201 var
+R16817:16821 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 16808:16809 <> Q1:203
+binder 16811:16812 <> Q2:204
+R16827:16827 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16838:16844 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16858:16858 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16830:16835 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\--*'_x not
+R16828:16829 Staged.HeapF <> Q1:203 var
+R16836:16837 Staged.HeapF <> Q2:204 var
+R16849:16853 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\-*'_x not
+R16845:16846 Staged.HeapF <> Q1:203 var
+R16848:16848 Staged.HeapF <> x:202 var
+R16854:16855 Staged.HeapF <> Q2:204 var
+R16857:16857 Staged.HeapF <> x:202 var
+R16890:16904 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R16890:16904 Staged.HeapF HeapSetup.SepSimplArgs himpl_hforall_l thm
+R16925:16940 Staged.HeapF HeapSetup.SepSimplArgs qwand_specialize thm
+R16925:16940 Staged.HeapF HeapSetup.SepSimplArgs qwand_specialize thm
+prf 17061:17070 HeapSetup.SepSimplArgs htop_intro
+binder 17081:17081 <> h:205
+R17086:17091 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17091:17091 Staged.HeapF <> h:205 var
+R17124:17124 SLF.LibEqual <> :::'='_x not
+R17124:17124 SLF.LibEqual <> :::'='_x not
+prf 17141:17152 HeapSetup.SepSimplArgs himpl_htop_r
+binder 17163:17163 <> H:206
+R17169:17173 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R17168:17168 Staged.HeapF <> H:206 var
+R17174:17177 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17222:17231 Staged.HeapF HeapSetup.SepSimplArgs htop_intro thm
+R17222:17231 Staged.HeapF HeapSetup.SepSimplArgs htop_intro thm
+prf 17246:17252 HeapSetup.SepSimplArgs htop_eq
+R17262:17265 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17278:17278 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17258:17261 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17266:17273 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R17275:17276 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 17274:17274 <> H:207
+R17277:17277 Staged.HeapF <> H:207 var
+prf 17312:17326 HeapSetup.SepSimplArgs hstar_htop_htop
+R17344:17346 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17336:17339 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17332:17335 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17340:17343 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17347:17350 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\Top' not
+R17375:17387 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R17375:17387 Staged.HeapF HeapSetup.SepSimplArgs himpl_antisym thm
+R17401:17412 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+R17401:17412 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+R17432:17445 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R17432:17445 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R17432:17445 Staged.HeapF HeapSetup.SepSimplArgs hstar_hempty_r thm
+R17460:17472 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R17460:17472 Staged.HeapF HeapSetup.SepSimplArgs himpl_frame_r thm
+R17482:17493 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+R17482:17493 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+prf 17618:17630 HeapSetup.SepSimplArgs hsingle_intro
+binder 17641:17641 <> p:208
+binder 17643:17643 <> v:209
+R17648:17648 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17650:17654 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17656:17674 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17649:17649 Staged.HeapF <> p:208 var
+R17655:17655 Staged.HeapF <> v:209 var
+R17659:17669 Staged.LibFmap Fmap single def
+R17673:17673 Staged.HeapF <> v:209 var
+R17671:17671 Staged.HeapF <> p:208 var
+prf 17717:17727 HeapSetup.SepSimplArgs hsingle_inv
+binder 17737:17737 <> p:210
+binder 17739:17739 <> v:211
+binder 17741:17741 <> h:212
+R17757:17762 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17746:17746 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17748:17752 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17754:17756 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17747:17747 Staged.HeapF <> p:210 var
+R17753:17753 Staged.HeapF <> v:211 var
+R17756:17756 Staged.HeapF <> h:212 var
+R17764:17766 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17763:17763 Staged.HeapF <> h:212 var
+R17767:17777 Staged.LibFmap Fmap single def
+R17781:17781 Staged.HeapF <> v:211 var
+R17779:17779 Staged.HeapF <> p:210 var
+prf 17815:17836 HeapSetup.SepSimplArgs hstar_hsingle_same_loc
+binder 17847:17847 <> p:213
+binder 17849:17850 <> w1:214
+binder 17852:17853 <> w2:215
+R17882:17886 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R17858:17858 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17867:17872 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17881:17881 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17860:17864 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17859:17859 Staged.HeapF <> p:213 var
+R17865:17866 Staged.HeapF <> w1:214 var
+R17874:17878 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17873:17873 Staged.HeapF <> p:213 var
+R17879:17880 Staged.HeapF <> w2:215 var
+R17887:17888 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R17894:17894 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R17889:17893 Corelib.Init.Logic <> False ind
+R17927:17933 Staged.HeapF HeapSetup.SepSimplArgs hsingle def
+R17988:18023 Staged.LibFmap Fmap disjoint_single_single_same_inv thm
+R17988:18023 Staged.LibFmap Fmap disjoint_single_single_same_inv thm
+R18042:18063 Staged.HeapF HeapSetup.SepSimplArgs hstar_hsingle_same_loc thm
+R18042:18063 Staged.HeapF HeapSetup.SepSimplArgs hstar_hsingle_same_loc thm
+def 18229:18235 HeapSetup.SepSimplArgs haffine
+R18240:18244 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 18238:18238 <> H:216
+R18252:18255 Corelib.Init.Logic <> True ind
+prf 18265:18276 HeapSetup.SepSimplArgs haffine_hany
+R18290:18294 Staged.HeapF HeapSetup.SepSimplArgs hprop def
+binder 18288:18288 <> H:217
+R18300:18306 Staged.HeapF HeapSetup.SepSimplArgs haffine def
+R18308:18308 Staged.HeapF <> H:217 var
+R18331:18337 Staged.HeapF HeapSetup.SepSimplArgs haffine def
+prf 18358:18371 HeapSetup.SepSimplArgs haffine_hempty
+R18377:18383 Staged.HeapF HeapSetup.SepSimplArgs haffine def
+R18385:18387 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R18410:18421 Staged.HeapF HeapSetup.SepSimplArgs haffine_hany thm
+R18410:18421 Staged.HeapF HeapSetup.SepSimplArgs haffine_hany thm
+def 18441:18443 HeapSetup.SepSimplArgs hgc
+R18501:18504 Staged.HeapF HeapSetup.SepSimplArgs htop def
+R18527:18529 Staged.HeapF HeapSetup.SepSimplArgs hgc def
+not 18517:18517 HeapSetup.SepSimplArgs ::hprop_scope:'\GC'
+prf 18554:18564 HeapSetup.SepSimplArgs haffine_hgc
+R18570:18576 Staged.HeapF HeapSetup.SepSimplArgs haffine def
+R18578:18580 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\GC' not
+R18603:18614 Staged.HeapF HeapSetup.SepSimplArgs haffine_hany thm
+R18603:18614 Staged.HeapF HeapSetup.SepSimplArgs haffine_hany thm
+prf 18629:18639 HeapSetup.SepSimplArgs himpl_hgc_r
+binder 18650:18650 <> H:218
+R18664:18669 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18655:18661 Staged.HeapF HeapSetup.SepSimplArgs haffine def
+R18663:18663 Staged.HeapF <> H:218 var
+R18671:18675 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'==>'_x not
+R18670:18670 Staged.HeapF <> H:218 var
+R18676:18678 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\GC' not
+R18711:18722 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+R18711:18722 Staged.HeapF HeapSetup.SepSimplArgs himpl_htop_r thm
+prf 18737:18749 HeapSetup.SepSimplArgs hstar_hgc_hgc
+R18765:18767 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18758:18761 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R18755:18757 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\GC' not
+R18762:18764 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\GC' not
+R18768:18770 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\GC' not
+R18793:18807 Staged.HeapF HeapSetup.SepSimplArgs hstar_htop_htop thm
+R18793:18807 Staged.HeapF HeapSetup.SepSimplArgs hstar_htop_htop thm
+R18945:18956 Staged.HeapF HeapSetup.SepSimplArgs <> mod
+R19113:19135 SLF.LibSepSimpl XsimplSetup <> mod
+R19137:19148 Staged.HeapF HeapSetup.SepSimplArgs <> mod
+mod 19107:19108 <> HeapSetup.HS
+R19107:19108 Staged.HeapF HeapSetup.HS <> mod
+R19160:19171 Staged.HeapF HeapSetup.SepSimplArgs <> mod
+R19249:19254 Staged.HeapF HeapSetup hempty def
+R19256:19260 Staged.HeapF HeapSetup hpure def
+R19262:19266 Staged.HeapF HeapSetup hstar def
+R19268:19274 Staged.HeapF HeapSetup hsingle def
+R19276:19282 Staged.HeapF HeapSetup hexists def
+R19284:19290 Staged.HeapF HeapSetup hforall def
+R19306:19310 Staged.HeapF HeapSetup hwand def
+R19312:19316 Staged.HeapF HeapSetup qwand def
+R19318:19321 Staged.HeapF HeapSetup htop def
+R19323:19325 Staged.HeapF HeapSetup hgc def
+R19327:19333 Staged.HeapF HeapSetup haffine def
+R20258:20264 Staged.HeapF HeapSetup hsingle def
+R20258:20264 Staged.HeapF HeapSetup hsingle def
+R20290:20293 Corelib.Init.Datatypes <> true constr
+R20310:20328 Staged.HeapF HeapSetup xsimpl_lr_cancel_eq thm
+R20694:20700 Staged.HeapF HeapSetup hsingle def
+R20694:20700 Staged.HeapF HeapSetup hsingle def
+R21419:21421 Corelib.Init.Datatypes <> nat ind
+def 21602:21606 HeapSetup field
+R21618:21620 Corelib.Init.Datatypes <> nat ind
+def 21732:21744 HeapSetup hrecord_field
+R21762:21764 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R21757:21761 Staged.HeapF HeapSetup field def
+R21765:21767 Staged.HeapF HeapSetup val abbrev
+def 21830:21843 HeapSetup hrecord_fields
+R21855:21858 Corelib.Init.Datatypes <> list ind
+R21860:21872 Staged.HeapF HeapSetup hrecord_field def
+R21897:21910 Staged.HeapF HeapSetup hrecord_fields def
+prf 21947:21962 HeapSetup hstar_hpure_conj
+binder 21973:21974 <> H1:219
+binder 21976:21977 <> H2:220
+R21982:21982 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21997:22000 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21988:21991 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R21983:21984 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R21987:21987 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R21985:21986 Staged.HeapF <> H1:219 var
+R21992:21993 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R21996:21996 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R21994:21995 Staged.HeapF <> H2:220 var
+R22001:22002 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22011:22011 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22005:22008 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22003:22004 Staged.HeapF <> H1:219 var
+R22009:22010 Staged.HeapF <> H2:220 var
+R22039:22049 SLF.LibAxioms <> fun_ext_dep prfax
+R22039:22049 SLF.LibAxioms <> fun_ext_dep prfax
+R22072:22084 Staged.HeapF HeapSetup hstar_hpure_l thm
+R22072:22084 Staged.HeapF HeapSetup hstar_hpure_l thm
+R22072:22084 Staged.HeapF HeapSetup hstar_hpure_l thm
+R22095:22102 SLF.LibAxioms <> prop_ext prfax
+R22095:22102 SLF.LibAxioms <> prop_ext prfax
+R22144:22152 Staged.HeapF HeapSetup hpure_inv thm
+R22144:22152 Staged.HeapF HeapSetup hpure_inv thm
+R22187:22197 Staged.HeapF HeapSetup hpure_intro thm
+R22187:22197 Staged.HeapF HeapSetup hpure_intro thm
+R22223:22231 Staged.HeapF HeapSetup hpure_inv thm
+R22223:22231 Staged.HeapF HeapSetup hpure_inv thm
+R22292:22302 Staged.HeapF HeapSetup hpure_intro thm
+R22292:22302 Staged.HeapF HeapSetup hpure_intro thm
+prf 22319:22338 HeapSetup hstar_pure_post_pure
+R22355:22356 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22352:22354 Staged.HeapF HeapSetup val abbrev
+binder 22350:22350 <> P:221
+binder 22363:22364 <> P1:222
+R22396:22399 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22421:22421 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22369:22369 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R22385:22390 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*+'_x not
+binder 22374:22374 <> r:223
+R22379:22380 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22384:22384 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22381:22381 Staged.HeapF <> P:221 var
+R22383:22383 Staged.HeapF <> r:223 var
+R22391:22392 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22395:22395 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22393:22394 Staged.HeapF <> P1:222 var
+binder 22404:22404 <> r:224
+R22409:22410 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22420:22420 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22414:22417 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22411:22411 Staged.HeapF <> P:221 var
+R22413:22413 Staged.HeapF <> r:224 var
+R22418:22419 Staged.HeapF <> P1:222 var
+R22449:22459 SLF.LibAxioms <> fun_ext_dep prfax
+R22449:22459 SLF.LibAxioms <> fun_ext_dep prfax
+R22480:22495 Staged.HeapF HeapSetup hstar_hpure_conj thm
+R22480:22495 Staged.HeapF HeapSetup hstar_hpure_conj thm
+R22550:22554 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R22550:22554 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R22585:22586 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22588:22590 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22585:22586 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22588:22590 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22629:22629 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22631:22633 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22635:22637 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22629:22629 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22631:22633 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22635:22637 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R22669:22669 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22671:22674 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22676:22678 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22669:22669 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22671:22674 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22676:22678 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22725:22725 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22730:22733 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22735:22737 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22726:22727 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22729:22729 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22725:22725 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22730:22733 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22735:22737 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22726:22727 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22729:22729 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22768:22768 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22770:22773 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22778:22780 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22774:22775 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22777:22777 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22768:22768 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22770:22773 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22778:22780 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22774:22775 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22777:22777 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22793:22805 Staged.HeapF HeapSetup hstar_hpure_r thm
+R22750:22762 Staged.HeapF HeapSetup hstar_hpure_l thm
+R22689:22697 Staged.HeapF HeapSetup hstar_inv thm
+R22648:22658 Staged.HeapF HeapSetup hsingle_inv thm
+R22601:22609 Staged.HeapF HeapSetup hpure_inv thm
+R22565:22574 Staged.HeapF HeapSetup hempty_inv thm
+R22859:22863 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R22859:22863 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\[]' not
+R22894:22895 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22897:22899 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22894:22895 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22897:22899 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22929:22929 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22931:22934 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22936:22945 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22940:22943 Staged.HeapF HeapSetup :::x_'\u'_x not
+R22929:22929 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22931:22934 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22936:22945 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22940:22943 Staged.HeapF HeapSetup :::x_'\u'_x not
+R22975:22975 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22980:22983 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22985:22987 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22976:22977 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22979:22979 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22975:22975 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22980:22983 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22985:22987 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22976:22977 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R22979:22979 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23021:23021 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23023:23026 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23031:23033 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23027:23028 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23030:23030 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23021:23021 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23023:23026 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23031:23033 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23027:23028 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23030:23030 Staged.HeapF HeapSetup.SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23046:23058 Staged.HeapF HeapSetup hstar_hpure_r thm
+R23000:23012 Staged.HeapF HeapSetup hstar_hpure_l thm
+R22956:22966 Staged.HeapF HeapSetup hstar_intro thm
+R22910:22920 Staged.HeapF HeapSetup hpure_intro thm
+R22874:22885 Staged.HeapF HeapSetup hempty_intro thm
+R23072:23080 Staged.HeapF HeapSetup <> mod

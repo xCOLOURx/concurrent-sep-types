@@ -1,0 +1,8 @@
+DIGEST 62f36b1c279e73bf66c931898be6ccc4
+FStaged.Tactics
+R139:140 Corelib.Init.Logic <> ex ind
+binder 147:147 <> x:1
+R139:140 Corelib.Init.Logic <> ex ind
+binder 147:147 <> x:2
+R242:245 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R242:245 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not

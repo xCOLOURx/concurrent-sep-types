@@ -1,0 +1,10 @@
+DIGEST 4694056ab905fbd5ebc92d91095eda06
+FStaged.ExtraTactics
+R139:140 Corelib.Init.Logic <> ex ind
+binder 147:147 <> x:1
+R139:140 Corelib.Init.Logic <> ex ind
+binder 147:147 <> x:2
+R242:245 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R242:245 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R775:776 Corelib.Init.Logic <> ex ind
+R775:776 Corelib.Init.Logic <> ex ind

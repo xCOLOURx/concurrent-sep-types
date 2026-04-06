@@ -1,0 +1,1204 @@
+DIGEST 0d0eb4170147736c0297328e4de7f48f
+FSLF.Himpl
+R74:88 SLF.LibSepReference <> <> lib
+R115:119 SLF.Hprop <> <> lib
+def 3166:3170 <> himpl
+R3179:3183 SLF.Hprop <> hprop def
+binder 3173:3174 <> H1:1
+binder 3176:3177 <> H2:2
+R3208:3211 SLF.Hprop <> heap def
+binder 3206:3206 <> h:3
+R3219:3222 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3215:3216 SLF.Himpl <> H1:1 var
+R3218:3218 SLF.Himpl <> h:3 var
+R3223:3224 SLF.Himpl <> H2:2 var
+R3226:3226 SLF.Himpl <> h:3 var
+R3255:3259 SLF.Himpl <> himpl def
+not 3239:3239 <> :::x_'==>'_x
+prf 3410:3419 <> himpl_refl
+binder 3430:3430 <> H:4
+R3436:3440 SLF.Himpl <> :::x_'==>'_x not
+R3435:3435 SLF.Himpl <> H:4 var
+R3441:3441 SLF.Himpl <> H:4 var
+prf 3490:3500 <> himpl_trans
+binder 3511:3512 <> H2:5
+binder 3514:3515 <> H1:6
+binder 3517:3518 <> H3:7
+R3523:3523 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3533:3539 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3526:3530 SLF.Himpl <> :::x_'==>'_x not
+R3524:3525 SLF.Himpl <> H1:6 var
+R3531:3532 SLF.Himpl <> H2:5 var
+R3540:3540 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3550:3557 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3567:3567 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3543:3547 SLF.Himpl <> :::x_'==>'_x not
+R3541:3542 SLF.Himpl <> H2:5 var
+R3548:3549 SLF.Himpl <> H3:7 var
+R3560:3564 SLF.Himpl <> :::x_'==>'_x not
+R3558:3559 SLF.Himpl <> H1:6 var
+R3565:3566 SLF.Himpl <> H3:7 var
+prf 3800:3812 <> himpl_antisym
+binder 3823:3824 <> H1:8
+binder 3826:3827 <> H2:9
+R3832:3832 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3842:3848 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3835:3839 SLF.Himpl <> :::x_'==>'_x not
+R3833:3834 SLF.Himpl <> H1:8 var
+R3840:3841 SLF.Himpl <> H2:9 var
+R3849:3849 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3859:3865 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3852:3856 SLF.Himpl <> :::x_'==>'_x not
+R3850:3851 SLF.Himpl <> H2:9 var
+R3857:3858 SLF.Himpl <> H1:8 var
+R3868:3870 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3866:3867 SLF.Himpl <> H1:8 var
+R3871:3872 SLF.Himpl <> H2:9 var
+def 4203:4207 <> qimpl
+R4219:4220 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4216:4218 SLF.LibSepReference <> val ind
+R4221:4225 SLF.Hprop <> hprop def
+binder 4210:4211 <> Q1:10
+binder 4213:4214 <> Q2:11
+R4250:4252 SLF.LibSepReference <> val ind
+binder 4248:4248 <> v:12
+R4260:4264 SLF.Himpl <> :::x_'==>'_x not
+R4256:4257 SLF.Himpl <> Q1:10 var
+R4259:4259 SLF.Himpl <> v:12 var
+R4265:4266 SLF.Himpl <> Q2:11 var
+R4268:4268 SLF.Himpl <> v:12 var
+R4298:4302 SLF.Himpl <> qimpl def
+not 4281:4281 <> :::x_'===>'_x
+prf 4542:4551 <> qimpl_refl
+binder 4562:4562 <> Q:13
+R4568:4573 SLF.Himpl <> :::x_'===>'_x not
+R4567:4567 SLF.Himpl <> Q:13 var
+R4574:4574 SLF.Himpl <> Q:13 var
+R4608:4617 SLF.Himpl <> himpl_refl thm
+R4608:4617 SLF.Himpl <> himpl_refl thm
+prf 4632:4642 <> qimpl_trans
+binder 4653:4654 <> Q2:14
+binder 4656:4657 <> Q1:15
+binder 4659:4660 <> Q3:16
+R4665:4665 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4676:4682 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4668:4673 SLF.Himpl <> :::x_'===>'_x not
+R4666:4667 SLF.Himpl <> Q1:15 var
+R4674:4675 SLF.Himpl <> Q2:14 var
+R4683:4683 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4694:4701 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4712:4712 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4686:4691 SLF.Himpl <> :::x_'===>'_x not
+R4684:4685 SLF.Himpl <> Q2:14 var
+R4692:4693 SLF.Himpl <> Q3:16 var
+R4704:4709 SLF.Himpl <> :::x_'===>'_x not
+R4702:4703 SLF.Himpl <> Q1:15 var
+R4710:4711 SLF.Himpl <> Q3:16 var
+R4759:4769 SLF.Himpl <> himpl_trans thm
+R4759:4769 SLF.Himpl <> himpl_trans thm
+prf 4965:4977 <> qimpl_antisym
+binder 4988:4989 <> Q1:17
+binder 4991:4992 <> Q2:18
+R4997:4997 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5008:5014 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5000:5005 SLF.Himpl <> :::x_'===>'_x not
+R4998:4999 SLF.Himpl <> Q1:17 var
+R5006:5007 SLF.Himpl <> Q2:18 var
+R5015:5015 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5026:5033 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5041:5041 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5018:5023 SLF.Himpl <> :::x_'===>'_x not
+R5016:5017 SLF.Himpl <> Q2:18 var
+R5024:5025 SLF.Himpl <> Q1:17 var
+R5036:5038 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5034:5035 SLF.Himpl <> Q1:17 var
+R5039:5040 SLF.Himpl <> Q2:18 var
+ax 5855:5867 <> himpl_frame_l
+binder 5878:5879 <> H2:19
+binder 5881:5882 <> H1:20
+binder 5884:5886 <> H1':21
+R5901:5906 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5893:5897 SLF.Himpl <> :::x_'==>'_x not
+R5891:5892 SLF.Himpl <> H1:20 var
+R5898:5900 SLF.Himpl <> H1':21 var
+R5907:5907 SLF.Himpl <> :::x_'==>'_x not
+R5916:5922 SLF.Himpl <> :::x_'==>'_x not
+R5932:5932 SLF.Himpl <> :::x_'==>'_x not
+R5910:5913 SLF.Hprop <> :::x_'\*'_x not
+R5908:5909 SLF.Himpl <> H1:20 var
+R5914:5915 SLF.Himpl <> H2:19 var
+R5926:5929 SLF.Hprop <> :::x_'\*'_x not
+R5923:5925 SLF.Himpl <> H1':21 var
+R5930:5931 SLF.Himpl <> H2:19 var
+prf 6672:6690 <> himpl_hstar_hpure_r
+binder 6702:6702 <> P:24
+binder 6710:6710 <> H:25
+binder 6712:6713 <> H':26
+R6719:6724 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6718:6718 SLF.Himpl <> P:24 var
+R6725:6725 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6734:6740 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6727:6731 SLF.Himpl <> :::x_'==>'_x not
+R6726:6726 SLF.Himpl <> H:25 var
+R6732:6733 SLF.Himpl <> H':26 var
+R6742:6747 SLF.Himpl <> :::x_'==>'_x not
+R6758:6758 SLF.Himpl <> :::x_'==>'_x not
+R6741:6741 SLF.Himpl <> H:25 var
+R6752:6755 SLF.Hprop <> :::x_'\*'_x not
+R6748:6749 SLF.Hprop <> :::'\['_x_']' not
+R6751:6751 SLF.Hprop <> :::'\['_x_']' not
+R6750:6750 SLF.Himpl <> P:24 var
+R6756:6757 SLF.Himpl <> H':26 var
+prf 7325:7343 <> himpl_hstar_hpure_l
+binder 7355:7355 <> P:27
+R7369:7373 SLF.Hprop <> hprop def
+binder 7364:7364 <> H:28
+binder 7366:7367 <> H':29
+R7379:7379 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7393:7399 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7381:7384 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7380:7380 SLF.Himpl <> P:27 var
+R7386:7390 SLF.Himpl <> :::x_'==>'_x not
+R7385:7385 SLF.Himpl <> H:28 var
+R7391:7392 SLF.Himpl <> H':29 var
+R7400:7400 SLF.Himpl <> :::x_'==>'_x not
+R7410:7415 SLF.Himpl <> :::x_'==>'_x not
+R7405:7408 SLF.Hprop <> :::x_'\*'_x not
+R7401:7402 SLF.Hprop <> :::'\['_x_']' not
+R7404:7404 SLF.Hprop <> :::'\['_x_']' not
+R7403:7403 SLF.Himpl <> P:27 var
+R7409:7409 SLF.Himpl <> H:28 var
+R7416:7417 SLF.Himpl <> H':29 var
+prf 7814:7828 <> himpl_hexists_r
+binder 7839:7839 <> A:30
+R7844:7844 SLF.Himpl <> A:30 var
+binder 7842:7842 <> x:31
+binder 7847:7847 <> H:32
+binder 7849:7849 <> J:33
+R7854:7854 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7864:7870 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7856:7860 SLF.Himpl <> :::x_'==>'_x not
+R7855:7855 SLF.Himpl <> H:32 var
+R7861:7861 SLF.Himpl <> J:33 var
+R7863:7863 SLF.Himpl <> x:31 var
+R7872:7877 SLF.Himpl <> :::x_'==>'_x not
+R7892:7892 SLF.Himpl <> :::x_'==>'_x not
+R7871:7871 SLF.Himpl <> H:32 var
+R7878:7885 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+R7887:7888 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+binder 7886:7886 <> x:34
+R7889:7889 SLF.Himpl <> J:33 var
+R7891:7891 SLF.Himpl <> x:34 var
+prf 8812:8826 <> himpl_hexists_l
+binder 8838:8838 <> A:35
+R8849:8853 SLF.Hprop <> hprop def
+binder 8847:8847 <> H:36
+R8860:8861 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8859:8859 SLF.Himpl <> A:35 var
+R8862:8866 SLF.Hprop <> hprop def
+binder 8857:8857 <> J:37
+R8872:8872 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8892:8898 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 8880:8880 <> x:38
+R8886:8890 SLF.Himpl <> :::x_'==>'_x not
+R8883:8883 SLF.Himpl <> J:37 var
+R8885:8885 SLF.Himpl <> x:38 var
+R8891:8891 SLF.Himpl <> H:36 var
+R8899:8899 SLF.Himpl <> :::x_'==>'_x not
+R8914:8919 SLF.Himpl <> :::x_'==>'_x not
+R8900:8907 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+R8909:8910 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+binder 8908:8908 <> x:39
+R8911:8911 SLF.Himpl <> J:37 var
+R8913:8913 SLF.Himpl <> x:39 var
+R8920:8920 SLF.Himpl <> H:36 var
+prf 9505:9526 <> hstar_hsingle_same_loc
+R9540:9542 SLF.LibSepReference <> loc def
+binder 9538:9538 <> p:40
+R9552:9554 SLF.LibSepReference <> val ind
+binder 9546:9547 <> v1:41
+binder 9549:9550 <> v2:42
+R9584:9588 SLF.Himpl <> :::x_'==>'_x not
+R9560:9560 SLF.Hprop <> :::x_'\*'_x not
+R9569:9574 SLF.Hprop <> :::x_'\*'_x not
+R9583:9583 SLF.Hprop <> :::x_'\*'_x not
+R9562:9566 SLF.Hprop <> :::x_'~~>'_x not
+R9561:9561 SLF.Himpl <> p:40 var
+R9567:9568 SLF.Himpl <> v1:41 var
+R9576:9580 SLF.Hprop <> :::x_'~~>'_x not
+R9575:9575 SLF.Himpl <> p:40 var
+R9581:9582 SLF.Himpl <> v2:42 var
+R9589:9590 SLF.Hprop <> :::'\['_x_']' not
+R9596:9596 SLF.Hprop <> :::'\['_x_']' not
+R9591:9595 Corelib.Init.Logic <> False ind
+R10250:10256 SLF.Hprop <> hsingle def
+R10310:10345 SLF.LibSepReference Fmap disjoint_single_single_same_inv thm
+R10310:10345 SLF.LibSepReference Fmap disjoint_single_single_same_inv thm
+prf 11443:11458 <> hexists_named_eq
+binder 11469:11469 <> H:43
+R11475:11478 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11505:11505 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11474:11474 SLF.Himpl <> H:43 var
+R11479:11486 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+R11488:11489 SLF.Hprop <> :::'\exists'_x_'..'_x_','_x not
+binder 11487:11487 <> h:44
+R11496:11500 SLF.Hprop <> :::x_'\*'_x not
+R11504:11504 SLF.Hprop <> :::x_'\*'_x not
+R11490:11491 SLF.Hprop <> :::'\['_x_']' not
+R11495:11495 SLF.Hprop <> :::'\['_x_']' not
+R11492:11492 SLF.Himpl <> H:43 var
+R11494:11494 SLF.Himpl <> h:44 var
+R11501:11502 SLF.LibEqual <> :::'='_x not
+R11503:11503 SLF.Himpl <> h:44 var
+mod 12726:12737 <> XsimplTactic
+R12747:12761 SLF.LibSepReference <> <> mod
+prf 13271:13291 XsimplTactic xsimpl_demo_lhs_hpure
+binder 13302:13303 <> H1:45
+binder 13305:13306 <> H2:46
+binder 13308:13309 <> H3:47
+binder 13311:13312 <> H4:48
+R13317:13319 SLF.LibInt <> ::Int_scope:'int' not
+binder 13315:13315 <> n:49
+R13351:13355 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13327:13330 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13325:13326 SLF.Himpl <> H1:45 var
+R13333:13336 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13331:13332 SLF.Himpl <> H2:46 var
+R13345:13348 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13337:13338 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R13344:13344 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R13340:13342 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R13339:13339 SLF.Himpl <> n:49 var
+R13349:13350 SLF.Himpl <> H3:47 var
+R13356:13357 SLF.Himpl <> H4:48 var
+prf 13547:13567 XsimplTactic xsimpl_demo_lhs_hpure
+binder 13578:13579 <> H1:50
+binder 13581:13582 <> H2:51
+binder 13584:13585 <> H3:52
+binder 13587:13588 <> H4:53
+R13619:13623 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13595:13598 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13593:13594 SLF.Himpl <> H1:50 var
+R13601:13604 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13599:13600 SLF.Himpl <> H2:51 var
+R13613:13616 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13605:13606 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R13612:13612 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R13607:13611 Corelib.Init.Logic <> False ind
+R13617:13618 SLF.Himpl <> H3:52 var
+R13624:13625 SLF.Himpl <> H4:53 var
+prf 13847:13869 XsimplTactic xsimpl_demo_lhs_hexists
+binder 13880:13881 <> H1:54
+binder 13883:13884 <> H2:55
+binder 13886:13887 <> H3:56
+binder 13889:13890 <> H4:57
+R13895:13897 SLF.LibSepReference <> loc def
+binder 13893:13893 <> p:58
+R13947:13951 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R13905:13908 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13903:13904 SLF.Himpl <> H1:54 var
+R13909:13917 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R13923:13925 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R13920:13922 SLF.LibInt <> ::Int_scope:'int' not
+binder 13918:13918 <> n:59
+R13926:13926 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13940:13944 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13934:13937 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R13928:13932 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R13927:13927 SLF.Himpl <> p:58 var
+R13933:13933 SLF.Himpl <> n:59 var
+R13938:13939 SLF.Himpl <> H2:55 var
+R13945:13946 SLF.Himpl <> H3:56 var
+R13952:13953 SLF.Himpl <> H4:57 var
+prf 14109:14131 XsimplTactic xsimpl_demo_lhs_several
+binder 14142:14143 <> H1:60
+binder 14145:14146 <> H2:61
+binder 14148:14149 <> H3:62
+binder 14151:14152 <> H4:63
+R14159:14161 SLF.LibSepReference <> loc def
+binder 14155:14155 <> p:64
+binder 14157:14157 <> q:65
+R14236:14240 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14169:14172 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14167:14168 SLF.Himpl <> H1:60 var
+R14173:14181 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R14187:14189 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R14184:14186 SLF.LibInt <> ::Int_scope:'int' not
+binder 14182:14182 <> n:66
+R14190:14190 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14216:14220 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14198:14201 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14192:14196 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R14191:14191 SLF.Himpl <> p:64 var
+R14197:14197 SLF.Himpl <> n:66 var
+R14210:14213 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14202:14203 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14209:14209 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14205:14207 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R14204:14204 SLF.Himpl <> n:66 var
+R14214:14215 SLF.Himpl <> H2:61 var
+R14230:14233 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14221:14222 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14229:14229 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R14224:14227 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R14223:14223 SLF.Himpl <> p:64 var
+R14228:14228 SLF.Himpl <> q:65 var
+R14234:14235 SLF.Himpl <> H3:62 var
+R14241:14242 SLF.Himpl <> H4:63 var
+prf 14676:14697 XsimplTactic xsimpl_demo_cancel_one
+binder 14708:14709 <> H1:67
+binder 14711:14712 <> H2:68
+binder 14714:14715 <> H3:69
+binder 14717:14718 <> H4:70
+binder 14720:14721 <> H5:71
+binder 14723:14724 <> H6:72
+binder 14726:14727 <> H7:73
+R14752:14756 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R14734:14737 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14732:14733 SLF.Himpl <> H1:67 var
+R14740:14743 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14738:14739 SLF.Himpl <> H2:68 var
+R14746:14749 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14744:14745 SLF.Himpl <> H3:69 var
+R14750:14751 SLF.Himpl <> H4:70 var
+R14759:14762 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14757:14758 SLF.Himpl <> H5:71 var
+R14765:14768 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14763:14764 SLF.Himpl <> H6:72 var
+R14771:14774 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R14769:14770 SLF.Himpl <> H2:68 var
+R14775:14776 SLF.Himpl <> H7:73 var
+prf 14999:15021 XsimplTactic xsimpl_demo_cancel_many
+binder 15032:15033 <> H1:74
+binder 15035:15036 <> H2:75
+binder 15038:15039 <> H3:76
+binder 15041:15042 <> H4:77
+binder 15044:15045 <> H5:78
+R15070:15074 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R15052:15055 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15050:15051 SLF.Himpl <> H1:74 var
+R15058:15061 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15056:15057 SLF.Himpl <> H2:75 var
+R15064:15067 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15062:15063 SLF.Himpl <> H3:76 var
+R15068:15069 SLF.Himpl <> H4:77 var
+R15077:15080 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15075:15076 SLF.Himpl <> H4:77 var
+R15083:15086 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15081:15082 SLF.Himpl <> H3:76 var
+R15089:15092 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15087:15088 SLF.Himpl <> H5:78 var
+R15093:15094 SLF.Himpl <> H2:75 var
+prf 15357:15378 XsimplTactic xsimpl_demo_cancel_all
+binder 15389:15390 <> H1:79
+binder 15392:15393 <> H2:80
+binder 15395:15396 <> H3:81
+binder 15398:15399 <> H4:82
+R15424:15428 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R15406:15409 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15404:15405 SLF.Himpl <> H1:79 var
+R15412:15415 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15410:15411 SLF.Himpl <> H2:80 var
+R15418:15421 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15416:15417 SLF.Himpl <> H3:81 var
+R15422:15423 SLF.Himpl <> H4:82 var
+R15431:15434 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15429:15430 SLF.Himpl <> H4:82 var
+R15437:15440 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15435:15436 SLF.Himpl <> H3:81 var
+R15443:15446 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R15441:15442 SLF.Himpl <> H1:79 var
+R15447:15448 SLF.Himpl <> H2:80 var
+prf 15951:15971 XsimplTactic xsimpl_demo_rhs_hpure
+binder 15982:15983 <> H1:83
+binder 15985:15986 <> H2:84
+binder 15988:15989 <> H3:85
+R15994:15996 SLF.LibInt <> ::Int_scope:'int' not
+binder 15992:15992 <> n:86
+R16004:16008 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16002:16003 SLF.Himpl <> H1:83 var
+R16011:16014 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16009:16010 SLF.Himpl <> H2:84 var
+R16023:16026 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16015:16016 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R16022:16022 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R16018:16020 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R16017:16017 SLF.Himpl <> n:86 var
+R16027:16028 SLF.Himpl <> H3:85 var
+prf 16376:16398 XsimplTactic xsimpl_demo_rhs_hexists
+binder 16409:16410 <> H1:87
+binder 16412:16413 <> H2:88
+binder 16415:16416 <> H3:89
+binder 16418:16419 <> H4:90
+R16424:16426 SLF.LibSepReference <> loc def
+binder 16422:16422 <> p:91
+R16434:16438 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R16432:16433 SLF.Himpl <> H1:87 var
+R16441:16444 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16439:16440 SLF.Himpl <> H2:88 var
+R16445:16453 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R16459:16461 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R16456:16458 SLF.LibInt <> ::Int_scope:'int' not
+binder 16454:16454 <> n:92
+R16462:16462 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16476:16480 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16470:16473 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R16464:16468 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R16463:16463 SLF.Himpl <> p:91 var
+R16469:16469 SLF.Himpl <> n:92 var
+R16474:16475 SLF.Himpl <> H3:89 var
+R16481:16482 SLF.Himpl <> H4:90 var
+prf 17130:17158 XsimplTactic xsimpl_demo_rhs_hexists_unify
+binder 17169:17170 <> H1:93
+binder 17172:17173 <> H2:94
+binder 17175:17176 <> H3:95
+binder 17178:17179 <> H4:96
+R17184:17186 SLF.LibSepReference <> loc def
+binder 17182:17182 <> p:97
+R17207:17211 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R17194:17198 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17206:17206 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17192:17193 SLF.Himpl <> H1:93 var
+R17200:17204 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17199:17199 SLF.Himpl <> p:97 var
+R17214:17217 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17212:17213 SLF.Himpl <> H2:94 var
+R17218:17226 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R17232:17234 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R17229:17231 SLF.LibInt <> ::Int_scope:'int' not
+binder 17227:17227 <> n:98
+R17235:17235 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17249:17253 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17243:17246 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17237:17241 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17236:17236 SLF.Himpl <> p:97 var
+R17242:17242 SLF.Himpl <> n:98 var
+R17247:17248 SLF.Himpl <> H3:95 var
+R17254:17255 SLF.Himpl <> H4:96 var
+prf 17702:17735 XsimplTactic xsimpl_demo_rhs_hexists_unify_view
+binder 17746:17747 <> H1:99
+binder 17749:17750 <> H2:100
+binder 17752:17753 <> H4:101
+R17758:17760 SLF.LibSepReference <> loc def
+binder 17756:17756 <> p:102
+R17781:17785 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R17768:17772 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17780:17780 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17766:17767 SLF.Himpl <> H1:99 var
+R17774:17778 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17773:17773 SLF.Himpl <> p:102 var
+R17788:17791 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17786:17787 SLF.Himpl <> H2:100 var
+R17792:17800 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R17806:17808 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R17803:17805 SLF.LibInt <> ::Int_scope:'int' not
+binder 17801:17801 <> n:103
+R17809:17809 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17829:17833 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17817:17820 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R17811:17815 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R17810:17810 SLF.Himpl <> p:102 var
+R17816:17816 SLF.Himpl <> n:103 var
+R17821:17822 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R17828:17828 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R17824:17826 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R17823:17823 SLF.Himpl <> n:103 var
+R17834:17835 SLF.Himpl <> H4:101 var
+prf 18068:18098 XsimplTactic xsimpl_demo_rhs_exists_solved_1
+R18112:18114 SLF.LibSepReference <> loc def
+binder 18110:18110 <> p:104
+R18127:18133 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R18121:18125 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18120:18120 SLF.Himpl <> p:104 var
+R18134:18142 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18148:18150 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18145:18147 SLF.LibInt <> ::Int_scope:'int' not
+binder 18143:18143 <> n:105
+R18152:18156 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18151:18151 SLF.Himpl <> p:104 var
+R18157:18157 SLF.Himpl <> n:105 var
+prf 18193:18223 XsimplTactic xsimpl_demo_rhs_exists_solved_2
+R18239:18241 SLF.LibSepReference <> loc def
+binder 18235:18235 <> p:106
+binder 18237:18237 <> q:107
+R18265:18271 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R18254:18257 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R18248:18252 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18247:18247 SLF.Himpl <> p:106 var
+R18259:18263 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18258:18258 SLF.Himpl <> q:107 var
+R18272:18280 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18286:18288 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18283:18285 SLF.LibInt <> ::Int_scope:'int' not
+binder 18281:18281 <> n:108
+R18296:18299 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R18290:18294 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18289:18289 SLF.Himpl <> p:106 var
+R18295:18295 SLF.Himpl <> n:108 var
+R18301:18305 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18300:18300 SLF.Himpl <> q:107 var
+R18306:18306 SLF.Himpl <> n:108 var
+prf 18651:18671 XsimplTactic xsimpl_demo_rhs_hints
+binder 18682:18683 <> H1:109
+R18690:18692 SLF.LibSepReference <> loc def
+binder 18686:18686 <> p:110
+binder 18688:18688 <> q:111
+R18700:18704 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R18698:18699 SLF.Himpl <> H1:109 var
+R18705:18713 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18721:18724 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18743:18743 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R18718:18720 SLF.LibInt <> ::Int_scope:'int' not
+binder 18714:18714 <> n:112
+R18718:18720 SLF.LibInt <> ::Int_scope:'int' not
+binder 18716:18716 <> m:113
+R18732:18735 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R18726:18730 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18725:18725 SLF.Himpl <> p:110 var
+R18731:18731 SLF.Himpl <> n:112 var
+R18737:18741 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R18736:18736 SLF.Himpl <> q:111 var
+R18742:18742 SLF.Himpl <> m:113 var
+prf 19181:19206 XsimplTactic xsimpl_demo_rhs_hints_evar
+binder 19217:19218 <> H1:114
+R19225:19227 SLF.LibSepReference <> loc def
+binder 19221:19221 <> p:115
+binder 19223:19223 <> q:116
+R19235:19239 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R19233:19234 SLF.Himpl <> H1:114 var
+R19240:19248 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R19256:19259 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R19278:19278 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R19253:19255 SLF.LibInt <> ::Int_scope:'int' not
+binder 19249:19249 <> n:117
+R19253:19255 SLF.LibInt <> ::Int_scope:'int' not
+binder 19251:19251 <> m:118
+R19267:19270 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R19261:19265 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R19260:19260 SLF.Himpl <> p:115 var
+R19266:19266 SLF.Himpl <> n:117 var
+R19272:19276 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R19271:19271 SLF.Himpl <> q:116 var
+R19277:19277 SLF.Himpl <> m:118 var
+R19311:19312 SLF.LibTactics <> ::ltac_scope:'__' not
+R19311:19312 SLF.LibTactics <> ::ltac_scope:'__' not
+prf 19676:19690 XsimplTactic qimpl_example_1
+R19711:19712 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19708:19710 SLF.LibSepReference <> val ind
+R19713:19717 SLF.LibSepReference SepSimplArgs hprop def
+binder 19702:19703 <> Q1:119
+binder 19705:19706 <> Q2:120
+R19727:19731 SLF.LibSepReference SepSimplArgs hprop def
+binder 19721:19722 <> H2:121
+binder 19724:19725 <> H3:122
+R19746:19751 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'===>'_x not
+R19739:19743 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R19737:19738 SLF.Himpl <> Q1:119 var
+R19744:19745 SLF.Himpl <> H2:121 var
+R19761:19765 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R19754:19758 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*+'_x not
+R19752:19753 SLF.Himpl <> Q2:120 var
+R19759:19760 SLF.Himpl <> H2:121 var
+R19766:19767 SLF.Himpl <> H3:122 var
+prf 20221:20235 XsimplTactic xpull_example_1
+R20249:20251 SLF.LibSepReference <> loc def
+binder 20247:20247 <> p:123
+R20281:20287 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R20257:20265 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20271:20273 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20268:20270 SLF.LibInt <> ::Int_scope:'int' not
+binder 20266:20266 <> n:124
+R20275:20279 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R20274:20274 SLF.Himpl <> p:123 var
+R20280:20280 SLF.Himpl <> n:124 var
+R20288:20296 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20302:20304 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20299:20301 SLF.LibInt <> ::Int_scope:'int' not
+binder 20297:20297 <> m:125
+R20306:20311 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R20317:20317 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R20305:20305 SLF.Himpl <> p:123 var
+R20313:20315 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20312:20312 SLF.Himpl <> m:125 var
+prf 20364:20378 XsimplTactic xpull_example_2
+R20392:20396 SLF.LibSepReference SepSimplArgs hprop def
+binder 20390:20390 <> H:126
+R20410:20414 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R20402:20403 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R20409:20409 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R20404:20408 Corelib.Init.Logic <> False ind
+R20415:20415 SLF.Himpl <> H:126 var
+prf 20913:20927 XsimplTactic xpull_example_3
+R20941:20943 SLF.LibSepReference <> loc def
+binder 20939:20939 <> p:127
+R20949:20949 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R20974:20982 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R21013:21013 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R20950:20958 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20964:20966 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20961:20963 SLF.LibInt <> ::Int_scope:'int' not
+binder 20959:20959 <> n:128
+R20968:20972 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R20967:20967 SLF.Himpl <> p:127 var
+R20973:20973 SLF.Himpl <> n:128 var
+R20983:20991 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20997:20999 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R20994:20996 SLF.LibInt <> ::Int_scope:'int' not
+binder 20992:20992 <> m:129
+R21001:21006 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R21012:21012 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R21000:21000 SLF.Himpl <> p:127 var
+R21008:21010 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R21007:21007 SLF.Himpl <> m:129 var
+R21635:21635 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R21635:21635 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 22072:22088 XsimplTactic xchange_demo_base
+binder 22099:22100 <> H1:130
+binder 22102:22103 <> H2:131
+binder 22105:22107 <> H2':132
+binder 22109:22110 <> H3:133
+binder 22112:22113 <> H4:134
+R22128:22133 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22120:22124 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R22118:22119 SLF.Himpl <> H2:131 var
+R22125:22127 SLF.Himpl <> H2':132 var
+R22148:22152 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R22136:22139 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22134:22135 SLF.Himpl <> H1:130 var
+R22142:22145 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22140:22141 SLF.Himpl <> H2:131 var
+R22146:22147 SLF.Himpl <> H3:133 var
+R22153:22154 SLF.Himpl <> H4:134 var
+prf 22477:22491 XsimplTactic xchange_demo_eq
+binder 22502:22503 <> H1:135
+binder 22505:22506 <> H2:136
+binder 22508:22509 <> H3:137
+binder 22511:22512 <> H4:138
+binder 22514:22515 <> H5:139
+R22533:22538 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22528:22530 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22522:22525 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22520:22521 SLF.Himpl <> H1:135 var
+R22526:22527 SLF.Himpl <> H3:137 var
+R22531:22532 SLF.Himpl <> H5:139 var
+R22553:22557 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R22541:22544 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22539:22540 SLF.Himpl <> H1:135 var
+R22547:22550 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22545:22546 SLF.Himpl <> H2:136 var
+R22551:22552 SLF.Himpl <> H3:137 var
+R22558:22559 SLF.Himpl <> H4:138 var
+prf 22882:22898 XsimplTactic xchange_demo_inst
+binder 22909:22910 <> H1:140
+R22921:22922 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22918:22920 SLF.LibInt <> ::Int_scope:'int' not
+R22923:22927 SLF.LibSepReference SepSimplArgs hprop def
+binder 22913:22913 <> J:141
+binder 22915:22916 <> J':142
+binder 22930:22931 <> H3:143
+binder 22933:22934 <> H4:144
+R22939:22939 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22964:22970 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 22947:22947 <> n:145
+R22953:22955 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22950:22950 SLF.Himpl <> J:141 var
+R22952:22952 SLF.Himpl <> n:145 var
+R22956:22957 SLF.Himpl <> J':142 var
+R22961:22961 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R22960:22960 SLF.Himpl <> n:145 var
+R22986:22990 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R22973:22976 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22971:22972 SLF.Himpl <> H1:140 var
+R22980:22983 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R22977:22977 SLF.Himpl <> J:141 var
+R22984:22985 SLF.Himpl <> H3:143 var
+R22991:22992 SLF.Himpl <> H4:144 var
+mod 23302:23315 <> XsimplTactic.EntailmentQuiz
+R23340:23342 SLF.LibSepReference <> loc def
+R23366:23368 SLF.LibInt <> ::Int_scope:'int' not
+ax 23382:23393 XsimplTactic.EntailmentQuiz case_study_1
+binder 23404:23404 <> p:146
+binder 23406:23406 <> q:147
+R23433:23439 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23422:23425 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23416:23420 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23415:23415 SLF.Himpl <> p:146 var
+R23427:23431 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23426:23426 SLF.Himpl <> q:147 var
+R23447:23450 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23441:23445 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23440:23440 SLF.Himpl <> q:147 var
+R23452:23456 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23451:23451 SLF.Himpl <> p:146 var
+ax 23471:23482 XsimplTactic.EntailmentQuiz case_study_2
+binder 23493:23493 <> p:150
+binder 23495:23495 <> q:151
+R23511:23517 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23505:23509 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23504:23504 SLF.Himpl <> p:150 var
+R23525:23528 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23519:23523 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23518:23518 SLF.Himpl <> q:151 var
+R23530:23534 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23529:23529 SLF.Himpl <> p:150 var
+ax 23549:23560 XsimplTactic.EntailmentQuiz case_study_3
+binder 23571:23571 <> p:154
+binder 23573:23573 <> q:155
+R23600:23606 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23589:23592 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23583:23587 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23582:23582 SLF.Himpl <> q:155 var
+R23594:23598 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23593:23593 SLF.Himpl <> p:154 var
+R23608:23612 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23607:23607 SLF.Himpl <> p:154 var
+ax 23627:23638 XsimplTactic.EntailmentQuiz case_study_4
+binder 23649:23649 <> p:158
+binder 23651:23651 <> q:159
+R23679:23685 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23668:23671 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23660:23661 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23667:23667 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23662:23666 Corelib.Init.Logic <> False ind
+R23673:23677 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23672:23672 SLF.Himpl <> p:158 var
+R23693:23696 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23687:23691 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23686:23686 SLF.Himpl <> p:158 var
+R23698:23702 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23697:23697 SLF.Himpl <> q:159 var
+ax 23717:23728 XsimplTactic.EntailmentQuiz case_study_5
+binder 23739:23739 <> p:162
+binder 23741:23741 <> q:163
+R23768:23774 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23757:23760 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23751:23755 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23750:23750 SLF.Himpl <> p:162 var
+R23762:23766 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23761:23761 SLF.Himpl <> q:163 var
+R23775:23776 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23782:23782 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23777:23781 Corelib.Init.Logic <> False ind
+ax 23796:23807 XsimplTactic.EntailmentQuiz case_study_6
+binder 23818:23818 <> p:166
+R23845:23851 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23834:23837 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23828:23832 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23827:23827 SLF.Himpl <> p:166 var
+R23839:23843 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23838:23838 SLF.Himpl <> p:166 var
+R23852:23853 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23859:23859 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23854:23858 Corelib.Init.Logic <> False ind
+ax 23873:23884 XsimplTactic.EntailmentQuiz case_study_7
+binder 23895:23895 <> p:169
+R23922:23928 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23911:23914 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R23905:23909 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23904:23904 SLF.Himpl <> p:169 var
+R23916:23920 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23915:23915 SLF.Himpl <> p:169 var
+R23929:23930 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23936:23936 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R23931:23935 Corelib.Init.Logic <> False ind
+ax 23950:23961 XsimplTactic.EntailmentQuiz case_study_8
+binder 23972:23972 <> p:172
+R23988:23994 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R23982:23986 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R23981:23981 SLF.Himpl <> p:172 var
+R23995:24002 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R24004:24005 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 24003:24003 <> n:173
+R24007:24011 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24006:24006 SLF.Himpl <> p:172 var
+R24012:24012 SLF.Himpl <> n:173 var
+ax 24026:24037 XsimplTactic.EntailmentQuiz case_study_9
+binder 24048:24048 <> p:176
+R24057:24063 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24065:24066 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24064:24064 <> n:177
+R24074:24080 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R24068:24072 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24067:24067 SLF.Himpl <> p:176 var
+R24073:24073 SLF.Himpl <> n:177 var
+R24082:24086 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24081:24081 SLF.Himpl <> p:176 var
+ax 24101:24113 XsimplTactic.EntailmentQuiz case_study_10
+binder 24124:24124 <> p:180
+R24163:24169 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R24133:24140 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R24142:24143 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 24141:24141 <> n:181
+R24151:24154 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24145:24149 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24144:24144 SLF.Himpl <> p:180 var
+R24150:24150 SLF.Himpl <> n:181 var
+R24155:24156 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24162:24162 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24158:24160 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R24157:24157 SLF.Himpl <> n:181 var
+R24170:24177 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R24179:24180 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 24178:24178 <> n:182
+R24189:24192 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24181:24182 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24188:24188 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24184:24186 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R24183:24183 SLF.Himpl <> n:182 var
+R24194:24199 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24203:24203 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24193:24193 SLF.Himpl <> p:180 var
+R24201:24201 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R24200:24200 SLF.Himpl <> n:182 var
+ax 24217:24229 XsimplTactic.EntailmentQuiz case_study_11
+binder 24240:24240 <> p:185
+binder 24242:24242 <> q:186
+R24269:24275 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R24258:24261 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24252:24256 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24251:24251 SLF.Himpl <> p:185 var
+R24263:24267 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24262:24262 SLF.Himpl <> q:186 var
+R24276:24283 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R24285:24286 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 24284:24284 <> n:187
+R24294:24297 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24288:24292 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24287:24287 SLF.Himpl <> p:185 var
+R24293:24293 SLF.Himpl <> n:187 var
+R24299:24303 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24298:24298 SLF.Himpl <> q:186 var
+R24304:24304 SLF.Himpl <> n:187 var
+ax 24318:24330 XsimplTactic.EntailmentQuiz case_study_12
+binder 24341:24341 <> p:190
+binder 24343:24343 <> n:191
+R24383:24389 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R24359:24362 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24353:24357 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24352:24352 SLF.Himpl <> p:190 var
+R24358:24358 SLF.Himpl <> n:191 var
+R24371:24374 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24363:24364 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24370:24370 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24366:24368 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R24365:24365 SLF.Himpl <> n:191 var
+R24375:24376 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24382:24382 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R24378:24380 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R24377:24377 SLF.Himpl <> n:191 var
+R24397:24400 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R24391:24395 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24390:24390 SLF.Himpl <> p:190 var
+R24396:24396 SLF.Himpl <> n:191 var
+R24402:24406 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R24401:24401 SLF.Himpl <> p:190 var
+R24407:24407 SLF.Himpl <> n:191 var
+R24415:24428 SLF.Himpl XsimplTactic.EntailmentQuiz <> mod
+mod 24439:24459 <> XsimplTactic.EntailmentQuizAnswers
+R25299:25301 SLF.LibSepReference <> loc def
+R25325:25327 SLF.LibInt <> ::Int_scope:'int' not
+prf 25337:25348 XsimplTactic.EntailmentQuizAnswers case_study_1
+binder 25359:25359 <> p:194
+binder 25361:25361 <> q:195
+R25388:25394 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25377:25380 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25371:25375 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25370:25370 SLF.Himpl <> p:194 var
+R25382:25386 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25381:25381 SLF.Himpl <> q:195 var
+R25402:25405 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25396:25400 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25395:25395 SLF.Himpl <> q:195 var
+R25407:25411 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25406:25406 SLF.Himpl <> p:194 var
+prf 25448:25459 XsimplTactic.EntailmentQuizAnswers case_study_4
+binder 25470:25470 <> p:196
+binder 25472:25472 <> q:197
+R25500:25506 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25489:25492 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25481:25482 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25488:25488 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25483:25487 Corelib.Init.Logic <> False ind
+R25494:25498 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25493:25493 SLF.Himpl <> p:196 var
+R25514:25517 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25508:25512 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25507:25507 SLF.Himpl <> p:196 var
+R25519:25523 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25518:25518 SLF.Himpl <> q:197 var
+prf 25560:25571 XsimplTactic.EntailmentQuizAnswers case_study_6
+binder 25582:25582 <> p:198
+R25609:25615 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25598:25601 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25592:25596 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25591:25591 SLF.Himpl <> p:198 var
+R25603:25607 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25602:25602 SLF.Himpl <> p:198 var
+R25616:25617 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25623:25623 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25618:25622 Corelib.Init.Logic <> False ind
+R25656:25677 SLF.LibSepReference SepSimplArgs hstar_hsingle_same_loc thm
+R25656:25677 SLF.LibSepReference SepSimplArgs hstar_hsingle_same_loc thm
+prf 25695:25706 XsimplTactic.EntailmentQuizAnswers case_study_7
+binder 25717:25717 <> p:199
+R25744:25750 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25733:25736 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25727:25731 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25726:25726 SLF.Himpl <> p:199 var
+R25738:25742 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25737:25737 SLF.Himpl <> p:199 var
+R25751:25752 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25758:25758 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25753:25757 Corelib.Init.Logic <> False ind
+R25791:25812 SLF.LibSepReference SepSimplArgs hstar_hsingle_same_loc thm
+R25791:25812 SLF.LibSepReference SepSimplArgs hstar_hsingle_same_loc thm
+prf 25830:25841 XsimplTactic.EntailmentQuizAnswers case_study_8
+binder 25852:25852 <> p:200
+R25868:25874 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25862:25866 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25861:25861 SLF.Himpl <> p:200 var
+R25875:25882 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R25884:25885 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 25883:25883 <> n:201
+R25887:25891 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25886:25886 SLF.Himpl <> p:200 var
+R25892:25892 SLF.Himpl <> n:201 var
+prf 25928:25940 XsimplTactic.EntailmentQuizAnswers case_study_10
+binder 25951:25951 <> p:202
+R25990:25996 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R25960:25967 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R25969:25970 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 25968:25968 <> n:203
+R25978:25981 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R25972:25976 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R25971:25971 SLF.Himpl <> p:202 var
+R25977:25977 SLF.Himpl <> n:203 var
+R25982:25983 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25989:25989 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R25985:25987 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R25984:25984 SLF.Himpl <> n:203 var
+R25997:26004 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R26006:26007 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 26005:26005 <> n:204
+R26016:26019 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26008:26009 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26015:26015 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26011:26013 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R26010:26010 SLF.Himpl <> n:204 var
+R26021:26026 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26030:26030 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26020:26020 SLF.Himpl <> p:202 var
+R26028:26028 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R26027:26027 SLF.Himpl <> n:204 var
+R26085:26085 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R26085:26085 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 26116:26128 XsimplTactic.EntailmentQuizAnswers case_study_11
+binder 26139:26139 <> p:205
+binder 26141:26141 <> q:206
+R26168:26174 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R26157:26160 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26151:26155 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26150:26150 SLF.Himpl <> p:205 var
+R26162:26166 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26161:26161 SLF.Himpl <> q:206 var
+R26175:26182 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R26184:26185 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 26183:26183 <> n:207
+R26193:26196 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26187:26191 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26186:26186 SLF.Himpl <> p:205 var
+R26192:26192 SLF.Himpl <> n:207 var
+R26198:26202 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26197:26197 SLF.Himpl <> q:206 var
+R26203:26203 SLF.Himpl <> n:207 var
+prf 26239:26251 XsimplTactic.EntailmentQuizAnswers case_study_12
+binder 26262:26262 <> p:208
+binder 26264:26264 <> n:209
+R26300:26304 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R26276:26279 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26270:26274 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26269:26269 SLF.Himpl <> p:208 var
+R26275:26275 SLF.Himpl <> n:209 var
+R26288:26291 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26280:26281 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26287:26287 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26283:26285 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R26282:26282 SLF.Himpl <> n:209 var
+R26292:26293 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26299:26299 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R26295:26297 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R26294:26294 SLF.Himpl <> n:209 var
+R26312:26315 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R26306:26310 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26305:26305 SLF.Himpl <> p:208 var
+R26311:26311 SLF.Himpl <> n:209 var
+R26317:26321 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R26316:26316 SLF.Himpl <> p:208 var
+R26322:26322 SLF.Himpl <> n:209 var
+R26393:26413 SLF.Himpl XsimplTactic.EntailmentQuizAnswers <> mod
+mod 26630:26645 <> XsimplTactic.EntailmentProofs
+R26667:26669 SLF.LibSepReference <> loc def
+R26691:26693 SLF.LibInt <> ::Int_scope:'int' not
+prf 27418:27432 XsimplTactic.EntailmentProofs himpl_example_1
+binder 27443:27444 <> p1:210
+binder 27446:27447 <> p2:211
+binder 27449:27450 <> p3:212
+binder 27452:27453 <> p4:213
+R27506:27512 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R27470:27473 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27464:27468 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27462:27463 SLF.Himpl <> p1:210 var
+R27482:27485 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27476:27480 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27474:27475 SLF.Himpl <> p2:211 var
+R27494:27497 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27488:27492 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27486:27487 SLF.Himpl <> p3:212 var
+R27500:27504 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27498:27499 SLF.Himpl <> p4:213 var
+R27521:27524 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27515:27519 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27513:27514 SLF.Himpl <> p4:213 var
+R27533:27536 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27527:27531 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27525:27526 SLF.Himpl <> p3:212 var
+R27545:27548 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27539:27543 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27537:27538 SLF.Himpl <> p2:211 var
+R27551:27555 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27549:27550 SLF.Himpl <> p1:210 var
+prf 27914:27928 XsimplTactic.EntailmentProofs himpl_example_2
+binder 27939:27940 <> p1:214
+binder 27942:27943 <> p2:215
+binder 27945:27946 <> p3:216
+binder 27948:27948 <> n:217
+R28001:28007 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R27965:27968 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27959:27963 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27957:27958 SLF.Himpl <> p1:214 var
+R27977:27980 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27969:27970 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R27976:27976 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R27972:27974 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R27971:27971 SLF.Himpl <> n:217 var
+R27989:27992 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R27983:27987 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R27981:27982 SLF.Himpl <> p2:215 var
+R27993:27994 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R28000:28000 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R27996:27998 SLF.LibOrder <> ::comp_scope:x_'<'_x not
+R27995:27995 SLF.Himpl <> n:217 var
+R28010:28014 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R28008:28009 SLF.Himpl <> p3:216 var
+prf 28409:28423 XsimplTactic.EntailmentProofs himpl_example_3
+binder 28434:28434 <> p:218
+R28473:28479 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R28443:28450 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R28452:28453 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 28451:28451 <> n:219
+R28461:28464 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R28455:28459 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R28454:28454 SLF.Himpl <> p:218 var
+R28460:28460 SLF.Himpl <> n:219 var
+R28465:28466 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R28472:28472 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R28468:28470 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R28467:28467 SLF.Himpl <> n:219 var
+R28480:28487 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+R28489:28490 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\exists'_x_'..'_x_','_x not
+binder 28488:28488 <> n:220
+R28499:28502 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R28491:28492 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R28498:28498 SLF.LibSepReference SepSimplArgs ::hprop_scope:'\['_x_']' not
+R28494:28496 SLF.LibOrder <> ::comp_scope:x_'>'_x not
+R28493:28493 SLF.Himpl <> n:220 var
+R28504:28509 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R28513:28513 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'~~>'_x not
+R28503:28503 SLF.Himpl <> p:218 var
+R28511:28511 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R28510:28510 SLF.Himpl <> n:220 var
+R28574:28589 SLF.Himpl XsimplTactic.EntailmentProofs <> mod
+prf 29361:29373 XsimplTactic xchange_lemma
+binder 29384:29385 <> H1:221
+binder 29387:29389 <> H1':222
+binder 29391:29391 <> H:223
+binder 29393:29394 <> H':224
+binder 29396:29397 <> H2:225
+R29412:29417 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29404:29408 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R29402:29403 SLF.Himpl <> H1:221 var
+R29409:29411 SLF.Himpl <> H1':222 var
+R29432:29437 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29419:29423 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R29418:29418 SLF.Himpl <> H:223 var
+R29426:29429 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R29424:29425 SLF.Himpl <> H1:221 var
+R29430:29431 SLF.Himpl <> H2:225 var
+R29454:29459 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29447:29451 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R29441:29444 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'\*'_x not
+R29438:29440 SLF.Himpl <> H1':222 var
+R29445:29446 SLF.Himpl <> H2:225 var
+R29452:29453 SLF.Himpl <> H':224 var
+R29461:29465 SLF.LibSepReference SepSimplArgs ::hprop_scope:x_'==>'_x not
+R29460:29460 SLF.Himpl <> H:223 var
+R29466:29467 SLF.Himpl <> H':224 var
+R29528:29539 SLF.Himpl XsimplTactic <> mod
+mod 30107:30127 <> EntailmentRulesProofs
+prf 30302:30314 EntailmentRulesProofs himpl_frame_l
+binder 30325:30326 <> H2:226
+binder 30328:30329 <> H1:227
+binder 30331:30333 <> H1':228
+R30348:30353 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30340:30344 SLF.Himpl <> :::x_'==>'_x not
+R30338:30339 SLF.Himpl <> H1:227 var
+R30345:30347 SLF.Himpl <> H1':228 var
+R30354:30354 SLF.Himpl <> :::x_'==>'_x not
+R30363:30369 SLF.Himpl <> :::x_'==>'_x not
+R30379:30379 SLF.Himpl <> :::x_'==>'_x not
+R30357:30360 SLF.Hprop <> :::x_'\*'_x not
+R30355:30356 SLF.Himpl <> H1:227 var
+R30361:30362 SLF.Himpl <> H2:226 var
+R30373:30376 SLF.Hprop <> :::x_'\*'_x not
+R30370:30372 SLF.Himpl <> H1':228 var
+R30377:30378 SLF.Himpl <> H2:226 var
+prf 30669:30681 EntailmentRulesProofs himpl_frame_r
+binder 30692:30693 <> H1:229
+binder 30695:30696 <> H2:230
+binder 30698:30700 <> H2':231
+R30715:30720 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30707:30711 SLF.Himpl <> :::x_'==>'_x not
+R30705:30706 SLF.Himpl <> H2:230 var
+R30712:30714 SLF.Himpl <> H2':231 var
+R30721:30721 SLF.Himpl <> :::x_'==>'_x not
+R30730:30736 SLF.Himpl <> :::x_'==>'_x not
+R30746:30746 SLF.Himpl <> :::x_'==>'_x not
+R30724:30727 SLF.Hprop <> :::x_'\*'_x not
+R30722:30723 SLF.Himpl <> H1:229 var
+R30728:30729 SLF.Himpl <> H2:230 var
+R30739:30742 SLF.Hprop <> :::x_'\*'_x not
+R30737:30738 SLF.Himpl <> H1:229 var
+R30743:30745 SLF.Himpl <> H2':231 var
+prf 31175:31188 EntailmentRulesProofs himpl_frame_lr
+binder 31199:31200 <> H1:232
+binder 31202:31204 <> H1':233
+binder 31206:31207 <> H2:234
+binder 31209:31211 <> H2':235
+R31226:31231 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31218:31222 SLF.Himpl <> :::x_'==>'_x not
+R31216:31217 SLF.Himpl <> H1:232 var
+R31223:31225 SLF.Himpl <> H1':233 var
+R31242:31247 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31234:31238 SLF.Himpl <> :::x_'==>'_x not
+R31232:31233 SLF.Himpl <> H2:234 var
+R31239:31241 SLF.Himpl <> H2':235 var
+R31248:31248 SLF.Himpl <> :::x_'==>'_x not
+R31257:31263 SLF.Himpl <> :::x_'==>'_x not
+R31274:31274 SLF.Himpl <> :::x_'==>'_x not
+R31251:31254 SLF.Hprop <> :::x_'\*'_x not
+R31249:31250 SLF.Himpl <> H1:232 var
+R31255:31256 SLF.Himpl <> H2:234 var
+R31267:31270 SLF.Hprop <> :::x_'\*'_x not
+R31264:31266 SLF.Himpl <> H1':233 var
+R31271:31273 SLF.Himpl <> H2':235 var
+R31335:31355 SLF.Himpl EntailmentRulesProofs <> mod
