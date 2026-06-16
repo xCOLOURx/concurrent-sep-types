@@ -1061,6 +1061,171 @@ Proof.
 Qed.
 
 
+
+(** Helper: a stuck ppar means one of its children is stuck on the same heap.
+    Factors out the inversion/ectx-destruct work so safe_ss_not_stuck can
+    dispatch recursively with two symmetric calls. *)
+Lemma thread_stuck_ppar_inv : forall h eL eR,
+  thread_stuck h (ppar eL eR) ->
+  thread_stuck h eL \/ thread_stuck h eR.
+Proof.
+  intros h eL eR Hst.
+  inversion Hst; subst;
+    destruct E; simpl in *; try discriminate;
+    injection H as HeqL HeqR; subst.
+  - left.  eapply stuck_deref_write; eauto.
+  - right. eapply stuck_deref_write; eauto.
+  - left.  eapply stuck_assign_read; eauto.
+  - right. eapply stuck_assign_read; eauto.
+  - left.  eapply stuck_assign_write; eauto.
+  - right. eapply stuck_assign_write; eauto.
+Qed.
+
+(** Helper: safe_ss implies not-stuck under any disjoint frame.
+    Proved by induction on the expression (which is finite/inductive),
+    inverting the coinductive safe_ss one level at each node. *)
+ Lemma safe_ss_not_stuck : forall h e Q hf,
+  safe_ss h e Q ->
+  Fmap.disjoint h hf ->
+  ~ thread_stuck (Fmap.union h hf) e.
+Proof.
+  fix Hrec 2.
+  intros h e. destruct e; intros Q hf Hs Hdisj Hstuck;
+    try (inversion Hs as [| ? ? ? ? Hnotstuck ? |]; subst;
+         exact (Hnotstuck hf Hdisj Hstuck)).
+  - (* pval *) exact (stuck_val_inv Hstuck).
+  - (* ppar *)
+    inversion Hs as [
+      | h0 e0 Q0 Hnotval Hnotstuck Hstepf
+      | h01 h02 e01 e02 Q01 Q02 Q0 Hdisj12 Hs1 Hs2 Hcomb Heqh Heqe Heqq ];
+      subst.
+    + exact (Hnotstuck hf Hdisj Hstuck).
+    + rename e2 into eL. rename e3 into eR.
+      rewrite Fmap.disjoint_union_eq_l in Hdisj.
+      destruct Hdisj as [Hdisj1 Hdisj2].
+      destruct (thread_stuck_ppar_inv Hstuck) as [HL | HR].
+      * apply (Hrec h01 eL Q01 (Fmap.union h02 hf) Hs1).
+        -- rewrite Fmap.disjoint_union_eq_r. split.
+           ++ exact Hdisj12.
+           ++ exact (Fmap.disjoint_sym Hdisj1).
+        -- rewrite Fmap.union_assoc in HL. exact HL.
+      * apply (Hrec h02 eR Q02 (Fmap.union h01 hf) Hs2).
+        -- rewrite Fmap.disjoint_union_eq_r. split.
+           ++ apply Fmap.disjoint_sym. exact Hdisj12.
+           ++ apply Fmap.disjoint_sym. exact Hdisj2.
+        -- rewrite (Fmap.union_comm_of_disjoint h01 h02) in HR.
+           rewrite Fmap.union_assoc in HR.
+           ++ exact HR.
+           ++ exact Hdisj12.
+Qed.
+
+
+
+
+Lemma safe_ss_step_preserve : forall e h Q hf h' e',
+  safe_ss h e Q ->
+  Fmap.disjoint h hf ->
+  step (Fmap.union h hf) e h' e' ->
+  exists h1', Fmap.disjoint h1' hf /\ h' = Fmap.union h1' hf /\ safe_ss h1' e' Q.
+Proof.
+  fix Hrec 1.
+  intros e.
+  destruct e; intros h Q hf h' e'' Hsafe Hdisj Hstep;
+    (* Non-pval, non-ppar: safe_ss_val and safe_ss_par are eliminated by
+       inversion (constructor index mismatch); only safe_ss_step survives,
+       and its 3rd field gives the result directly. *)
+    try (inversion Hsafe as [| ? ? ? ? ? Hstepf |]; subst;
+         exact (Hstepf hf h' e'' Hdisj Hstep)).
+  - (* pval: step impossible *)
+    exfalso. exact (step_val_inv Hstep).
+  - (* ppar e1 e2 *)
+    inversion Hsafe as [
+      | h0 e0 Q0 Hnotval Hnotstuck Hstepf
+      | h01 h02 e01 e02 Q01 Q02 Q0 Hdisj12 Hs1 Hs2 Hcomb Heqh Heqe Heqq ];
+      subst.
+    + (* safe_ss_step: direct *)
+      exact (Hstepf hf h' e'' Hdisj Hstep).
+    + (* safe_ss_par: e01 = e1, e02 = e2 (pattern variables) *)
+      rewrite Fmap.disjoint_union_eq_l in Hdisj.
+      destruct Hdisj as [Hdisjf1 Hdisjf2].
+      assert (Hdisj1 : Fmap.disjoint h01 hf) by exact (Fmap.disjoint_sym Hdisjf1).
+      assert (Hdisj2 : Fmap.disjoint h02 hf) by exact (Fmap.disjoint_sym Hdisjf2).
+      destruct Hstep as (E & ei & ei' & Hfill & Hfill' & Hhead).
+      destruct E; simpl in Hfill; try discriminate.
+      * (* ectx_hole: ei = ppar e1 e2, head_step fires *)
+        subst ei.
+        inversion Hhead; subst.
+        inversion Hs1 as [? ? ? HQ1 | ? ? ? Hnotval1 |]; subst;
+          [| exfalso; apply (Hnotval1 v1); reflexivity].
+        inversion Hs2 as [? ? ? HQ2 | ? ? ? Hnotval2 |]; subst;
+          [| exfalso; apply (Hnotval2 v2); reflexivity].
+        exists (Fmap.union h01 h02). split.
+        { rewrite Fmap.disjoint_union_eq_l.
+          exact (conj (Fmap.disjoint_sym Hdisj1) (Fmap.disjoint_sym Hdisj2)). }
+        split. { reflexivity. }
+        apply safe_ss_val.
+        apply Hcomb; [exact Hdisj12 | exact HQ1 | exact HQ2].
+      * (* ectx_par_l E _: step inside left branch *)
+        rename e2 into eL. rename e3 into eR.
+        injection Hfill as HfilleL HeReq.
+        assert (Hdisj01_rest : Fmap.disjoint h01 (Fmap.union h02 hf)).
+        { rewrite Fmap.disjoint_union_eq_r. exact (conj Hdisj12 Hdisj1). }
+        assert (Hstep01 : step (Fmap.union h01 (Fmap.union h02 hf)) eL h' (fill E ei')).
+        { exists E, ei, ei'.
+          split; [exact HfilleL |]. split; [reflexivity|].
+          rewrite <- Fmap.union_assoc. exact Hhead. }
+        destruct (Hrec eL h01 Q01 (Fmap.union h02 hf) h' (fill E ei')
+                       Hs1 Hdisj01_rest Hstep01)
+          as (h1' & Hdisj1'rest & Heq1' & Hsafe1').
+        rewrite Fmap.disjoint_union_eq_r in Hdisj1'rest.
+        destruct Hdisj1'rest as [Hdisj1'2 Hdisj1'f].
+        exists (Fmap.union h1' h02). split.
+        { rewrite Fmap.disjoint_union_eq_l.
+          exact (conj (Fmap.disjoint_sym Hdisj1'f) (Fmap.disjoint_sym Hdisj2)). }
+        split.
+        { rewrite Heq1'. rewrite <- Fmap.union_assoc. reflexivity. }
+        rewrite Hfill'. subst eR. simpl.
+        apply safe_ss_par with (h1 := h1') (h2 := h02) (Q1 := Q01) (Q2 := Q02).
+        { exact Hdisj1'2. }
+        { exact Hsafe1'. }
+        { exact Hs2. }
+        { exact Hcomb. }
+      * (* ectx_par_r _ E: step inside right branch *)
+        rename e2 into eL. rename e3 into eR.
+        injection Hfill as HeLeq HfilleR.
+        assert (Hdisj21 : Fmap.disjoint h02 h01) by exact (Fmap.disjoint_sym Hdisj12).
+        assert (Hdisj02_rest : Fmap.disjoint h02 (Fmap.union h01 hf)).
+        { rewrite Fmap.disjoint_union_eq_r. exact (conj Hdisj21 Hdisj2). }
+        assert (Hheap_eq : Fmap.union (Fmap.union h01 h02) hf
+                         = Fmap.union h02 (Fmap.union h01 hf)).
+        { rewrite (Fmap.union_comm_of_disjoint h01 h02 Hdisj12).
+          rewrite Fmap.union_assoc. reflexivity. }
+        assert (Hstep02 : step (Fmap.union h02 (Fmap.union h01 hf)) eR h' (fill E ei')).
+        { exists E, ei, ei'.
+          split; [exact HfilleR |]. split; [reflexivity|].
+          rewrite <- Hheap_eq. exact Hhead. }
+        destruct (Hrec eR h02 Q02 (Fmap.union h01 hf) h' (fill E ei')
+                       Hs2 Hdisj02_rest Hstep02)
+          as (h2' & Hdisj2'rest & Heq2' & Hsafe2').
+        rewrite Fmap.disjoint_union_eq_r in Hdisj2'rest.
+        destruct Hdisj2'rest as [Hdisj2'1 Hdisj2'f].
+        exists (Fmap.union h01 h2'). split.
+        { rewrite Fmap.disjoint_union_eq_l.
+          exact (conj (Fmap.disjoint_sym Hdisj1) (Fmap.disjoint_sym Hdisj2'f)). }
+        split.
+        { rewrite Heq2'. symmetry.
+          rewrite (Fmap.union_comm_of_disjoint h01 h2' (Fmap.disjoint_sym Hdisj2'1)).
+          apply Fmap.union_assoc. }
+        rewrite Hfill'. subst eL. simpl.
+        apply safe_ss_par with (h1 := h01) (h2 := h2') (Q1 := Q01) (Q2 := Q02).
+        { exact (Fmap.disjoint_sym Hdisj2'1). }
+        { exact Hs1. }
+        { exact Hsafe2'. }
+        { exact Hcomb. }
+Qed.
+
+
+
 (** Let: sequential composition.
     If e1 is safe with postcondition Q1,
     and for every result r of e1, e2[r/x] is safe with postcondition Q2,
@@ -1111,13 +1276,32 @@ Proof.
         -- exact He2.
       * (* e1' = pval v' — contradicts Hnotval *)
         exfalso. apply (Hnotval v'). exact Heq1.
-  - (* e1 = ppar e01 e02 — par inside let: requires step-through infrastructure.
-       Mathematical argument: ppar e01 e02 runs to vpair v1 v2 via par steps inside
-       ectx_let x ectx_hole e2. Each step preserves safe_ss_par invariant on sub-expressions.
-       When both branches finish, head_step_par_done fires, then head_step_let fires,
-       giving subst x (vpair v1 v2) e2 which is safe by He2 ∘ Hcomb.
-       Blocked by: need safe_ss_not_stuck helper and par-step extraction from safe_ss_par. *)
-Admitted.
+  - (* e1 = ppar e01 e02 — par inside let *)
+    (* Reconstruct the safe_ss for the whole ppar from its components *)
+    assert (Hsafe_par : safe_ss (Fmap.union h01 h02) (ppar e01 e02) Q1').
+    { exact (safe_ss_par Q1' Hdisj Hs1 Hs2 Hcomb). }
+    apply safe_ss_step.
+    + (* plet x (ppar ...) e2 is not a value *)
+      intros v Habs. discriminate.
+    + (* not stuck *)
+      intros hf Hd Hstuck. apply stuck_plet_inv in Hstuck.
+      eapply safe_ss_not_stuck; [exact Hsafe_par | exact Hd | exact Hstuck].
+    + (* stepping preserves safety *)
+      intros hf h' e' Hd Hstep.
+      apply step_plet_inv in Hstep.
+      destruct Hstep as [(e1' & Hstep1 & Heq) |
+                         (v' & Heq1 & Heq2 & Heqh)].
+      * (* ppar steps to e1' inside the let *)
+        subst e'.
+        destruct (safe_ss_step_preserve Hsafe_par Hd Hstep1)
+          as (h1' & Hd' & Heqh' & Hsafe').
+        exists h1'. split; [exact Hd' | split; [exact Heqh' |]].
+        apply IH with Q1'.
+        -- exact Hsafe'.
+        -- exact He2.
+      * (* ppar is a value — impossible *)
+        discriminate.
+Qed.
 
 Lemma triple_ss_let : forall H Q1 Q2 x e1 e2,
   triple_ss H Q1 e1 ->
@@ -1498,293 +1682,6 @@ Proof.
 Qed.
 
 
-
-
-
-(** Helper: safe_ss implies not-stuck under any disjoint frame.
-    Proved by induction on the expression (which is finite/inductive),
-    inverting the coinductive safe_ss one level at each node. *)
-Lemma safe_ss_not_stuck : forall h e Q hf,
-  safe_ss h e Q ->
-  Fmap.disjoint h hf ->
-  ~ thread_stuck (Fmap.union h hf) e.
-Proof.
-  fix Hrec 2.
-  intros h e Q hf Hs Hdisj Hstuck.
-  destruct e;
-    destruct Hs as [h0 v0 Q0 HQ | h0 e0 Q0 Hnotval Hnotstuck Hstep
-                   | h01 h02 e01 e02 Q01 Q02 Q0 Hdisj12 Hs1 Hs2 Hcomb];
-    try exact (stuck_val_inv Hstuck);
-    try exact (Hnotstuck hf Hdisj Hstuck);
-    try discriminate.
-  (* ppar e1 e2 with safe_ss_par. After destruct Hs, e01=e1 e02=e2 (subst'd).
-     Hs1 : safe_ss h01 e1 Q01, Hs2 : safe_ss h02 e2 Q02. *)
-    rewrite Fmap.disjoint_union_eq_l in Hdisj.
-  destruct Hdisj as [Hdisj1 Hdisj2].
-  inversion Hstuck; subst; destruct E; simpl in *; try discriminate.
-  all: try match goal with H : ppar _ _ = ppar ?a ?b |- _ =>
-         injection H as Ha Hb; subst a b end.
-
-  (* After subst, Hs1 : safe_ss h01 (fill E ...) Q01 or Hs2 : safe_ss h02 (fill E ...) Q02.
-     Apply Hrec to whichever branch is stuck. *)
-  - apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * exact Hdisj12.
-      * exact (Fmap.disjoint_sym Hdisj1).
-    + eapply stuck_deref_write.
-      * rewrite <- Fmap.union_assoc.
-        exact H0.
-      * rewrite <- Fmap.union_assoc.
-        exact H2.
-  - apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * apply Fmap.disjoint_sym. exact Hdisj12.
-      * apply Fmap.disjoint_sym. exact Hdisj2.
-    + eapply stuck_deref_write. 
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H0.
-        exact (Fmap.disjoint_sym Hdisj12).
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H2.
-        exact (Fmap.disjoint_sym Hdisj12).
-  - apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * exact Hdisj12.
-      * exact (Fmap.disjoint_sym Hdisj1).
-    + eapply stuck_assign_read.
-      * rewrite <- Fmap.union_assoc.
-        exact H0.
-      * rewrite <- Fmap.union_assoc.
-        exact H2.
-  - apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * exact (Fmap.disjoint_sym Hdisj12).
-      * exact (Fmap.disjoint_sym Hdisj2).
-    + eapply stuck_assign_read.
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H0.
-        exact (Fmap.disjoint_sym Hdisj12).
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H2.
-        exact (Fmap.disjoint_sym Hdisj12).
-  - apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * exact Hdisj12.
-      * exact (Fmap.disjoint_sym Hdisj1).
-    + eapply stuck_assign_write.
-      * rewrite <- Fmap.union_assoc.
-        exact H0.
-      * rewrite <- Fmap.union_assoc.
-        exact H2.
-  - apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-    + rewrite Fmap.disjoint_union_eq_r. split.
-      * apply Fmap.disjoint_sym. exact Hdisj12.
-      * apply Fmap.disjoint_sym. exact Hdisj2.
-    + eapply stuck_assign_write.
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H0.
-        exact (Fmap.disjoint_sym Hdisj12).
-      * rewrite <- Fmap.union_assoc.
-        rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-        apply H2.
-        exact (Fmap.disjoint_sym Hdisj12).
-
-  - rewrite Fmap.disjoint_union_eq_l in Hdisj.
-    destruct Hdisj as [Hdisj1 Hdisj2].
-    inversion Hstuck; subst; simpl in *.
-
-    (* after inversion Hstuck; subst *)
-    repeat match goal with
-    | H : fill ?E0 _ = ppar _ _ |- _ =>
-        destruct E0; simpl in H; try discriminate;
-        inversion H; subst; clear H
-    end.
-
-    + apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-      * rewrite Fmap.disjoint_union_eq_r. split.
-        ++ exact Hdisj12.
-        ++ exact (Fmap.disjoint_sym Hdisj1).
-      * eapply stuck_deref_write.
-        ++ rewrite <- Fmap.union_assoc.
-          exact H0.
-        ++ rewrite <- Fmap.union_assoc.
-          exact H2.
-    + apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-      * rewrite Fmap.disjoint_union_eq_r. split.
-        ++ apply Fmap.disjoint_sym. exact Hdisj12.
-        ++ apply Fmap.disjoint_sym. exact Hdisj2.
-      * eapply stuck_deref_write. 
-        ++ rewrite <- Fmap.union_assoc.
-          rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-          apply H0.
-          exact (Fmap.disjoint_sym Hdisj12).
-        ++ rewrite <- Fmap.union_assoc.
-          rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-          apply H2.
-          exact (Fmap.disjoint_sym Hdisj12).
-    + repeat match goal with
-      | H : fill ?E1 _ = ppar _ _ |- _ =>
-          destruct E1; simpl in H; try discriminate;
-          inversion H; subst; clear H
-      end.
-      * apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-        -- rewrite Fmap.disjoint_union_eq_r. split.
-          ++ exact Hdisj12.
-          ++ exact (Fmap.disjoint_sym Hdisj1).
-        -- eapply stuck_assign_read.
-          ++ rewrite <- Fmap.union_assoc.
-            exact H0.
-          ++ rewrite <- Fmap.union_assoc.
-             exact H2.
-      * apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-        -- rewrite Fmap.disjoint_union_eq_r. split.
-          ++ exact (Fmap.disjoint_sym Hdisj12).
-          ++ exact (Fmap.disjoint_sym Hdisj2).
-        -- eapply stuck_assign_read.
-          ++ rewrite <- Fmap.union_assoc.
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-            apply H0.
-            exact (Fmap.disjoint_sym Hdisj12).
-          ++ rewrite <- Fmap.union_assoc.
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-            apply H2.
-            exact (Fmap.disjoint_sym Hdisj12).
-    + repeat match goal with
-      | H : fill ?E1 _ = ppar _ _ |- _ =>
-          destruct E1; simpl in H; try discriminate;
-          inversion H; subst; clear H
-      end.
-      * apply (Hrec h01 _ Q01 (Fmap.union h02 hf) Hs1).
-        -- rewrite Fmap.disjoint_union_eq_r. split.
-          ++ exact Hdisj12.
-          ++ exact (Fmap.disjoint_sym Hdisj1).
-        -- eapply stuck_assign_write.
-          ++ rewrite <- Fmap.union_assoc.
-            exact H0.
-          ++ rewrite <- Fmap.union_assoc.
-             exact H2.
-      * apply (Hrec h02 _ Q02 (Fmap.union h01 hf) Hs2).
-        -- rewrite Fmap.disjoint_union_eq_r. split.
-          ++ exact (Fmap.disjoint_sym Hdisj12).
-          ++ exact (Fmap.disjoint_sym Hdisj2).
-        -- eapply stuck_assign_write.
-          ++ rewrite <- Fmap.union_assoc.
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-            apply H0.
-            exact (Fmap.disjoint_sym Hdisj12).
-          ++ rewrite <- Fmap.union_assoc.
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01).
-            apply H2.
-            exact (Fmap.disjoint_sym Hdisj12).
-  - 
-
-Admitted.
-
-(** Tactic: peel fill/ectx layers and solve the stuck branch. *)
-Ltac peel_and_solve :=
-  (* peel any remaining fill E ... = ppar ... hypotheses *)
-  repeat match goal with
-  | H : fill ?E0 _ = ppar _ _ |- _ =>
-      destruct E0; simpl in H; try discriminate;
-      inversion H; subst; clear H
-  end;
-  (* solve the leaf: apply Hrec to left or right branch, using eassumption
-     to find disjointness hypotheses regardless of their names *)
-  match goal with
-  | [ Hrec : forall h e Q hf0, safe_ss h e Q -> _ -> _,
-      Hs : safe_ss ?h0 _ ?Q0,
-      Hdisj12 : Fmap.disjoint ?h01 ?h02 |- _ ] =>
-    first [
-      (* left branch: Hrec on h01 with frame (h02 ∪ hf) *)
-      apply (Hrec h01 _ Q0 (Fmap.union h02 _) Hs);
-      [ rewrite Fmap.disjoint_union_eq_r; split;
-        [ exact Hdisj12 | apply Fmap.disjoint_sym; eassumption ]
-      | solve [
-          eapply stuck_deref_write; rewrite <- Fmap.union_assoc; eassumption
-        | eapply stuck_assign_read; rewrite <- Fmap.union_assoc; eassumption
-        | eapply stuck_assign_write; rewrite <- Fmap.union_assoc; eassumption ] ]
-    |
-      (* right branch: Hrec on h02 with frame (h01 ∪ hf) *)
-      apply (Hrec h02 _ Q0 (Fmap.union h01 _) Hs);
-      [ rewrite Fmap.disjoint_union_eq_r; split;
-        [ exact (Fmap.disjoint_sym Hdisj12) | apply Fmap.disjoint_sym; eassumption ]
-      | solve [
-          eapply stuck_deref_write; rewrite <- Fmap.union_assoc;
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01);
-            [ eassumption | exact (Fmap.disjoint_sym Hdisj12) ]
-        | eapply stuck_assign_read; rewrite <- Fmap.union_assoc;
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01);
-            [ eassumption | exact (Fmap.disjoint_sym Hdisj12) ]
-        | eapply stuck_assign_write; rewrite <- Fmap.union_assoc;
-            rewrite Fmap.union_comm_of_disjoint with (h1 := h02) (h2 := h01);
-            [ eassumption | exact (Fmap.disjoint_sym Hdisj12) ] ] ]
-    ]
-  end.
-
-(** Tactic: solve a ppar stuck case end-to-end.
-    Structure: split Hdisj, invert Hstuck, peel fill/ectx, solve branches. *)
-Ltac solve_par_stuck :=
-  (* split disjointness if not already split *)
-  try match goal with
-  | [ Hd : Fmap.disjoint (Fmap.union _ _) _ |- _ ] =>
-      rewrite Fmap.disjoint_union_eq_l in Hd;
-      destruct Hd as [?Hdisj1 ?Hdisj2]
-  end;
-  (* invert thread_stuck *)
-  match goal with
-  | [ Hs : thread_stuck _ (ppar _ _) |- _ ] =>
-      inversion Hs; subst; simpl in *
-  end;
-  (* peel and solve all remaining subgoals *)
-  peel_and_solve.
-
-Lemma safe_ss_not_stuck : forall h e Q hf,
-  safe_ss h e Q ->
-  Fmap.disjoint h hf ->
-  ~ thread_stuck (Fmap.union h hf) e.
-Proof.
-  fix Hrec 2.
-  intros h e Q hf Hs Hdisj Hstuck.
-  destruct e;
-    destruct Hs as [h0 v0 Q0 HQ | h0 e0 Q0 Hnotval Hnotstuck Hstep
-                   | h01 h02 e01 e02 Q01 Q02 Q0 Hdisj12 Hs1 Hs2 Hcomb];
-    try exact (stuck_val_inv Hstuck);
-    try exact (Hnotstuck hf Hdisj Hstuck);
-    try discriminate.
-  all : try solve_par_stuck.
-
-Admitted.
-
-
-Lemma safe_ss_step_preserve : forall e h Q hf h' e',
-  safe_ss h e Q ->
-  Fmap.disjoint h hf ->
-  step (Fmap.union h hf) e h' e' ->
-  exists h1', Fmap.disjoint h1' hf /\ h' = Fmap.union h1' hf /\ safe_ss h1' e' Q.
-Proof.
-  fix Hrec 1.
-  intros e h Q hf h' e' Hsafe Hdisj Hstep.
-  
-  inversion Hsafe; subst.
-  - inversion Hstep.
-    destruct H0 as [e_inner [e_inner' [Hfill [He' Hhead]]]].
-    destruct x; simpl in Hfill; try discriminate.
-    simpl in Hfill.
-    inversion Hfill; subst.
-    inversion Hhead.
-  - 
-    
-
-
-Admitted.
-
-
-
 (** Bridge: safe_ss for a single thread implies pool_safe for a singleton pool. *)
 Lemma safe_ss_to_pool_safe : forall h e Q,
   safe_ss h e Q ->
@@ -1824,78 +1721,6 @@ Proof.
 Qed.
 
 
-(* Lemma safe_ss_to_pool_safe : forall h e Q,
-  safe_ss h e Q ->
-  pool_safe h (Fmap.single 0%nat (Running e)).
-Proof.
-  cofix IH.
-  intros h e Q Hs.
-  inversion Hs; subst.
-  - apply pool_safe_step.
-    + unfold pool_stuck. intros (tid & e' & Hindom & Hread & Hstuck).
-      rewrite Fmap.indom_single_eq in Hindom. subst tid.
-      rewrite Fmap.read_single in Hread. injection Hread. intro. subst e'.
-      apply (stuck_val_inv Hstuck).
-    +  (* forall pool_step → pool_safe *)
-      intros h' tp' Hstep.
-      inversion Hstep; subst.
-      * (* pool_step_step: head_step h e_inner h' e_inner', with fill E e_inner = pval v *)
-        rewrite Fmap.indom_single_eq in H0. subst tid.
-        rewrite Fmap.read_single in H1. 
-        injection H1. intro Hfill.
-        (* Hfill : fill E e_inner = pval v *)
-        symmetry in Hfill.
-        apply fill_pval_inv in Hfill. 
-        destruct Hfill as [-> Hei]. subst e_inner.
-        (* e_inner = pval v: but head_step h (pval v) ... is impossible *)
-        inversion H2. (* H2 : head_step h (pval v) h' e_inner' — no constructor matches *)
-      * (* pool_step_finish: tp' = update (single 0 ...) 0 (Finished v0) *)
-        rewrite Fmap.indom_single_eq in H0. subst tid.
-        rewrite Fmap.read_single in H1. injection H1. intro. subst.
-        rewrite Fmap.update_single.
-        apply pool_safe_done.
-        intros tid. rewrite Fmap.indom_single_eq. intro. subst.
-        exists v0. apply Fmap.read_single.
-  - apply pool_safe_step.
-    + unfold pool_stuck. intros (tid & e' & Hindom & Hread & Hstuck).
-      rewrite Fmap.indom_single_eq in Hindom. subst tid.
-      rewrite Fmap.read_single in Hread. injection Hread. intro. subst e'.
-      apply (H0 Fmap.empty).
-      * apply Fmap.disjoint_empty_r.
-      * rewrite Fmap.union_empty_r. 
-        exact Hstuck.
-    + intros h' tp' Hstep'.
-      inversion Hstep'; subst.
-      * (* pool_step_step *)
-        rewrite Fmap.indom_single_eq in H2. subst tid.
-        rewrite Fmap.read_single in H3. injection H3. intro Hfill. subst.
-        (* now: head_step h e_inner h' e_inner', fill E e_inner = e *)
-        assert (Hstep_expr : step (Fmap.union h Fmap.empty) (fill E e_inner) h' (fill E e_inner')).
-        { exists E, e_inner, e_inner'. rewrite Fmap.union_empty_r. auto. }
-        destruct (H1 Fmap.empty h' (fill E e_inner') (Fmap.disjoint_empty_r h) Hstep_expr)
-          as (h1' & _ & Heq & Hsafe).
-        rewrite Fmap.union_empty_r in Heq. subst h'.
-        rewrite Fmap.update_single.
-        eapply IH. exact Hsafe.
-      * rewrite Fmap.indom_single_eq in H2. subst tid.
-        rewrite Fmap.read_single in H3. injection H3. intro. subst.
-        exfalso. exact (H v eq_refl).
-  - apply pool_safe_step.
-    + (* not stuck case for safe_ss_par: *)
-      unfold pool_stuck. intros (tid & e' & Hindom & Hread & Hstuck).
-      rewrite Fmap.indom_single_eq in Hindom. subst.
-      rewrite Fmap.read_single in Hread. injection Hread. intro. subst.
-      (* Hstuck : thread_stuck (h1 ∪ h2) (ppar e1 e2) *)
-      eapply safe_ss_not_stuck.
-      * eapply safe_ss_par; eauto.
-      * apply Fmap.disjoint_empty_r.
-      * rewrite Fmap.union_empty_r. exact Hstuck.
-    + intros h' tp' Hstep'.
-      inversion Hstep'; subst.
-      * rewrite Fmap.indom_single_eq in H3. subst tid.
-        rewrite Fmap.read_single in H4. injection H4. intro Hfill. subst.
-        rewrite Fmap.update_single.
-Admitted. *)
 
 (** Adequacy: pool_safe means no reachable state is stuck. *)
 Theorem adequacy : forall h tp h' tp',
